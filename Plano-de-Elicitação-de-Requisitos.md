@@ -3,7 +3,7 @@
 ## Histórico de Revisão
 
 | Data       | Responsável          |Versão   | Mudança realizada | |
-|------------|----------------------|---|--------------------------------------------------- |
+|:---:|:---:|:---:|:---:|
 |**30/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira versão do plano de elicitação| |
 ---
 
