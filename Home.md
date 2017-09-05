@@ -1,4 +1,4 @@
-[!9GAG](https://img.elo7.com.br/product/original/EF9FA7/adesivo-engracado-zueira-divertido-9gag-zueira.jpg)
+![9GAG](https://img.elo7.com.br/product/original/EF9FA7/adesivo-engracado-zueira-divertido-9gag-zueira.jpg)
 
 # 9GAG
 
