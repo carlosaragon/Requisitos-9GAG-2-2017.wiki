@@ -1,3 +1,5 @@
+[!9GAG](https://img.elo7.com.br/product/original/EF9FA7/adesivo-engracado-zueira-divertido-9gag-zueira.jpg)
+
 # 9GAG
 
 Projeto desenvolvido para levantamento de requisitos do software [9GAG](https://9gag.com/) dentro da disciplina de Requisitos em Engenharia de Software ministrada pelos professores Milene Serrano e Maurício Serrano na Universidade de Brasília - Campus Gama.
