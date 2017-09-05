@@ -4,11 +4,11 @@ Projeto desenvolvido para levantamento de requisitos do software [9GAG](https://
 
 ## Integrantes
 
-| Nome |  Disciplina  |  E-mail  |   Github  |  
-|---|:---:|---|--- |
-|Ateldy Borges Brasil Filho|MDS|ateldybfilho@gmail.com|[@ateldyfilho](https://github.com/ateldyfilho)|  
-|Bruno Matias Casas |MDS|brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
-|Carlos Enrique Rodrigues Aragon|MDS|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)| 
-|Daniel Marques Rangel|MDS|danielmarques7@hotmail.com|[@danielmarques28](https://github.com/danielmarques28)|   
-|Francisco Wallacy Coutinho Braz|MDS|z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
-|Iasmin Santos Mendes|MDS|mendesiasmin96@gmail.com|[@mendesiasmin](https://github.com/mendesiasmin)|
+| Nome |  E-mail  |   Github  |  
+|---|---|--- |
+|Ateldy Borges Brasil Filho|ateldybfilho@gmail.com|[@ateldyfilho](https://github.com/ateldyfilho)|  
+|Bruno Matias Casas |brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
+|Carlos Enrique Rodrigues Aragon|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)| 
+|Daniel Marques Rangel | danielmarques7@hotmail.com|[@danielmarques28](https://github.com/danielmarques28)|   
+|Francisco Wallacy Coutinho Braz|z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
+|Iasmin Santos Mendes|mendesiasmin96@gmail.com|[@mendesiasmin](https://github.com/mendesiasmin)|
