@@ -9,3 +9,5 @@
 * [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
 * **Especificação de Casos de Uso**
   * [UC04 - Fazer Post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC04)
+  * [UC04 - Fazer Post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
+
