@@ -5,4 +5,4 @@
 * [1º Coleta de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/1-Coleta-de-Requisitos)
   * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
   * [Introspectção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
-* [Cenários](cenarios/sumario.md)
+* [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cenarios)
