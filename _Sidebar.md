@@ -6,3 +6,4 @@
   * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
   * [Introspectção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
 * [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cenarios)
+* [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
