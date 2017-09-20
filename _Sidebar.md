@@ -7,3 +7,5 @@
   * [Introspectção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
 * [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cenarios)
 * [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
+* **Especificação de Casos de Uso**
+  * [UC04 - Criar Post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Casos-de-Uso/UC04)
