@@ -5,9 +5,8 @@
 * [1º Coleta de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/1-Coleta-de-Requisitos)
   * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
   * [Introspectção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
-* [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cenarios)
+* [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario)
 * [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
 * **Especificação de Casos de Uso**
   * [UC04 - Fazer Post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC04)
   * [UC06 - Deletar Post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
-
