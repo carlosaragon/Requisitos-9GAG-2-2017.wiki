@@ -1,5 +1,5 @@
-# Casos de Uso 
-  
+# Casos de Uso
+
   * [UC05 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05)
   * [UC06 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
   * [UC10 - Apagar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC10)
@@ -15,11 +15,15 @@
 	* [UC20 - Responder Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC20)
 	* [UC21 - Classificar Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC21)
   * [UC22 - Deletar Comentario](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC22)
+  * [UC23 - Compartilhar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC23)
+    * [UC00a - Compartilhar Postagem em Rede Social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC00a)
+        * [UC00b - Compartilhar no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC00b)
+        * [UC24 - Compartilhar no Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC24)
+        * [UC25 - Compartilhar no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC25)
+        * [UC26 - Compartilhar no Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC26)
+    * [UC27 - Compartilhar postagem no E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC27)
   * [UC30 - Acessar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC30)
   * [UC31 - Acessar Overview do perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC31)
   * [UC32 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC32)
   * [UC33 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC33)
   * [UC34 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC34)
-
-
-
