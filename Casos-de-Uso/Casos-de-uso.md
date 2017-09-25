@@ -8,5 +8,7 @@
   * [UC13 - Denunciar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC13)
   * [UC14 - Classificar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC14)
   * [UC15 - Comentar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC15)
+  * [UC22 - Deletar Comentario](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC22)
+
 
 
