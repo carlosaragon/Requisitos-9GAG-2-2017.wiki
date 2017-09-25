@@ -12,7 +12,6 @@
 
 **Especificação de Casos de Uso**
   * [Diagrama de Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Diagrama-de-Casos-de-Uso)
-  * [Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Casos-de-Uso)
   * [UC05 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05)
   * [UC06 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
   * [UC10 - Apagar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC10)
