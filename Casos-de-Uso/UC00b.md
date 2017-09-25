@@ -20,7 +20,7 @@ Realizar a função de compartilhar postagem para a rede social Google+, assim p
 
 ### Pré-condição
 
-* Ter acontecido o Caso de Uso [UC00a - Compartilhar Postagem em Rede Social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC00b)
+* Ter acontecido o Caso de Uso [UC00a - Compartilhar Postagem em Rede Social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC00a)
 
 ### Pós-condição
 
