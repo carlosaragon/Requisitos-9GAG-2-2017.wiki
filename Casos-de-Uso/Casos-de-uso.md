@@ -1,4 +1,4 @@
-# Casos de uso 
+# Casos de Uso 
   
   * [UC05 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05)
   * [UC06 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
