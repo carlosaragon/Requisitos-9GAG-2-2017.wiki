@@ -8,7 +8,10 @@
 * [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario)
 * [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
 * [Diagrama de Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Diagrama-de-Casos-de-Uso)
-* **Especificação de Casos de Uso**
+
+---
+
+**Especificação de Casos de Uso**
   * [UC05 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05)
   * [UC06 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
   * [UC10 - Apagar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC10)
