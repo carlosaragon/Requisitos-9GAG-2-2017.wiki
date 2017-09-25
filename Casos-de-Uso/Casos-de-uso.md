@@ -9,6 +9,11 @@
   * [UC14 - Classificar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC14)
   * [UC15 - Comentar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC15)
   * [UC22 - Deletar Comentario](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC22)
+  * [UC30 - Acessar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC30)
+  * [UC31 - Acessar Overview do perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC31)
+  * [UC32 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC32)
+  * [UC33 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC33)
+  * [UC34 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC34)
 
 
 
