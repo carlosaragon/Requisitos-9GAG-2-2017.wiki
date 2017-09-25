@@ -32,4 +32,4 @@ Realizar a função de compartilhar postagem para uma determinada rede social en
 
 ### Fluxo Principal
 
-1. O usuário escolhe qual rede social ele deseja compartilhar a postagem, entre elas Google+ [[UC00b]((https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC00b)], Facebook [[UC24]((https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC24)], Pinterest [[UC25]((https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC25)] e Twitter [[UC26]((https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC26)].
+1. O usuário escolhe qual rede social ele deseja compartilhar a postagem, entre elas Google+ [[UC00b](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC00b)], Facebook [[UC24](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC24)], Pinterest [[UC25](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC25)] e Twitter [[UC26](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC26)].
