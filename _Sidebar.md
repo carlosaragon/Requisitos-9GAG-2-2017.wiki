@@ -10,6 +10,7 @@
 
 ---
 
-**Casos de Uso**
+**Especificações do Sistema**
   * [Diagrama de Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Diagrama-de-Casos-de-Uso)
   * [Especificação dos Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Casos-de-Uso)
+  * [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especificação-Suplementar)
