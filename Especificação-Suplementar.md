@@ -152,7 +152,7 @@ O servidor deverá estar devidamente equipado com hardware capaz de prover uma i
 * HTML5
 * CSS3
 
-###Interfaces de Comunicações
+### Interfaces de Comunicações
 * O sistema deverá ter uma interface de comunicação que possibilitará uma ligação com outro sistema de criação de meme chamado Memeful.
 * O sistema deverá ter uma interface de comunicação que possibilitará o registro de uma conta no site pelas redes sociais Google+ e Facebook.
 * O sistema deverá ter uma interface de comunicação que possibilitará compartilhamento de postagem com as redes sociais (Google+, Facebook, Pinterest e Twitter).
