@@ -24,6 +24,7 @@
         * [UC25 - Compartilhar no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC25)
         * [UC26 - Compartilhar no Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC26)
     * [UC27 - Compartilhar postagem no E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC27)
+  * [UC28 - Pesquisar post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC28)
   * [UC30 - Acessar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC30)
   * [UC31 - Acessar Overview do perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC31)
   * [UC32 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC32)
