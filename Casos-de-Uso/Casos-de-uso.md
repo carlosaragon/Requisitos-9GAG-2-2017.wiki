@@ -1,5 +1,7 @@
 # Casos de Uso
 
+  * [UC01 - Cadastrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC01)
+  * [UC02 - Fazer login](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC02)
   * [UC05 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05)
   * [UC06 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
   * [UC10 - Apagar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC10)
