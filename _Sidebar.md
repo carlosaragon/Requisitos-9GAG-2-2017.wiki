@@ -19,4 +19,4 @@
 
 **Metodologia Ágil**
   * [Backlog](https://docs.google.com/spreadsheets/d/1kKzJwhSC0K9bz3JYYTaiX3XPovkc2tDudVQ9zXkWlG0/edit?usp=sharing)
-  * [Critérios de Aceitação]((https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Critérios-de-Aceitação)
+  * [Critérios de Aceitação](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Critérios-de-Aceitação)
