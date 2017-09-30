@@ -9,7 +9,7 @@
 
 
 
-## Critérios de Aceitação por _User Story
+## Critérios de Aceitação por _User Story_
 
 * [US01 - Cadastrar com E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US01-Critérios-de-Aceitação)
 * [US02 - Cadastrar pelo Google +](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US02-Critérios-de-Aceitação)
