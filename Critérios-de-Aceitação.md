@@ -13,45 +13,25 @@
 
 * [US01 - Cadastrar com E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US01-Critérios-de-Aceitação)
 * [US02 - Cadastrar pelo Google +](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US02-Critérios-de-Aceitação)
-
 * [US03 - Cadastrar pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US03-Critérios-de-Aceitação)
-
 * [US04 - Fazer login pelo email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US04-Critérios-de-Aceitação)
-
 * [US05 - Fazer login pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US05-Critérios-de-Aceitação)
-
 * [US06 - Fazer login pelo Google +](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US06-Critérios-de-Aceitação)
-
 * [US07 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US07-Critérios-de-Aceitação)
-
 * [US08 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US08-Critérios-de-Aceitação)
-
 * [US09 - Fazer postagem de video](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US09-Critérios-de-Aceitação)
-
 * [US10 - Fazer postagem de gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US10-Critérios-de-Aceitação)
-
 * [US11 - Criar Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US11-Critérios-de-Aceitação)
-
 * [US12 - Apagar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US12-Critérios-de-Aceitação)
-
 * [US13 - Visualizar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US13-Critérios-de-Aceitação)
-
 * [US14 - Visualizar postagem por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US14-Critérios-de-Aceitação)
-
 * [US15 - Denunciar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US15-Critérios-de-Aceitação)
-
 * [US16 - Classificar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US16-Critérios-de-Aceitação)
-
 * [US17 - Comentar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US17-Critérios-de-Aceitação)
-
 * [US18 - Comentar Postagens com gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US18-Critérios-de-Aceitação)
-
 * [US19 - Comentar Postagem usando imagens](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US19-Critérios-de-Aceitação)
-
 * [US20 - Visualizar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US20-Critérios-de-Aceitação)
-
 * [US21 - Visualizar comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US21-Critérios-de-Aceitação)
-
 * [US22 - Responder comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US22-Critérios-de-Aceitação)
 * [US23 - Classificar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US23-Critérios-de-Aceitação)
 * [US24 - Deletar Comentário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US24-Critérios-de-Aceitação)
