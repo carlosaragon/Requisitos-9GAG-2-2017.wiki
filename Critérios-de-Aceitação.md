@@ -6,9 +6,6 @@
 |---|---|---|---|
 |30/09/17| Iasmin Mendes | 0.1  | Estrutura da Página |
 
-
-
-
 ## Critérios de Aceitação por _User Story_
 
 * [US01 - Cadastrar com E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US01-Critérios-de-Aceitação)
