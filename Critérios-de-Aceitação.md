@@ -1,0 +1,53 @@
+# Critérios de Aceitação
+
+## Histórico de Revisão
+
+| Data | Responsável |Versão | Mudança realizada |
+|---|---|---|---|
+|30/09/17| Iasmin Mendes | 0.1  | Estrutura da Página |
+
+
+## Critérios de Aceitação por _User Story
+
+* [US01 - Cadastrar com E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/US01-Critérios-de-Aceitação)
+* [US02 - Cadastrar pelo Google +
+* [US03 - Cadastrar pelo Facebook
+* [US04 - Fazer login pelo email
+* [US05 - Fazer login pelo Facebook
+* [US06 - Fazer login pelo Google +
+* [US07 - Deslogar
+* [US08 - Fazer Postagem
+* [US09 - Fazer postagem de video
+* [US10 - Fazer postagem de gif
+* [US11 - Criar Meme
+* [US12 - Apagar postagem
+* [US13 - Visualizar postagem
+* [US14 - Visualizar postagem por categoria
+* [US15 - Denunciar Postagem
+* [US16 - Classificar Postagem
+* [US17 - Comentar Postagem
+* [US18 - Comentar Postagens com gif
+* [US19 - Comentar Postagem usando imagens
+* [US20 - Visualizar comentários
+* [US21 - Visualizar comentários por categoria.
+* [US22 - Responder comentários
+* [US23 - Classificar comentários
+* [US24 - Deletar Comentário
+* [US25 - Denunciar Comentário
+* [US26 - Mutar Usuário
+* [US27 - Compartilhar Postagem
+* [US28 - Postar no Facebook
+* [US29 - Postar no Pinterest
+* [US30 - Postar no Google+
+* [US31 - Postar no Twitter
+* [US32 - Compartilhar postagem no Email
+* [US33 - Pesquisar
+* [US34 - Ver notificações
+* [US35 - Acessar Meu Perfil
+* [US36 - Acessar Overview do perfil
+* [US37 - Acessar meus posts
+* [US38 - Acessar meus upvotes
+* [US39 - Acessar meus comentários
+* [US40 - Configurar meu perfil
+* [US41 - Manter modo noturno
+* [US42 - Voltar ao topo
