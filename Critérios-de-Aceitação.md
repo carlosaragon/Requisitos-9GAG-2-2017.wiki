@@ -16,12 +16,12 @@
 * [US06 - Fazer login pelo Google +]
 * [US07 - Deslogar]
 * [US08 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/1)
-* [US09 - Fazer postagem de video]
-* [US10 - Fazer postagem de gif]
-* [US11 - Criar Meme]
-* [US12 - Apagar postagem]
-* [US13 - Visualizar postagem]
-* [US14 - Visualizar postagem por categoria]
+* [US09 - Fazer postagem de video](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/2)
+* [US10 - Fazer postagem de gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/3)
+* [US11 - Criar Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/4)
+* [US12 - Apagar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/5)
+* [US13 - Visualizar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/6)
+* [US14 - Visualizar postagem por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/7)
 * [US15 - Denunciar Postagem]
 * [US16 - Classificar Postagem]
 * [US17 - Comentar Postagem
