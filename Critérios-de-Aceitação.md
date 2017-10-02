@@ -5,7 +5,7 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |30/09/17| Iasmin Mendes | 0.1  | Estrutura da Página |
-|02/10/17| Iasmin Mendes | 0.2  | Adicionando links da US29 à US35 |
+|02/10/17| Ateldy Brasil | 0.2  | Adicionando links da US29 à US35 |
 
 ## Critérios de Aceitação por _User Story_
 
@@ -41,7 +41,7 @@
 * [US30 - Postar no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/22)
 * [US31 - Postar no Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/23)
 * [US32 - Compartilhar postagem no Email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/24)
-* [US33 - Pesquisar]https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/25
+* [US33 - Pesquisar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/25)
 * [US34 - Ver notificações](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/26)
 * [US35 - Acessar Meu Perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/27)
 * [US36 - Acessar Overview do perfil]
