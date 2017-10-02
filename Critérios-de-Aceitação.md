@@ -22,13 +22,13 @@
 * [US12 - Apagar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/5)
 * [US13 - Visualizar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/6)
 * [US14 - Visualizar postagem por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/7)
-* [US15 - Denunciar Postagem]
-* [US16 - Classificar Postagem]
-* [US17 - Comentar Postagem
-* [US18 - Comentar Postagens com gif]
+* [US15 - Denunciar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/11)
+* [US16 - Classificar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/8)
+* [US17 - Comentar Postagem(https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/9)
+* [US18 - Comentar Postagens com gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/10)
 * [US19 - Comentar Postagem usando imagens]
-* [US20 - Visualizar comentários]
-* [US21 - Visualizar comentários por categoria]
+* [US20 - Visualizar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/12)
+* [US21 - Visualizar comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/13)
 * [US22 - Responder comentários]
 * [US23 - Classificar comentários]
 * [US24 - Deletar Comentário]
