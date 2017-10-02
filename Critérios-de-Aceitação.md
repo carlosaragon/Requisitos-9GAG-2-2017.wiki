@@ -5,6 +5,7 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |30/09/17| Iasmin Mendes | 0.1  | Estrutura da Página |
+|02/10/17| Iasmin Mendes | 0.2  | Adicionando links da US29 à US35 |
 
 ## Critérios de Aceitação por _User Story_
 
@@ -36,13 +37,13 @@
 * [US26 - Mutar Usuário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/18)
 * [US27 - Compartilhar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/19)
 * [US28 - Postar no Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/20)
-* [US29 - Postar no Pinterest]
-* [US30 - Postar no Google+]
-* [US31 - Postar no Twitter]
-* [US32 - Compartilhar postagem no Email]
-* [US33 - Pesquisar]
-* [US34 - Ver notificações]
-* [US35 - Acessar Meu Perfil]
+* [US29 - Postar no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/21)
+* [US30 - Postar no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/22)
+* [US31 - Postar no Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/23)
+* [US32 - Compartilhar postagem no Email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/24)
+* [US33 - Pesquisar]https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/25
+* [US34 - Ver notificações](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/26)
+* [US35 - Acessar Meu Perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/27)
 * [US36 - Acessar Overview do perfil]
 * [US37 - Acessar meus posts]
 * [US38 - Acessar meus upvotes]
