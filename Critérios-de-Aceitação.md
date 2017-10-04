@@ -5,7 +5,8 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |30/09/17| Iasmin Mendes | 0.1  | Estrutura da Página |
-|02/10/17| Ateldy Brasil | 0.2  | Adicionando links da US29 à US35 |
+|01/10/17| Daniel Marques | 0.2  | Adicionado links da US22 à US28 |
+|02/10/17| Ateldy Brasil | 0.3  | Adicionando links da US29 à US35 |
 
 ## Critérios de Aceitação por _User Story_
 
