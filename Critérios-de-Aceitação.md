@@ -45,7 +45,7 @@
 * [US34 - Ver notificações](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/26)
 * [US35 - Acessar Meu Perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/27)
 * [US36 - Acessar Overview do perfil]
-* [US37 - Acessar meus posts]
+* [US37 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/29)
 * [US38 - Acessar meus upvotes]
 * [US39 - Acessar meus comentários]
 * [US40 - Configurar meu perfil]
