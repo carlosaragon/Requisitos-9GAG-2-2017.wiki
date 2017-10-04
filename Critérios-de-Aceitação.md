@@ -27,7 +27,7 @@
 * [US16 - Classificar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/8)
 * [US17 - Comentar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/9)
 * [US18 - Comentar Postagens com gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/10)
-* [US19 - Comentar Postagem com imagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/28)
+* [US19 - Comentar Postagens com imagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/28)
 * [US20 - Visualizar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/12)
 * [US21 - Visualizar comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/13)
 * [US22 - Responder comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/14)
