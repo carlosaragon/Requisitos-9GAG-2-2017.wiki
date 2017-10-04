@@ -48,6 +48,6 @@
 * [US37 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/29)
 * [US38 - Acessar meus upvotes]
 * [US39 - Acessar meus comentários]
-* [US40 - Configurar meu perfil]
+* [US40 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/31)
 * [US41 - Manter modo noturno]
 * [US42 - Voltar ao topo]
