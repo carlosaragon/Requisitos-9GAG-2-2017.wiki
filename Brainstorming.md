@@ -66,13 +66,13 @@ Entrevistado 3:
 8- Basicamente as 3 principais, imagens, gifs e videos.
 9- Vídeos com áudio que dão play automaticamente.
 
-Conclusão
+**Conclusão**
 
 Como visto, é possível concluir que usuarios preferem utilizar o 9gag muito pela comunidade, organização, como categorização de posts e layout do site, memes variados de qualidade e pouco conteudo ruim ou inadequado.
 
 Com isso foi possível deixar claro alguns requisitos, tanto funcionais quando não funcionais, para o sitema, expondo-os mais ainda. E ainda suas prioridades.
 
-1. Requisitos Funcionais
+**1. Requisitos Funcionais**
 
 Utilizando a tecnica de entrevista para elicitação de requisitos foi possível expor alguns requisitos. Com tecnica de priorização MoSCoW, foi possível definir as prioridades dos requisitos.
 
@@ -86,7 +86,7 @@ Utilizando a tecnica de entrevista para elicitação de requisitos foi possível
 
 1.5 – O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. [Would have]
 
-2. Requisitos Não Funcionais 
+**2. Requisitos Não Funcionais** 
 
 2.1- E considerado inadequado conteúdo chocante ou que promovem ódio, intolerância, discriminação ou violência.
  
