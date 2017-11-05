@@ -1,4 +1,7 @@
-Bruno Matias Casas - 150051212
+| Data | Responsável |Versão | Mudança realizada |
+|---|---|---|---|
+|**05/11/17**|  Bruno Matias Casas | 0.1  | Entrevista - Usuarios 9gag |
+---
 
 Entrevista fechada com usuários do 9gag
 
