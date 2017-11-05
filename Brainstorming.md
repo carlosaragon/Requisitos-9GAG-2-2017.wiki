@@ -32,39 +32,39 @@ Entrevista fechada com usuários do 9gag
 
 Entrevistado 1:
 
-1- Pratimante todos os dias, sempre vejo algo no 9gag, pelo menos um meme por dia.
-2 – Falta do que fazer, ter um pouco de diversão.
-3- Utilizo os dois, em questão de qualidade de postagens 9gag é melhor.
-4- Não tenho opnião, olho basicamente a pagina principal da categoria hot, raramente olho outra categoria.
-5- No periodo da noite.
-6- Acredito que sim, porque quando acabo de ler uma postagem já aparece outra embaixo e ae faz com que fique mais tempo no site.
-7-  Não.
-8- Não utilizo a ferramenta de postar memes, mas imagino que quanto mais ter formatos para memes melhor.
-9- fico incomodado com publicações e comentarios preconceituosos.
+1. Pratimante todos os dias, sempre vejo algo no 9gag, pelo menos um meme por dia.
+2. Falta do que fazer, ter um pouco de diversão.
+3. Utilizo os dois, em questão de qualidade de postagens 9gag é melhor.
+4. Não tenho opnião, olho basicamente a pagina principal da categoria hot, raramente olho outra categoria.
+5. No periodo da noite.
+6. Acredito que sim, porque quando acabo de ler uma postagem já aparece outra embaixo e ae faz com que fique mais tempo no site.
+7.  Não.
+8. Não utilizo a ferramenta de postar memes, mas imagino que quanto mais ter formatos para memes melhor.
+9. fico incomodado com publicações e comentarios preconceituosos.
 
 Entrevistado 2:
 
-1-Alta, costumo sempre ter uma aba aberta.
-2- Entretenimento e o fato de sempre ter conteudo novo.
-3- Menos gente ignorante.
-4- Acho interessante, filtra o que você quer ver.
-5- No periodo da noite.
-6- Sim, fico entretido na pagina pricipal por horas por sempre ter uma postagem logo abaixo da outra.
-7- Sim, incomoda.
-8- Formatos como video, gif e imagem, tudo que um meme precisa.
-9- Postagens inadequadas em geral.
+1. Alta, costumo sempre ter uma aba aberta.
+2. Entretenimento e o fato de sempre ter conteudo novo.
+3. Menos gente ignorante.
+4. Acho interessante, filtra o que você quer ver.
+5. No periodo da noite.
+6. Sim, fico entretido na pagina pricipal por horas por sempre ter uma postagem logo abaixo da outra.
+7. Sim, incomoda.
+8. Formatos como video, gif e imagem, tudo que um meme precisa.
+9. Postagens inadequadas em geral.
 
 Entrevistado 3:
 
-1- Quase todo dia.
-2- Entretenimento e conteudo variado.
-3- Menos flood de coisa desnecessaria ou que não venha a ser de humor.
-4- Necessário, inclusive atualizar frequentemente os trending topics.
-5- Nos periodos de tarde e noite.
-6- Sim. O fim de um post já está conectado ao início de outro.
-7- Sim. Mas um switch é mais interessante, pelo fato de ter gente que prefere branco.
-8- Basicamente as 3 principais, imagens, gifs e videos.
-9- Vídeos com áudio que dão play automaticamente.
+1. Quase todo dia.
+2. Entretenimento e conteudo variado.
+3. Menos flood de coisa desnecessaria ou que não venha a ser de humor.
+4. Necessário, inclusive atualizar frequentemente os trending topics.
+5. Nos periodos de tarde e noite.
+6. Sim. O fim de um post já está conectado ao início de outro.
+7. Sim. Mas um switch é mais interessante, pelo fato de ter gente que prefere branco.
+8. Basicamente as 3 principais, imagens, gifs e videos.
+9. Vídeos com áudio que dão play automaticamente.
 
 **Conclusão**
 
