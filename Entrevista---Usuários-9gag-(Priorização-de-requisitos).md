@@ -89,7 +89,7 @@ Utilizando a tecnica de entrevista para elicitação de requisitos foi possível
 
 1.5 – O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. [Would have]
 
-#### Requisitos Não Funcionais** 
+#### Requisitos Não Funcionais
 
 2.1- E considerado inadequado conteúdo chocante ou que promovem ódio, intolerância, discriminação ou violência.
  
