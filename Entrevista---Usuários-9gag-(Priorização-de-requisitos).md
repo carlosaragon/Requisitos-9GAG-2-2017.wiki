@@ -80,7 +80,8 @@ Utilizando a tecnica de entrevista para elicitação de requisitos foi possível
 
 1.2 – O sistema deve permitir a publicação de imagens, videos e gifs. [Must have]
 
-1.3 – Os usuários do sistema poderão reportar posts inadequados.  [Shoud have](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Usuarios-V0)
+1.3 – Os usuários do sistema poderão reportar posts inadequados.  [Shoud have] -
+[RichPicture-Usuarios-V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Usuarios-V0)
 
 1.4 – O sistema deverá permitir que usuários coloquem o post em uma ou mais das categorias disponíveis. [Shoud have]
 
