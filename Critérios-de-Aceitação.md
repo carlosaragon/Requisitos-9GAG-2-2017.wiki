@@ -5,18 +5,19 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |30/09/17| Iasmin Mendes | 0.1  | Estrutura da Página |
-|01/10/17| Daniel Marques | 0.2  | Adicionado links da US22 à US28 |
+|01/10/17| Daniel Marques | 0.2  | Adicionando links da US22 à US28 |
 |02/10/17| Ateldy Brasil | 0.3  | Adicionando links da US29 à US35 |
+|05/11/17| Ateldy Brasil | 1.0  | Adicionando links da US01 à US07, US41 e US42 |
 
 ## Critérios de Aceitação por _User Story_
 
-* [US01 - Cadastrar com E-mail]
-* [US02 - Cadastrar pelo Google +]
-* [US03 - Cadastrar pelo Facebook]
-* [US04 - Fazer login pelo email]
-* [US05 - Fazer login pelo Facebook]
-* [US06 - Fazer login pelo Google +]
-* [US07 - Deslogar]
+* [US01 - Cadastrar com E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/42)
+* [US02 - Cadastrar pelo Google +](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/45)
+* [US03 - Cadastrar pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/47)
+* [US04 - Fazer login pelo email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/43)
+* [US05 - Fazer login pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/44)
+* [US06 - Fazer login pelo Google +](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/46)
+* [US07 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/48)
 * [US08 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/1)
 * [US09 - Fazer postagem de video](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/2)
 * [US10 - Fazer postagem de gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/3)
@@ -50,5 +51,5 @@
 * [US38 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/32)
 * [US39 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/33)
 * [US40 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/31)
-* [US41 - Manter modo noturno]
-* [US42 - Voltar ao topo]
+* [US41 - Manter modo noturno](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/50)
+* [US42 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49)
