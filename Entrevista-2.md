@@ -66,25 +66,3 @@ Popularidade do sistema de categorias.
 importância do sistema de popularidade de posts.
 
 ---
-
-Entrevista 2
-
-O entrevistado é aluno da UnB do curso de engenharia elétrica e tem 23 anos.
-
-Você já foi ou é usuário do 9Gag?
-“Já acessei o site algumas vezes, mas acompanho pelo facebook mesmo.”
-	
-Qual a sua opinião sobre os perfis do 9Gag nas redes sociais?
-“As postagens são sempre muito boas e eles parecem se preocupar em postar coisa engraçadas, eles também são bem ativos e postam bastante .”
-
-Qual o seu motivo pra mesmo que esporadicamente ainda acessar o site do 9Gag?
-“Além de ter muitos memes concentrado la, as categorias ajudam bastante pra direcionar pros temas que eu gosto mais.”
-
-Conclusões
-Ao analisar a entrevista com o usuário esporádico que faz parte do grupo demográfico alvo do site  podemos chegar a conclusões sobre o contexto e os principais requisitos do sistema de acordo com a visão de determinado usuário:
-
-Importância dos perfis em redes sociais do próprio 9Gag que compartilhamento conteúdo.
-Login no site a partir de redes sociais.
-Opção de compartilhamento direto.
-Popularidade do sistema de categorias.
-importância do sistema de popularidade de posts.
