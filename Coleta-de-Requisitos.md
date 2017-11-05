@@ -1,4 +1,4 @@
-# 1º Coleta de Requisitos
+# Coleta de Requisitos
 
 ## Histórico de Revisão
 
