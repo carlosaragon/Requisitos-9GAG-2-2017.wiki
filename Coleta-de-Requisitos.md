@@ -20,7 +20,7 @@ Apresentar os resultados das técnicas de Brainstorming e Introspecção aplicad
 Segue as técnincas aplicadas para a coleta de requisitos:
 
 * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
-* [Introspectção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
+* [Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
 * [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
 * [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario)
 * [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
