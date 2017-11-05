@@ -1,5 +1,12 @@
 # Coleta de Requisitos
 
+## Histórico de Revisão
+
+| Data | Responsável |Versão | Mudança realizada |
+|---|---|---|---|
+|**04/09/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Relatdo do processo de Instrospecção |
+---
+
 ## Introspecção
 
 A introspecção foi realizada por alguns membros do grupo, sobre os resultados coletados durante o _Brainstorming_, visando entender como se daria o fluxo de utilização da aplicação.
