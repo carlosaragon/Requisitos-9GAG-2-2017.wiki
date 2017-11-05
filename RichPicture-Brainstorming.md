@@ -1,4 +1,4 @@
-## RichPicture: Brainstorming - Versão 0
+## RichPicture: Brainstorming - Versão 0.1
 
 Este RichPicture visa relatar como foi realizado o brainstorming e todos os pontos abordados.
 
