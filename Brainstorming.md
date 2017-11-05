@@ -24,9 +24,9 @@ Entrevista fechada com usuários do 9gag
 
 **Entrevistados**
 
-*1- Daniel Corso Semple – Usuario não cadastrado do 9gag – Estudante de Arquitetura -UnB.;
-*2- Joao Pedro Ricart – Usuario cadastrado do 9gag – Estudante de Biotecnologia -UnB;
-*3- Yero Tavora – Usuario cadastrado do 9gag – Estudante de Ciencia da Computação – UnB.
+1. Daniel Corso Semple – Usuario não cadastrado do 9gag – Estudante de Arquitetura -UnB.;
+2. Joao Pedro Ricart – Usuario cadastrado do 9gag – Estudante de Biotecnologia -UnB;
+3. Yero Tavora – Usuario cadastrado do 9gag – Estudante de Ciencia da Computação – UnB.
 
 **Respostas:**
 
