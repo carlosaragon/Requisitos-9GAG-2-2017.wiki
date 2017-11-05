@@ -1,0 +1,1 @@
+![](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/RichPicture-Complementar-Usuarios-V0.JPG)
