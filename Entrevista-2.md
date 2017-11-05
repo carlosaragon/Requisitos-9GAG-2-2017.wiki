@@ -1,4 +1,4 @@
-Bruno Matias Casas - 150051212
+Carlos Aragon
 
 Entrevista fechada com usuários do 9gag
 
