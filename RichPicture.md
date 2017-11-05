@@ -10,3 +10,4 @@ Segue os RichPictures elaborados durante o processo de contextualização sobre 
  * [RichPicture: Brainstorming - Versão 0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Brainstorming)
  * [RichPicture: Investidores - Versão 0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Investidores-V0.1)
 
+
