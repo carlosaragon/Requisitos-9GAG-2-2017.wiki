@@ -6,14 +6,15 @@
 **RichPitures**
  * [RichPicture Geral V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Geral-V0)
  * [RichPicture Usuarios V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Usuarios-V0)
+ * [RichPicture Complementar Usuarios V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Complementar-Usuarios-V0)
 
 
 **Coleta de Requisitos**
   * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
   * [Introspectção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
   * [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
-* [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario)
-* [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
+  * [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario)
+  * [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Lexicos)
 
 ---
 
