@@ -13,9 +13,10 @@ Entrevista fechada com usuários do 9gag
 1. O layout claro do site te deixa com a sensação de vistas cansadas mais rapidamente ?
 1. Quais tipos de formato você gostaria de publicar um meme?
 1. Você se sente incomodado com alguns certos tipos de publicações? Se sim, quais?
-**Respostas:**
 
-### Entrevista 1
+### Respostas
+
+#### Entrevista 1
 
 **Entrevistado**: Daniel Corso Semple – Usuario não cadastrado do 9gag – Estudante de Arquitetura -UnB.
 
@@ -29,7 +30,9 @@ Entrevista fechada com usuários do 9gag
 8. Não utilizo a ferramenta de postar memes, mas imagino que quanto mais ter formatos para memes melhor.
 9. fico incomodado com publicações e comentarios preconceituosos.
 
-### Entrevista 2
+---
+
+#### Entrevista 2
 
 **Entrevistado**: Joao Pedro Ricart – Usuario cadastrado do 9gag – Estudante de Biotecnologia -UnB.
 
@@ -43,7 +46,9 @@ Entrevista fechada com usuários do 9gag
 8. Formatos como video, gif e imagem, tudo que um meme precisa.
 9. Postagens inadequadas em geral.
 
-### Entrevista 3
+---
+
+#### Entrevista 3
 
 **Entrevistado**: Yero Tavora – Usuario cadastrado do 9gag – Estudante de Ciencia da Computação – UnB.
 
@@ -57,11 +62,15 @@ Entrevista fechada com usuários do 9gag
 8. Basicamente as 3 principais, imagens, gifs e videos.
 9. Vídeos com áudio que dão play automaticamente.
 
+---
+
 ### Conclusão
 
 Como visto, é possível concluir que usuarios preferem utilizar o 9gag muito pela comunidade, organização, como categorização de posts e layout do site, memes variados de qualidade e pouco conteudo ruim ou inadequado.
 
 Com isso foi possível deixar claro alguns requisitos, tanto funcionais quando não funcionais, para o sitema, expondo-os mais ainda. E ainda suas prioridades.
+
+---
 
 ### Resultados Obtidos
 
@@ -80,7 +89,7 @@ Utilizando a tecnica de entrevista para elicitação de requisitos foi possível
 
 1.5 – O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. [Would have]
 
-**2. Requisitos Não Funcionais** 
+#### Requisitos Não Funcionais
 
 2.1- E considerado inadequado conteúdo chocante ou que promovem ódio, intolerância, discriminação ou violência.
  
