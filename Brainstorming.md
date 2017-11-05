@@ -2,7 +2,7 @@ Bruno Matias Casas - 150051212
 
 Entrevista fechada com usuários do 9gag
 
-Questões
+**Questões**
 
 1- Qual a frequencia que você usa o 9GAG ?
 
@@ -22,13 +22,13 @@ Questões
 
 9- Você se sente incomodado com alguns certos tipos de publicações? Se sim, quais?
 
-Entrevistados
+**Entrevistados**
 
-1- Daniel Corso Semple – Usuario não cadastrado do 9gag – Estudante de Arquitetura -UnB.;
-2- Joao Pedro Ricart – Usuario cadastrado do 9gag – Estudante de Biotecnologia -UnB;
-3- Yero Tavora – Usuario cadastrado do 9gag – Estudante de Ciencia da Computação – UnB.
+*1- Daniel Corso Semple – Usuario não cadastrado do 9gag – Estudante de Arquitetura -UnB.;
+*2- Joao Pedro Ricart – Usuario cadastrado do 9gag – Estudante de Biotecnologia -UnB;
+*3- Yero Tavora – Usuario cadastrado do 9gag – Estudante de Ciencia da Computação – UnB.
 
-Respostas
+**Respostas:**
 
 Entrevistado 1:
 
