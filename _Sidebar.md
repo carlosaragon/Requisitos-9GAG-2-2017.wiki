@@ -3,6 +3,9 @@
 * [Home](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki)
 * [Plano de Elicitação de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Plano-de-Elicitação-de-Requisitos)
 
+**RichPitures**
+ * [RichPicture Geral V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Geral-V0)
+
 **Coleta de Requisitos**
   * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
   * [Introspectção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
