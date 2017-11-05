@@ -2,15 +2,8 @@
 
 * [Home](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki)
 * [Plano de Elicitação de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Plano-de-Elicitação-de-Requisitos)
-
-**RichPitures**
- * [RichPicture Geral V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Geral-V0)
- * [RichPicture Usuarios V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Usuarios-V0)
- * [RichPicture Complementar Usuarios V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Complementar-Usuarios-V0)
-
-
-**Coleta de Requisitos**
-  * [Resultados da Coleta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Coleta-de-Requisitos)
+* [RichPicture Geral](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture)
+* [Coleta de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Coleta-de-Requisitos)
 
 ---
 
