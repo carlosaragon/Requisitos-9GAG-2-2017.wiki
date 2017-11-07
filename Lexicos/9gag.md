@@ -5,7 +5,7 @@
   </tr>
   <tr>
     <th>Noção:</th>
-    <td>Site de conteúdo humorístico. O nome é por causa que originalmente a pagina mostrava nove publicações (gag).</td>
+    <td>Site de conteúdo humorístico. O nome é por causa que originalmente a pagina mostrava nove publicações ([gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme).</td>
   </tr>
   <tr>
     <th>Classificação:</th>
