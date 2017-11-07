@@ -1,22 +1,22 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <th>9gag</th>
+    <td>9gag</td>
   </tr>
   <tr>
-    <td>Noção:</td>
+    <th>Noção:</th>
     <td>Site de conteúdo humorístico. O nome é por causa que originalmente a pagina mostrava nove publicações (gag).</td>
   </tr>
   <tr>
-    <td>Classificação:</td>
+    <th>Classificação:</th>
     <td>Objeto</td>
   </tr>
   <tr>
-    <td>Impacto(s):</td>
+    <th>Impacto(s):</th>
     <td>Sistema completo.</td>
   </tr>
   <tr>
-    <td>Sinônimo(s):</td>
+    <th>Sinônimo(s):</th>
     <td></td>
   </tr>
 </table>
