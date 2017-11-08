@@ -1,3 +1,10 @@
+## Histórico de Revisão
+
+| Data | Responsável |Versão | Mudança realizada |
+|---|---|---|---|
+|05/11/17| Bruno Matias Casas | 0.1  | Configurar minha conta - UC35 - Criado |
+|08/11/17| Bruno Matias Casas | 0.2  | Manter modo noturno - UC37 - Criado |
+
 # Casos de Uso
 
   * [UC01 - Cadastrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC01)
