@@ -32,3 +32,4 @@
   * [UC34 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC34)
   * [UC35 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC35)
   * [UC36 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)
+  * [UC37 - Manter modo noturno](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC37)
