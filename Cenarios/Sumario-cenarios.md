@@ -6,7 +6,7 @@
   * [Logar com e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-email)
   * [Logar com google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-google+)
   * [Logar com facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Facebook)
-    * [não ter conta no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/não-ter-conta-no facebook)
+    * [não ter conta no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/não-ter-conta-no-facebook)
     * [facebook não conectado no computador](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/facebook-não-conectado-no-computador)
 * [Comentar post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-post)
 * [Compartilhar meme no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-facebook)
