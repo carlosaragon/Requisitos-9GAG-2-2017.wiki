@@ -25,6 +25,6 @@
   * [[Dar downvote em um post]]
   * [[Dar upvote em um post]]
 * [[Comentar post]]
-* [Compartilhar meme no facebook]]
+* [[Compartilhar meme no facebook]]
   * [[escolher compartilhar no facebook pelas opções]]
-* [[Ter sua conta do 9gag vinculada ao facebook]}
+* [[Ter sua conta do 9gag vinculada ao facebook]]
