@@ -23,5 +23,4 @@ Segue as técnincas aplicadas para a coleta de requisitos:
 * [Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
 * [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
 * [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação)
-* [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario-cenarios)
-* [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario-lexicos)
+
