@@ -7,7 +7,7 @@
 ## Sumário de Cenários
 
 * [[CN01] - Registrar com e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Registrar-com-email)
-* [[[CN02] - Registrar por rede social]]
+* [[CN02] - Registrar por rede social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Registrar-por-rede-social)
   * [[[CN18] - Registrar com o Googole+]]
   * [[[CN19] - Registrar com o Facebook]]
 * [[CN03] - Logar no 9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-no-9gag)
