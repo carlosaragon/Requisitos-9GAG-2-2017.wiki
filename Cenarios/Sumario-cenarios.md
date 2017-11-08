@@ -41,7 +41,7 @@
   * [[[CN13] - escolher compartilhar no facebook pelas opções]]
   * [[[CN34] - Compartilhar postagem por e-mail]]
 * [[[CN17] - Ter sua conta do 9gag vinculada ao facebook]]
-* [[[CN35] - Denunciar postagem] 
+* [[[CN35] - Denunciar postagem]] 
 * [[[CN36] - Mutar Usuário]]
 * [[[CN37] - Pesquisar um post]]
 * [[[CN38] - Acessar meu perfil]]
