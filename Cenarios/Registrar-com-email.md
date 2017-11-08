@@ -1,3 +1,12 @@
+## Histórico de Revisão
+| Data | Responsável |Versão | Mudança realizada |
+|---|---|---|---|
+|**09/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Criação do Cenário |
+
+---
+
+## CN02 - Registrar por Rede Social
+
 | Título: | Registrar com [e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email) |
 |:-------:| -------------------- |
 | **Objetivo:** | [Registrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cadastrar) uma conta no site [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) com [e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email) |
