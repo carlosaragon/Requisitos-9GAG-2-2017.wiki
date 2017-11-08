@@ -14,8 +14,8 @@
   * [[CN04] - Logar com e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-email)
   * [[CN05] - Logar com google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Google-Plus)
   * [[CN06] - Logar com facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Facebook)
-    * [[[CN07] - não ter conta no facebook]](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/N%C3%A3o-ter-conta-no-facebook)
-    * [[[CN08] - facebook não conectado no computador]](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook-n%C3%A3o-conectado-no-computador)
+    * [[CN07] - não ter conta no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/N%C3%A3o-ter-conta-no-facebook)
+    * [[CN08] - facebook não conectado no computador](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook-n%C3%A3o-conectado-no-computador)
 * [[[CN20] - Deslogar]]
 * [[[CN09] - Postar um meme]]
   * [[[CN10] - Criar um meme]]
@@ -27,7 +27,7 @@
 * [[[CN14] - Classificar um post]]
   * [[[[CN15] - Dar downvote em um post]]
   * [[[CN16] - Dar upvote em um post]]
-* [[[CN11] - Comentar post]](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar-uma-postagem)
+* [[CN11] - Comentar post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar-uma-postagem)
   * [[[CN25] - Comentar post com gif]]
   * [[[CN26] - Comentar post com imagem]]
   * [[[CN27] - Visualizar comentários]]
