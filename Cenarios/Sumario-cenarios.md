@@ -25,8 +25,8 @@
 * [[[CN24] - Visualizar Postagem]]
   * [[[CN24] - Visualizar postagem por categoria]]
 * [[[CN14] - Classificar um post]]
-  * [[[[CN15] - Dar downvote em um post]]
-  * [[[CN16] - Dar upvote em um post]]
+  * [[CN15] - Dar downvote em um post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Dar-downvote-em-um-post)
+  * [[CN16] - Dar upvote em um post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Dar-update-em-um-post)
 * [[CN11] - Comentar post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar-uma-postagem)
   * [[[CN25] - Comentar post com gif]]
   * [[[CN26] - Comentar post com imagem]]
