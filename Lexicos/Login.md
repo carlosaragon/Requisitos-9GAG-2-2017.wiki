@@ -1,6 +1,6 @@
 | Nome: | login |
 |:-----:| ----- |
-| **Noção:** | Requisito que o usuário deve cumprir para que possa utilizar as funcionalidades internas do sistema, que seria entrar sua conta já cadastrada anteriormente. |
+| **Noção:** | Requisito que o usuário deve cumprir para que possa utilizar as funcionalidades internas do sistema, que seria entrar na sua conta já cadastrada anteriormente. |
 | **Classificação:** | Verbo |
 | **Impacto(s):** | O usuário realiza login no sistema.<br>Para poder realizar uma [postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) o usuário necessita realizar login. O usuário pode realizar login por meio de contas de redes sociais ([Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook) e [Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/GooglePlus)). |
 | **Sinônimo(s):** | entrar, logar, fazer login, logado, logada, logar no sistema. |
