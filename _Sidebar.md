@@ -4,6 +4,8 @@
 * [Plano de Elicitação de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Plano-de-Elicitação-de-Requisitos)
 * [RichPictures](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture)
 * [Coleta de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Coleta-de-Requisitos)
+* [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario-lexicos)
+* [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Sumario-cenarios)
 
 ---
 
