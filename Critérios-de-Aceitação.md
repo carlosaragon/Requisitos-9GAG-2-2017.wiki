@@ -9,6 +9,7 @@
 |02/10/17| Ateldy Brasil | 0.3  | Adicionando links da US29 à US35 |
 |05/11/17| Ateldy Brasil | 1.0  | Adicionando links da US01 à US07, US41 e US42 |
 |05/11/17| Daniel Marques | 1.1  | Adicionando link da US43 |
+|05/11/17| Bruno Matias Casas | 1.2  | Atualizando US40 |
 
 ## Critérios de Aceitação por _User Story_
 
