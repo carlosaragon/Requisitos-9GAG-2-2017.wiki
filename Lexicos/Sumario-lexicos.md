@@ -14,6 +14,7 @@
 1. [Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/GooglePlus)
 1. [Hot](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Hot)
 1. [Login](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Login)
+1. [Logado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logado)
 1. [Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme)
 1. [Postar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar)
 1. [[Pinterest]]

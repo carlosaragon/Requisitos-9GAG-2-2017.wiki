@@ -11,7 +11,7 @@
   * [[[CN18] - Registrar com o Googole+]]
   * [[[CN19] - Registrar com o Facebook]]
 * [[CN03] - Logar no 9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-no-9gag)
-  * [[[CN04] - Logar com e-mail]]
+  * [[CN04] - Logar com e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-email)
   * [[[CN05] - Logar com google+]]
   * [[CN06] - Logar com facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Facebook)
     * [[[CN07] - não ter conta no facebook]]
