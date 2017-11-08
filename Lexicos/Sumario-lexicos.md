@@ -14,7 +14,7 @@
 
 * [Email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email)
 
-* [Facebok](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook)
+* [Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook)
 
 * [Fresh](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Fresh)
 
