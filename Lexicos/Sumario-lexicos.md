@@ -5,7 +5,8 @@
 1. [Cadastrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado)
 1. [Captcha](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Captcha)
 1. [Compartilhar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar)
-1. [[Comentário]]
+1. [Comentar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar)
+1. [Comentário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentario)
 1. [Downvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Downvote)
 1. [Email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email)
 1. [Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook)
@@ -17,10 +18,10 @@
 1. [Logado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logado)
 1. [Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme)
 1. [Postar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar)
-1. [[Pinterest]]
+1. [Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Pinterest)
 1. [Rede social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Rede-Social)
 1. [Report](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Report)
 1. [Repost](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Repost)
 1. [Trending](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Trending)
-1. [[Twitter]]
+1. [Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Twitter)
 1. [Upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote)
