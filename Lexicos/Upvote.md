@@ -1,0 +1,6 @@
+| Nome: | upvote |
+|:-----:| ------ |
+| **Noção:** | Sinalizar que gostou de uma [publicação](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
+| **Classificação:** | Verbo |
+| **Impacto(s):** | Dar upvote em um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
+| **Sinônimo(s):** | curtir, like, votagem positiva, voto positivo. |
