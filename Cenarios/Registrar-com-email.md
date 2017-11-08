@@ -5,7 +5,7 @@
 
 ---
 
-## CN02 - Registrar por Rede Social
+## CN02 - Registrar com E-mail
 
 | Título: | [Registrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cadastrar) com [e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email) |
 |:-------:| -------------------- |
