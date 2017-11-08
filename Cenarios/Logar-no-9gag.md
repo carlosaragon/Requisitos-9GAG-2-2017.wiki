@@ -1,7 +1,7 @@
 | Título | Logar no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) |
 |:------:| ------------- |
 | **Objetivo:** | Acessar conta já cadastrada no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) |
-| **Contexto:** | Local - Página principal do site <br> Tempo - Qualquer momento do dia <br> Pré Condição - ter acesso à internet e ao [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e ter conta cadastrada |
+| **Contexto:** | **Local** - Página principal do site <br> **Tempo** - Qualquer momento do dia <br> **Pré Condição** - ter acesso à internet e ao [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e ter conta cadastrada |
 | **Atores:** | Usuário não [cadastrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) |
 | **Recursos:** | Acesso à internet, acesso ao [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e conta registrada no site |
 | **Exceção:** | E-mail inválido (não ter e-mail, e-mail digitado já está [cadastrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) e erro de preenchimento do campo e-mail) e errar [captcha](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Captcha), não aceitar os termos de uso |
