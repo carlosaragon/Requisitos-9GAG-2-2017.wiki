@@ -10,7 +10,7 @@
   * [Logar com facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Facebook)
     * [não ter conta no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/não-ter-conta-no-facebook) [x]
     * [facebook não conectado no computador](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/facebook-não-conectado-no-computador) [x]
-* [Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deslogar)
+* [Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deslogar) [x]
 * [Postar um meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar-um-meme) [x]
   * [Criar um meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Criar-um-meme) [x]
   * [Postar um video](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar-um-video) [x]
