@@ -56,4 +56,3 @@
 * [US41 - Manter modo noturno](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/50)
 * [US42 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49)
 * [US43 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/41)
-* [US44 - Manter modo noturno]
