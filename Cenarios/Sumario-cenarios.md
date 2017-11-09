@@ -16,7 +16,7 @@
   * [[CN06] - Logar com facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Facebook)
     * [[CN07] - não ter conta no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/N%C3%A3o-ter-conta-no-facebook)
     * [[CN08] - facebook não conectado no computador](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook-n%C3%A3o-conectado-no-computador)
-* [[[CN20] - Deslogar]]
+* [[CN20] - Deslogar do 9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deslogar-do-9gag)
 * [[[CN09] - Postar um meme]]
   * [[[CN10] - Criar um meme]]
   * [[[CN21] - Postar um vídeo]]
