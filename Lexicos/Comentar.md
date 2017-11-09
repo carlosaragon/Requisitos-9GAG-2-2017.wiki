@@ -1,3 +1,5 @@
+## L06 - Comentar
+
 | Nome: | comentar |
 |:-----:| -------- |
 | **Noção:** | Argumentar sua opinião ou observação sobre determinado [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) |
