@@ -7,7 +7,7 @@
 
 ## CN10 - Criar um Meme
 
-| Título |  Criar um [Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/meme)) |
+| Título |  Criar um [Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/meme) |
 |:------:| ------------- |
 | **Objetivo:** | Criar um [Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/meme) para [publicar o meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar-um-meme) no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) |
 | **Contexto:** | **Local** - Página principal do [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) <br> **Tempo** - Qualquer momento do dia <br> **Pré Condição** - ter acesso à internet, ao [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e estar [logado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logado) no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag)|
