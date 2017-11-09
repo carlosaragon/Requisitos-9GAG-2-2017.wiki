@@ -14,4 +14,4 @@
 | **Atores:** | Usuário logado ou não logado |
 | **Recursos:** | Postagem, [comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar). |
 | **Exceção:** | Usuário visualiza postagem que não possui [comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar). |
-| **Episódios:** | Usuário visualiza alguma postagem. <br> Usuário utiliza da funcionalidade de [scroll down]() até a página exibir a sessão de [comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar) da postagem.|
+| **Episódios:** | Usuário visualiza alguma postagem. <br> Usuário utiliza da funcionalidade de [scroll down] até a página exibir a sessão de [comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar) da postagem.|
