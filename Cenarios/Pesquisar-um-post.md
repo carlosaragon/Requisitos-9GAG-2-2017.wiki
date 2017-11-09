@@ -6,7 +6,7 @@
 
 ## CN37 - Pesquisar um post
 
-| Título: | Mutar Usuário |
+| Título: | Pesquisar um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) |
 |:-------:| ------------- |
 | **Objetivo:** | Pesquisar uma postagem publicada no [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) pela [[tag]] ou título. |
 | **Contexto:** | **Local** - Página de categoria de [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) do [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) <br> **Tempo** - Qualquer momento do dia  <br> **Pré Condição** - ter acesso a internet e ao [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e o usuário desejar pesquisar uma [postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
