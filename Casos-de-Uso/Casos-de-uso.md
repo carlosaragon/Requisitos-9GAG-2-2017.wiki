@@ -4,6 +4,7 @@
 |---|---|---|---|
 |05/11/17| Bruno Matias Casas | 0.1  | Configurar minha conta - UC35 - Criado |
 |08/11/17| Bruno Matias Casas | 0.2  | Manter modo noturno - UC37 - Criado |
+|09/11/17| Bruno Matias Casas | 0.3  | Manter modo noturno - UC37 - Deletado |
 
 # Casos de Uso
 
@@ -39,4 +40,3 @@
   * [UC34 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC34)
   * [UC35 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC35)
   * [UC36 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)
-  * [UC37 - Manter modo noturno](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC37)
