@@ -52,4 +52,4 @@
   * [[[CN43] - Acessar meus upvotes]]
   * [[[CN44] - Acessar meus comentários]]
 * [[[CN45] - Configurar minhas informações de perfil]]
-* [[[CN46] - Modo noturno]]
+
