@@ -44,7 +44,7 @@
 * [[[CN35] - Denunciar postagem]] 
 * [[[CN36] - Mutar Usuário]]
 * [[[CN37] - Pesquisar um post]]
-* [[[CN38] - Acessar meu perfil]]
+* [[CN38] - Acessar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/CN38----Acessar-meu-perfil)
   * [[[CN39] - Acessar meus post]]
   * [[[CN40] - Ver overview do perfil]]
   * [[[CN41] - Ver notificações de perfil]]
