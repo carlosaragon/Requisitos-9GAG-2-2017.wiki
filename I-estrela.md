@@ -4,8 +4,6 @@
 |---|---|---|---|
 |09/11/17| Bruno Matias Casas | 0.1  | Criação - SD e SR - Postagem |
 
-## SD ##
-![SD](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/SD_postagem.png)
-
-## SR ##
-![SR](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/SR_postagem.png)
+## I-estrela - Postagem ##
+[SD](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/SD_postagem.png)
+[SR](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/SR_postagem.png)
