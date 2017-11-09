@@ -1,4 +1,4 @@
-## L25 - Rede Social
+## L24 - Rede Social
 
 | Nome: | Rede Social |
 |:-----:| ---- |
