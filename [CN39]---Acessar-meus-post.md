@@ -1,0 +1,17 @@
+## Histórico de Revisão
+| Data | Responsável |Versão | Mudança realizada |
+|---|---|---|---|
+|**09/11/17**| Bruno Matias Casas | 0.1  | Criação do Cenário |
+
+---
+
+## CN39 - Acessar meus posts
+
+| Título |  Acessar meus posts |
+|:------:| ------------- |
+| **Objetivo:** | Acessar pagina de postagens do usuário [registrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). |
+| **Contexto:** | **Local** - Página principal do site <br> **Tempo** - Qualquer momento do dia <br> **Pré Condição** - ter acesso à internet, ao [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e ter um registro no 9gag. |
+| **Atores:** | Usuário [registrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) |
+| **Recursos:** | Conta [registrada](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). <br> Postagem |
+| **Exceção:** | O usuário [registrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) se encontra na pagina de perfil. |
+| **Episódios:** | O usuário [registrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) acessa seu perfil[(CN38)](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/CN38----Acessar-meu-perfil). <br> O usuário clica na aba "Posts". <br> O sistema lista as postagens do usuário [registrado].(https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) |
