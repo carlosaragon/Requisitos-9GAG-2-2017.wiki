@@ -39,7 +39,7 @@
 * [[CN33] - Compartilhar meme no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-facebook)
   * [[[CN12] - Compartilhar meme no facebook]]
   * [[CN13] - escolher compartilhar no facebook pelas opções](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Escolher-compartilhar-no-facebook-pelas-opcoes)
-  * [[[CN34] - Compartilhar postagem por e-mail]]
+  * [[CN34] - Compartilhar postagem por e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-por-email)
 * [[[CN17] - Ter sua conta do 9gag vinculada ao facebook]]
 * [[[CN35] - Denunciar postagem]] 
 * [[[CN36] - Mutar Usuário]]
