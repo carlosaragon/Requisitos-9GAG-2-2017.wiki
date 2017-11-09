@@ -1,4 +1,4 @@
-## L2 - Cadastrar
+## L02 - Cadastrar
 | Nome: | cadastrar |
 |:-----:| --------- |
 | **Noção:** | Criar uma conta no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). |
