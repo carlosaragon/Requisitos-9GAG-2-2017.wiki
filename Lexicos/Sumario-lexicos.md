@@ -18,6 +18,7 @@
 1. [L15 - Login](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Login)
 1. [L25 - Logado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logado)
 1. [L16 - Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme)
+1. [L27 - Postado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postado)
 1. [L17 - Postar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar)
 1. [L18 - Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Pinterest)
 1. [L24 - Rede social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Rede-Social)
