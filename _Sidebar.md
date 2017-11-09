@@ -5,6 +5,7 @@
 
 **Pré-Rastreabilidade**
   * [RichPictures](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture)
+  * [Argumentação](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao)
 
 ---
 
