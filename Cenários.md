@@ -43,7 +43,7 @@
 * [[[CN17] - Ter sua conta do 9gag vinculada ao facebook]]
 * [[CN35] - Denunciar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Denunciar-postagem)
 * [[[CN36] - Mutar Usuário]]
-* [[CN37] - Pesquisar um post]((https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Pesquisar-um-post)
+* [[CN37] - Pesquisar um post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Pesquisar-um-post)
 * [[CN38] - Acessar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/CN38----Acessar-meu-perfil)
   * [[CN39] - Acessar meus post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/CN39---Acessar-meus-post)
   * [[CN40] - Ver overview do perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/CN40---Ver-overview-do-perfil)
