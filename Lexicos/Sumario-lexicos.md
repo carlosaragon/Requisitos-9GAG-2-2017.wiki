@@ -7,6 +7,7 @@
 1. [Compartilhar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar)
 1. [Comentar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar)
 1. [Comentário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentario)
+1. [Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deslogar)
 1. [Downvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Downvote)
 1. [Email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email)
 1. [Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook)
