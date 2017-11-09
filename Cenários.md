@@ -31,7 +31,7 @@
   * [[CN25] - Comentar post com gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar-post-com-gif)
   * [[CN26] - Comentar post com imagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar-post-com-imagem)
   * [[CN27] - Visualizar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-coment%C3%A1rios)
-  * [[[CN28] - Visualizar comentários por categoria]]
+  * [[CN28] - Visualizar comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-coment%C3%A1rios-por-categoria)
   * [[[CN29] - Responder comentários]]
   * [[[CN30] - Classificar comentários]]
   * [[[CN31] - Deletar comentários]]
