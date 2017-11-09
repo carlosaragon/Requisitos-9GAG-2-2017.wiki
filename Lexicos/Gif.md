@@ -1,3 +1,5 @@
+## L12 - Gif
+
 | Nome: | gif |
 |:-----:| --- |
 | **Noção:** | É um formato de imagem com animações. |
