@@ -1,6 +1,7 @@
 # Sumário de Léxicos
 
 1. [L01 - 9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag)
+1. [LXX - Avatar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Avatar)
 1. [L02 - Cadastrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cadastrar)
 1. [L03 - Cadastrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado)
 1. [L04 - Captcha](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Captcha)
@@ -29,4 +30,5 @@
 1. [LXX - Tag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Tag)
 1. [L21 - Trending](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Trending)
 1. [L22 - Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Twitter)
+1. [LXX - Upload](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upload)
 1. [L23 - Upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote)
