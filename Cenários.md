@@ -23,7 +23,7 @@
   * [[CN22] - Postar um gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar-um-gif)
 * [[CN23] - Apagar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Apagar-Postagem)
 * [[CN24] - Visualizar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-Postagem)
-  * [[[CN24] - Visualizar postagem por categoria]]
+  * [[CN47] - Visualizar postagem por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/CN47---Visualizar-postagem-por-categoria)
 * [[CN14] - Classificar um post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Classificar-um-post)
   * [[CN15] - Dar downvote em um post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Dar-downvote-em-um-post)
   * [[CN16] - Dar upvote em um post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Dar-update-em-um-post)
