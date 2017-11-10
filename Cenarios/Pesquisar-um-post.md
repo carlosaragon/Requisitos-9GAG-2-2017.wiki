@@ -8,7 +8,7 @@
 
 | Título: | Pesquisar um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) |
 |:-------:| ------------- |
-| **Objetivo:** | Pesquisar uma postagem publicada no [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) pela [[tag]] ou título. |
+| **Objetivo:** | Pesquisar uma postagem publicada no [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) pela [tag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Tag) ou título. |
 | **Contexto:** | **Local** - Página de categoria de [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) do [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) <br> **Tempo** - Qualquer momento do dia  <br> **Pré Condição** - ter acesso a internet e ao [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e o usuário desejar pesquisar uma [postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
 | **Atores:** | Usuário e Sistema |
 | **Recursos:** | Acesso a internet e ao [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag), [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) [publicado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar) no [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e dado de pesquida do [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
