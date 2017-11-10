@@ -14,4 +14,4 @@
 | **Atores:** | Usuário cadastrado. |
 | **Recursos:** | Conta registrada no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). |
 | **Exceção:** | Usuário tenta dar [downvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Downvote) um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) que ele já deu [downvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Downvote). |
-| **Episódios:** | Usuário cadastrado visualiza um [post].<br>  Usuário cadastrado da [downvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Downvote) no [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
+| **Episódios:** | Usuário cadastrado visualiza um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme).<br>  Usuário cadastrado da [downvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Downvote) no [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
