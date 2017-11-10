@@ -53,6 +53,6 @@
 * [US38 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/32)
 * [US39 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/33)
 * [US40 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/31)
-* [US41 - Manter modo noturno](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/50)
-* [[[US42 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49)]]
+[[* [US41 - Manter modo noturno](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/50)]]
+* [US42 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49)]
 * [US43 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/41)
