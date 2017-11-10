@@ -5,7 +5,7 @@
 
 ---
 
-## CN47 - Visualizar Postagens por Categoria
+## CN46 - Visualizar Postagens por Categoria
 
 | Título |  Visualizar [postagens](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) |
 |:------:| ------------- |
