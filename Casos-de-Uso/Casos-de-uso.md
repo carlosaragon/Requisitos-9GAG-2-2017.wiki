@@ -2,10 +2,10 @@
 
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
-| **05/11/17** | Bruno Matias Casas | 0.1  | Configurar minha conta - UC35 - Criado |
-| **05/11/17** | Daniel Marques | 0.2 | UC36 - Configurar meu perfil - Criado |
-| **08/11/17** | Bruno Matias Casas | 0.3  | Manter modo noturno - UC37 - Criado |
-| **09/11/17** | Bruno Matias Casas | 0.4  | Manter modo noturno - UC37 - Deletado |
+| **05/11/17** | Bruno Matias Casas | 0.1  | Criado UC35 - Configurar minha conta |
+| **05/11/17** | Daniel Marques | 0.2 | Criado UC36 - Configurar meu perfil |
+| **08/11/17** | Bruno Matias Casas | 0.3  | Criado UC37 - Manter modo noturno |
+| **09/11/17** | Bruno Matias Casas | 0.4  | Deletado UC37 - Manter modo noturno |
 
 # Casos de Uso
 
