@@ -1,7 +1,7 @@
 ## Histórico de Revisão
 | Data | Responsável | Versão | Mudança realizada |
 | ---- | ----------- | ------ | ----------------- |
-| **09/11/17** |  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Criação do Cenário |
+| **09/09/17** |  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Criação do Cenário |
 | **09/11/17** | Daniel Marques  | 1.0 | Alteração da pré condição e adição de mais recursos |
 ---
 
