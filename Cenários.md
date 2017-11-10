@@ -32,10 +32,10 @@
   * [[CN26] - Comentar post com imagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar-post-com-imagem)
   * [[CN27] - Visualizar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-coment%C3%A1rios)
   * [[CN28] - Visualizar comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-coment%C3%A1rios-por-categoria)
-  * [[[CN29] - Responder comentários]]
-  * [[[CN30] - Classificar comentários]]
-  * [[[CN31] - Deletar comentários]]
-  * [[[CN32] - Denunciar comentários]]
+  * [[CN29] - Responder comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Responder-coment%C3%A1rios)
+  * [[CN30] - Classificar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Classificar-coment%C3%A1rios)
+  * [[CN31] - Deletar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deletar-coment%C3%A1rios)
+  * [[CN32] - Denunciar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Denunciar-coment%C3%A1rios)
 * [[CN33] - Compartilhar meme no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-facebook)
   * [[[CN12] - Compartilhar meme no facebook]]
   * [[CN13] - escolher compartilhar no facebook pelas opções](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Escolher-compartilhar-no-facebook-pelas-opcoes)
