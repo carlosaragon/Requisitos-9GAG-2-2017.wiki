@@ -1,5 +1,3 @@
-<span style="color:red"><a href="">oi</a></span>
-
 ## Histórico de Revisão
 
 | Data | Responsável |Versão | Mudança realizada |
