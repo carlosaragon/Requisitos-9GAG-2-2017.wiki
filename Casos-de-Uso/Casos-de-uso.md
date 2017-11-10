@@ -1,10 +1,11 @@
 ## Histórico de Revisão
 
-| Data | Responsável |Versão | Mudança realizada |
-|---|---|---|---|
-|05/11/17| Bruno Matias Casas | 0.1  | Configurar minha conta - UC35 - Criado |
-|08/11/17| Bruno Matias Casas | 0.2  | Manter modo noturno - UC37 - Criado |
-|09/11/17| Bruno Matias Casas | 0.3  | Manter modo noturno - UC37 - Deletado |
+| Data | Responsável | Versão | Mudança realizada |
+|:----:| ----------- | ------ | ----------------- |
+| **05/11/17** | Bruno Matias Casas | 0.1  | Configurar minha conta - UC35 - Criado |
+| **05/11/17** | Daniel Marques | 0.2 | UC36 - Configurar meu perfil - Criado |
+| **08/11/17** | Bruno Matias Casas | 0.3  | Manter modo noturno - UC37 - Criado |
+| **09/11/17** | Bruno Matias Casas | 0.4  | Manter modo noturno - UC37 - Deletado |
 
 # Casos de Uso
 
