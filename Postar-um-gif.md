@@ -9,7 +9,7 @@
 
 | Título |  [Postar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar) um [Gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Gif) |
 |:------:| ------------- |
-| **Objetivo:** | [Postar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar) um [gif]((https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Gif) humorístico no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) para divulgá-lo entre os outros usuários do [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) |
+| **Objetivo:** | [Postar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar) um [gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Gif) humorístico no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) para divulgá-lo entre os outros usuários do [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) |
 | **Contexto:** | **Local** - Página principal do [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) <br> **Tempo** - Qualquer momento do dia <br> **Pré Condição** - ter acesso à internet, ao [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e estar [logado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logado) no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag)|
 | **Atores:** | Usuário [logado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logado) |
 | **Recursos:** | Arquivo de [gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/gif) que será [postado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postado)|
