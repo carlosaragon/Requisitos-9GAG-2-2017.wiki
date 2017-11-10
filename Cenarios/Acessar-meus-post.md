@@ -10,7 +10,7 @@
 | Título |  Acessar meus posts |
 |:------:| ------------- |
 | **Objetivo:** | Acessar pagina de postagens do usuário [registrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). |
-| **Contexto:** | **Local** - Página principal do site <br> **Tempo** - Qualquer momento do dia <br> **Pré Condição** - ter acesso à internet, ao [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag) e ter um registro no 9gag. |
+| **Contexto:** | **Local** - Página principal do site <br> **Tempo** - Qualquer momento do dia <br> **Pré Condição** - ter acesso à internet, e ter acesso e um registro no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). |
 | **Atores:** | Usuário [registrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) |
 | **Recursos:** | Conta [registrada](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). <br> Postagem. |
 | **Exceção:** | O usuário [registrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) se encontra na pagina de perfil. |
