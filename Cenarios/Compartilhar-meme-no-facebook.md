@@ -5,7 +5,7 @@
 | **09/11/17** | Daniel Marques | 1.0 | Adição de mais episódios e adição do ator Sistema no cénario |
 ---
 
-## CN33 - Compartilhar Meme no Facebook
+## CN12 - Compartilhar Meme no Facebook
 
 | Título: | [Compartilhar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar) [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) no [facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook) |
 |:------:| ------------- |
