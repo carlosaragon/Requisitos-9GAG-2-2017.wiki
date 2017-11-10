@@ -21,7 +21,7 @@
   * [[CN10] - Criar um meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Criar-um-meme)
   * [[CN21] - Postar um vídeo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar-um-v%C3%ADdeo)
   * [[CN22] - Postar um gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar-um-gif)
-* [[[CN23] - Apagar Postagem]]
+* [[CN23] - Apagar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Apagar-Postagem)
 * [[[CN24] - Visualizar Postagem]]
   * [[[CN24] - Visualizar postagem por categoria]]
 * [[CN14] - Classificar um post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Classificar-um-post)
