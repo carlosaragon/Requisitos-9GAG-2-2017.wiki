@@ -1,0 +1,8 @@
+## LXX - Cliente de E-mail
+
+| Nome: | Cliente de E-mail |
+|:-----:| ----------------- |
+| **Noção:** |  programa de computador que permite enviar, receber e personalizar mensagens de [e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email). |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | Ao usuário realizar o compartilhamento por [e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email) será aberto o cliente de e-mail, caso instalado em seu computador. |
+| **Sinônimo(s):** |  |
