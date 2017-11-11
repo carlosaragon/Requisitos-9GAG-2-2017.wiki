@@ -9,7 +9,7 @@
 # Sumário de Léxicos
 
 1. [L01 - 9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag)
-1. [LXX - Avatar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Avatar)
+1. [L28 - Avatar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Avatar)
 1. [L02 - Cadastrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cadastrar)
 1. [L03 - Cadastrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado)
 1. [L04 - Captcha](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Captcha)
