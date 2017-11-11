@@ -6,7 +6,7 @@
 | **05/11/17** | Daniel Marques | 0.2 | Criado UC36 - Configurar meu perfil |
 | **08/11/17** | Bruno Matias Casas | 0.3  | Criado UC37 - Manter modo noturno |
 | **09/11/17** | Bruno Matias Casas | 0.4  | Deletado UC37 - Manter modo noturno |
-| **11/11/17** | Bruno Matias Casas | 0.5  | Criado - UC37, 38, 39 E 40 |
+| **11/11/17** | Bruno Matias Casas | 0.5  | Criado - UC39, 40, 41 E 42 |
 
 # Casos de Uso
 
@@ -42,7 +42,7 @@
   * [UC34 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC34)
   * [UC35 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC35)
   * [UC36 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)
-  * [UC39 - Fazer login com redes sociais](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC37)
-      * [UC40 - Logar com o Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC38)
-      * [UC41 - Logar com o Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC38)
-  * [UC42 - Criar meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC40)
+  * [UC39 - Fazer login com redes sociais](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC39)
+      * [UC40 - Logar com o Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC40)
+      * [UC41 - Logar com o Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC41)
+  * [UC42 - Criar meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC42)
