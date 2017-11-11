@@ -1,8 +1,8 @@
-## L01 - 9gag
+## L01 - 9GAG
 
-| Nome: | 9gag |
+| Nome: | 9GAG |
 |:-----:| ---- |
 | **Noção:** | Site de conteúdo humorístico. O nome é por causa que originalmente a pagina mostrava nove publicações ([gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme)). |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | Sistema completo. |
+| **Impacto(s):** | O usuário visualiza contéudo humorístico no 9GAG. <br> O usuário se [cadastra](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cadastrar) no 9GAG. <br> O usuário se [loga](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Login) no 9GAG. <br> O usuário [publica](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar) [memes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) no 9GAG. <br> O usuário [comenta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar) em [posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) no 9GAG. <br> O usuário compartilha [memes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) do 9GAG em redes sociais ([Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook), [Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/GooglePlus), [Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Twitter) e [Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Pinterest)). <br> O usuário pode [denunciar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Report) um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) ofensivo no 9GAG. <br> O [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) é organizado por categoria ([Hot](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Hot), [Trending](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Trending) e [Fresh](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Fresh)) no 9GAG. |
 | **Sinônimo(s):** |  |
