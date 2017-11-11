@@ -51,4 +51,4 @@
   * [[CN42] - Acessar meus downvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Acessar-meus-downvotes)
   * [[CN43] - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Acessar-meus-upvotes)
   * [[CN44] - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Acessar-meus-coment%C3%A1rios)
-* [[[CN45] - Configurar minhas informações de perfil]](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Configurar-minhas-informa%C3%A7%C3%B5es-de-perfil)
+* [[[CN45] - Configurar minhas informações de perfil]] (https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Configurar-minhas-informa%C3%A7%C3%B5es-de-perfil)
