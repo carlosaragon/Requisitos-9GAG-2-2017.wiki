@@ -3,6 +3,7 @@
 | ---- | ----------- | ------ | ----------------- |
 | **09/11/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1 | Criação do Cenário |
 | **09/11/17** | Daniel Marques | 1.0 | Adição de mais episódios e adição do ator Sistema no cénario |
+| **11/11/17** | Bruno Matias | 1.1 | Exceção atualizada |
 ---
 
 ## CN12 - Compartilhar Meme no Facebook
