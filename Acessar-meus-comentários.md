@@ -1,7 +1,7 @@
 ## Histórico de Revisão
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
-|**10/11/17**| Bruno Matias Casas | 0.1  | Criação do Cenário |
+|**11/11/17**| Iasmin Mendes | 0.1  | Criação do Cenário |
 
 ---
 
