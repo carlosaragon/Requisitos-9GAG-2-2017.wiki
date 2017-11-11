@@ -60,4 +60,4 @@
 | RNF09 | O sistema deverá ser disponibilizado em multiplataforma | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF10 | As propragrandas deverão ser supridas por adsense. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
-| RNF12 | {} são considerados conteúdos inapropriados. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
+| RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
