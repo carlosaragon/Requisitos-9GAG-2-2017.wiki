@@ -6,4 +6,4 @@ Seguem as argumentações elaboradas pelo grupo durante o projeto.
 
 * [Postagem de conteudo V0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-Postagem-Conteudo-V0)
 
-* [9gag é uma rede social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-9gag-e-uma-rede-social-V0)
+* [9gag é uma rede social V0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-9gag-e-uma-rede-social-V0)
