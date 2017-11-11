@@ -1,9 +1,9 @@
-# Requisitos |
- |
-## Requisitos Funcionais |
- |
-| ID | Requisito |
-|---|---| |
+# Requisitos
+
+## Requisitos Funcionais
+
+| ID | Requisito Funcional |
+|---|---|
 | RF01 | O sistema deve ter todo o conteúdo divido em categorias |
 | RF02 | O usuário deve indicar a qual categoria pertence o meme quando faz a publicação. |
 | RF03 | O usuário deve dar uma descrição para a sua publicação. |
@@ -50,6 +50,8 @@
 
 ## Requisitos Não Funcionais
 
+| ID | Requisito Não Funcional |
+|---|---|
 | RNF01 | Conteúdo deve ser agradável |
 | RNF02 | Interface deve ser visualmente simples e atrativa |
 | RNF03 | Usuário deve se sentir seguro para se espressar |
