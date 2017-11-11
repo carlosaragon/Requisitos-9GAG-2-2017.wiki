@@ -49,12 +49,12 @@
 
 | ID | Requisito Não Funcional | Processo de Elicitação | Dependência |
 |---|---|---|---|
-| RNF01 | Conteúdo deve ser agradável |
-| RNF02 | Interface deve ser visualmente simples e atrativa |
-| RNF03 | Usuário deve se sentir seguro para se espressar |
-| RNF04 | Fácil aprendizagem do sistema por parte do usuário |
+| RNF01 | Conteúdo deve ser agradável | [NFR: Conteúdo deve ser Agradável](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | |
+| RNF02 | Interface deve ser visualmente simples e atrativa | [NFR: Interface simples e intuitiva](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitiva.png) | |
+| RNF03 | Usuário deve se sentir seguro para se expressar | [NFR: Conforto para se expressar](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_Expressar.jpg) | |
+| RNF04 | Fácil aprendizagem do sistema por parte do usuário | [NFR: Fácil Aprendizagem](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | |
 | RNF05 | O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques. |
-| RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela. |
+| RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela. | [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | |
 | RNF07 | O sistema deverá ficar online 24/7. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF08 | O sistema deverá ser disponibilizado apenas em inglês. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF09 | O sistema deverá ser disponibilizado em multiplataforma | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
