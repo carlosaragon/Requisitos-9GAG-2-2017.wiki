@@ -6,6 +6,7 @@
 | **05/11/17** | Daniel Marques | 0.2 | Criado UC36 - Configurar meu perfil |
 | **08/11/17** | Bruno Matias Casas | 0.3  | Criado UC37 - Manter modo noturno |
 | **09/11/17** | Bruno Matias Casas | 0.4  | Deletado UC37 - Manter modo noturno |
+| **11/11/17** | Bruno Matias Casas | 0.5  | Criado - UC37, 38, 39 E 40 |
 
 # Casos de Uso
 
