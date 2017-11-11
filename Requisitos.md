@@ -60,4 +60,4 @@
 | RNF09 | O sistema deverá ser disponibilizado em multiplataforma |
 | RNF10 | As propragrandas deverão ser supridas por adsense. |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. |
-| RNF12 | {} são considerados conteúdos inapropriados. |
+| RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. são considerados conteúdos inapropriados. |
