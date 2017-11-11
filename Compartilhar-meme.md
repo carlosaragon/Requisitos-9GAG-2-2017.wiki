@@ -1,7 +1,7 @@
 ## Histórico de Revisão
 | Data | Responsável | Versão | Mudança realizada |
 | ---- | ----------- | ------ | ----------------- |
-| **11/11/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1 | Criação do Cenário |
+| **11/11/17** | Iasmin Mendes | 0.1 | Criação do Cenário |
 ---
 
 ## CN33 - Compartilhar Meme
