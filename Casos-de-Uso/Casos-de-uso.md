@@ -42,6 +42,6 @@
   * [UC35 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC35)
   * [UC36 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)
   * [UC37 - Fazer login com redes sociais](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC37)
-    *[UC38 - Logar com o Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC38)
-    *[UC39 - Logar com o Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC38)
+      *[UC38 - Logar com o Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC38)
+      *[UC39 - Logar com o Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC38)
   *[UC40 - Criar meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC40)
