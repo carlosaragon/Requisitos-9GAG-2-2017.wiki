@@ -10,8 +10,8 @@
 | RF04 | O sistema deve permitir a publicação de imagens, videos e gifs. |
 | RF05 | O usuário pode indicar o post original ao fazer uma publicação. |
 | RF06 | O usuário deve indicar se o conteúdo postado é inadequado para menores de idade. |
-| RFXX | O usuário deve poder denunciar um comentário. |
-| RFXX | O usuário deve poder denunciar uma postagem. |
+| RF37 | O usuário deve poder denunciar um comentário. |
+| RF38 | O usuário deve poder denunciar uma postagem. |
 | RF07 | O tamanho limite para um arquivo é 5MB. |
 | RF08 | Os posts devem permitir um sistema de comentários. |
 | RF09 | O usuário pode usar texto, imagem, gif ou emoticons para comentar. |
@@ -25,10 +25,10 @@
 | RF17 | O sistema deverá possuir sistema de tags entre posts. |
 | RF18 | O sistema deverá permitir que usuários coloquem o post em uma ou mais das categorias disponíveis. |
 | RF19 | O usuário deve poder pesquisar um post usando palavras-chaves relacionadas ao mesmo. |
-| RFXX | Compartilhamento |
+| RF39 | Compartilhamento |
 | RF20 | O site deverá prover facilidades de compartilhamentos em redes sociais(facebook, google+, twitter e pinterest) |
 | RF21 | O sistema deve funcionar como uma rede social |
-| RFXX | Requisitos de Usuário |
+| RF40 | Requisitos de Usuário |
 | RF22 | O sistema deverá ter dois tipos de usuários diferentes. |
 | RF23 | O sistema deverá permitir que usuários acessem o perfil de outros por meio de comentários. |
 | RF24 | O sistema deverá permitir o uso de espaços para propragandas. |
@@ -44,7 +44,6 @@
 | RF34 | O sistema deve permitir o usuário conectar ou desconectar as redes sociais(Facebook e Google+) em sua conta quando quiser. |
 | RF35 | O sistema deve impedir o usuário logado de mudar seu campo de gênero |
 | RF36 | A senha do usuário deverá ser criptografada. |
-| RFXX | Requisitos não funcionais |
 
 ---
 
