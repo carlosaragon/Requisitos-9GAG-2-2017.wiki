@@ -13,7 +13,7 @@
 1. [L02 - Cadastrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cadastrar)
 1. [L03 - Cadastrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado)
 1. [L04 - Captcha](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Captcha)
-1. [LXX - Cliente de E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cliente-de-email)
+1. [L29 - Cliente de E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cliente-de-email)
 1. [L05 - Compartilhar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar)
 1. [L06 - Comentar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentar)
 1. [L07 - Comentário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentario)
