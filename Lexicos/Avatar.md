@@ -1,4 +1,4 @@
-## LXX - Avatar
+## L28 - Avatar
 
 | Nome: | Avatar |
 |:-----:| ------ |
