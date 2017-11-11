@@ -1,4 +1,4 @@
-## LXX - Memeful
+## L30 - Memeful
 
 | Nome: | Memeful |
 |:-----:| ------- |
