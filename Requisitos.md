@@ -25,10 +25,8 @@
 | RF17 | O sistema deverá possuir sistema de tags entre posts. |
 | RF18 | O sistema deverá permitir que usuários coloquem o post em uma ou mais das categorias disponíveis. |
 | RF19 | O usuário deve poder pesquisar um post usando palavras-chaves relacionadas ao mesmo. |
-| RF39 | Compartilhamento |
 | RF20 | O site deverá prover facilidades de compartilhamentos em redes sociais(facebook, google+, twitter e pinterest) |
 | RF21 | O sistema deve funcionar como uma rede social |
-| RF40 | Requisitos de Usuário |
 | RF22 | O sistema deverá ter dois tipos de usuários diferentes. |
 | RF23 | O sistema deverá permitir que usuários acessem o perfil de outros por meio de comentários. |
 | RF24 | O sistema deverá permitir o uso de espaços para propragandas. |
