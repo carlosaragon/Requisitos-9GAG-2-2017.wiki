@@ -1,3 +1,11 @@
+# Histórico de Revisão
+
+| Data | Responsável | Versão | Mudança realizada |
+|:----:| ----------- |:------:| ----------------- |
+| **09/09/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Léxicos feitos na ferramenta C&L. |
+| **08/11/17** | Daniel Marques | 0.2 | Criação dos léxicos Comentar, Comentário, Pinterest, e Twitter. |
+| **10/11/17** | Daniel Marques | 0.3 | Criação dos léxicos Avatar, Cliente de E-mail, Memeful, Tag e Upload. |
+
 # Sumário de Léxicos
 
 1. [L01 - 9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag)
@@ -11,7 +19,7 @@
 1. [L07 - Comentário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Comentario)
 1. [L26 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deslogar)
 1. [L08 - Downvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Downvote)
-1. [L09 - Email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email)
+1. [L09 - E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email)
 1. [L10 - Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Facebook)
 1. [L11 - Fresh](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Fresh)
 1. [L12 - Gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Gif)
