@@ -7,7 +7,7 @@
 |12/11/17| Iasmin Mendes |1.1| Relato das Observações feitas durante a apresentação da dinâmica do dia 06/11/2017 pelo grupo. |
 
 ## Matriz de rastreabilidade: Forward-from
-Versão 1.0
+Versão 1.1
 
 A versão 0.1 desta matriz foi construída no Google Drive e transposta para wiki sem alterações além da adição da coluna Funcionalidade, caso deseje, pode visualizar a [versão no Google Drive aqui](https://docs.google.com/spreadsheets/d/1woW3P1Z1VjbztlYE8VXxGetB6PEFhrQFe1DI5F5fjkY/edit?usp=sharing).
 
