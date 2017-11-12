@@ -8,6 +8,7 @@
 | **12/11/17** |  Ateldy Brasil | 1.2  | Remoção do RF25 |
 | **12/11/17** | Bruno Matias Casas | 1.3  | Atualizar processo de elicitação |
 |**12/11/17**|Iasmin Mendes|1.4| Adição dos requisitos RF39 a RF44.|
+|**12/11/17**|Ateldy Brasil|1.5| Atualização das relações de NFRs.|
 
 ## Matriz de Rastreabiliade: Backward From
 
@@ -63,15 +64,15 @@
 
 | ID | Requisito Não Funcional |RichPicture / Argumentação | Processo de Elicitação | Dependência | Ator/Envolvido |
 |---|---|---|---|---|---|
-| RNF01 | Conteúdo deve ser agradável || [NFR: Conteúdo deve ser Agradável](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | | Usuário logado <br> Usuário não logado|
-| RNF02 | Interface deve ser visualmente simples e atrativa || [NFR: Interface simples e intuitiva](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitiva.png) | RF18 | Usuário logado <br> Usuário não logado|
-| RNF03 | Usuário deve se sentir seguro para se expressar || [NFR: Conforto para se expressar](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_Expressar.jpg) | | Usuário logado |
-| RNF04 | Fácil aprendizagem do sistema por parte do usuário || [NFR: Fácil Aprendizagem](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | | Usuário logado <br> Usuário não logado|
-| RNF05 | O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques. ||[Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | | Usuário logado <br> Usuário não logado|
-| RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela.| | [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | |
+| RNF01 | Conteúdo deve ser agradável || [NFR01](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | | Usuário logado <br> Usuário não logado|
+| RNF02 | Interface deve ser visualmente simples e atrativa || [NFR03](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitiva.png) | RF18 | Usuário logado <br> Usuário não logado|
+| RNF03 | Usuário deve se sentir seguro para se expressar || [NFR04](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_Expressar.jpg) | | Usuário logado |
+| RNF04 | Fácil aprendizagem do sistema por parte do usuário || [NFR06](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | | Usuário logado <br> Usuário não logado|
+| RNF05 | O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques. ||[Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) <br> [NFR05](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_Usabilidade.jpg)| | Usuário logado <br> Usuário não logado|
+| RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela.| | [NFR03](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitiva.png) <br> [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | |
 | RNF07 | O sistema deverá ficar online 24/7.| | [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar)<br>| |
 | RNF08 | O sistema deverá ser disponibilizado apenas em inglês. | [AR02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-Idioma-V0) | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF09 | O sistema deverá ser disponibilizado em multiplataforma || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
-| RNF10 | As propragrandas deverão ser supridas por adsense.| | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
-| RNF11 | Os botões devem possuir logos e cores familiares aos usuários. || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
+| RNF10 | As propragrandas deverão ser supridas por adsense.| | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>[NFR03](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitiva.png)| |
+| RNF11 | Os botões devem possuir logos e cores familiares aos usuários. || [NFR05](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_Usabilidade.jpg) <br> [NFR06](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>|  |
