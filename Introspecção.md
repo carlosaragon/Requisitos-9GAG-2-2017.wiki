@@ -5,6 +5,7 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |**04/09/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Relatdo do processo de Instrospecção |
+|**12/11/17**|  Carlos Aragon | 1.0  | Revisão documento de Instrospecção |
 ---
 
 ## Introspecção
@@ -16,15 +17,15 @@ A introspecção foi realizada por alguns membros do grupo, sobre os resultados 
 **Relator**: Carlos Aragon
 
 1. **Usuário Casual**: usuário não cadastrado com padrão de acesso casual
-    1. Sistema de Categorias: para o usuário casual permite visualizar conteúdo relacionado a um tema específico. - (Brainstorming - Tópico 4)
-    1. O usuário pode vincular uma conta do Facebook ou Google+, se tornando usuário cadastrado. (Brainstorming - Tópico 6)
+    1. Sistema de Categorias: permite ao usuário casual visualizar conteúdo relacionado a um tema específico. - (Brainstorming - Tópico 4)
+    1. O usuário pode vincular uma conta do Facebook ou Google+, tornando-se assim usuário cadastrado. (Brainstorming - Tópico 6)
     1. Permite ao usuário ver os posts mais populares. (Brainstorming - Tópico 8)
 
 ### Relato da Instrospeção: Comportamento do usuário cadastrado
 
 **Relator**: Bruno Matias
 
-2. **Usuário Cadastrado**: usuário com engajamento em publicações e padrão de acesso constante
+2. **Usuário Cadastrado**: usuário com padrão de acesso constante e engajamento em publicações 
     1. Capaz de criar e publicar seu conteúdo, o qual pode ser exposto no seu perfil. (Brainstorming - Tópico 1)
     1. Sistema de Categorias: para o usuário cadastrado permite visualizar e categorizar conteúdo criado relacionando-o a um tema específico. (Brainstorming - Tópico 4)
     1. Deve ser capaz de denunciar e reportar conteúdo que seja ofensivo e/ou inapropriado. (Brainstorming - Tópico 5)
