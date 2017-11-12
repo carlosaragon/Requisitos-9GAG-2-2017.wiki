@@ -2,8 +2,9 @@
 
 |Data|Responsável|Versão|Mudança Realizada|
 |----|-----------|------|-----------------|
-|12/11/17|Wallacy Braz|1.0| Requisitos funcionais|
-
+|05/11/17|Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes|0.1| [Primeira Versão](https://docs.google.com/spreadsheets/d/1woW3P1Z1VjbztlYE8VXxGetB6PEFhrQFe1DI5F5fjkY/edit?usp=sharing)|
+|12/11/17|Wallacy Braz|1.0| Transposição da Matriz do Drive para Wiki, com adição das imagens da Funcionalidade .<br>[Versão 1.0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-rastreabilidade:-Forward-from-Vers%C3%A3o---1.0)|
+|12/11/17|Wallacy Braz e Iasmin Mendes|1.1| Complementação dos Documentos faltantes.|
 ## Matriz de rastreabilidade: Forward-from
 
 |RF|Requisito|Cenário|História de usuário|Caso de uso|Funcionalidade|
