@@ -57,6 +57,7 @@
 | RF39 | O usuário logado deve poder apagar uma postagem feita por ele anteriormente. | Must |
 | RF40 | O usuário deve poder visualizar uma postagem. | Must |
 | RF41 | O usuário deve poder sair da sua conta logada. | Must |
+| RF42 | O usuário logado deve ser notificado sobre suas postagens e ações. | Could |
 
 ---
 
