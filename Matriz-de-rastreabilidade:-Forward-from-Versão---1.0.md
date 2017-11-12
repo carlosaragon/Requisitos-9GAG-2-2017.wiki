@@ -4,6 +4,7 @@
 |----|-----------|------|-----------------|
 |05/11/17|Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes|0.1| Primeiro levantamento de Rastreabilidade |
 |12/11/17|Wallacy Braz|1.0| Transposição da Matriz do Drive para Wiki, com adição das imagens da Funcionalidade .|
+|12/11/17| Iasmin Mendes |1.1| Relato das Observações feitas durante a apresentação da dinâmica do dia 06/11/2017 pelo grupo. |
 
 ## Matriz de rastreabilidade: Forward-from
 Versão 1.0
