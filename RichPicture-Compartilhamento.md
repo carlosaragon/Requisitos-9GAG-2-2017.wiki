@@ -1,4 +1,4 @@
-## RichPicture: Compartilhamento - Versão 0.1
+## RP05 - Compartilhamento
 
 Autor: Daniel Marques
 
