@@ -6,7 +6,8 @@
 | **08/11/17** | Daniel Marques | 0.2 | Criação dos léxicos Comentar, Comentário, Pinterest, e Twitter. |
 | **09/11/17** | Iasmin Mendes | 0.3 | Criação dos léxicos Cadastrado, Logado, Postado e Rede Social. |
 | **10/11/17** | Daniel Marques | 0.4 | Criação dos léxicos Avatar, Cliente de E-mail, Memeful, Tag e Upload. |
-| **12/11/17** | Carlos Aragon | 1.0 | Revisão. |
+| **12/11/17** | Daniel Marques | 0.5 | Revisão de impactos dos léxicos. |
+| **12/11/17** | Carlos Aragon | 1.0 | Revisão de autores dos léxicos. |
 
 
 # Sumário de Léxicos
