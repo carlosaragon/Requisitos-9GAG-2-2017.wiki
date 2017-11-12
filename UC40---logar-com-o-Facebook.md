@@ -34,7 +34,7 @@ Logar no 9gag utilizando registro do facebook.
 
 1. O usuário não logado acessa o sistema 9gag.
 2. O usuário não logado clica em "Logar".
-3. O usuário não logado clica na logo referente ao Facebook.
+3. O usuário não logado clica na logo referente ao Facebook.[FA02]
 4. O sistema autentica os dados.[FA01]
 5. O usuário agora logado, é redirecionado pra pagina de categoria "hot".
 
@@ -43,9 +43,17 @@ Logar no 9gag utilizando registro do facebook.
 #### [FA01] O usuário nunca fez login no 9gag pelo Facebook.
 1. O usuário não logado acessa o sistema 9gag.
 2. O usuário não logado clica em "Logar".
-3. O usuário não logado clica na logo referente ao Facebook.
+3. O usuário não logado clica na logo referente ao Facebook.[FA02]
 4. O usuário não logado aceita termos de compartilhamento de informações.[FE01]
 5. O usuário agora logado, é redirecionado pra pagina de categoria "hot".
+
+#### [FA02] O usuário não possui sua conta do Facebook salva em rede.
+1. O usuário não logado acessa o sistema 9gag.
+2. O usuário não logado clica em "Logar".
+3. O usuário não logado clica na logo referente ao Facebook.
+4. O usuário não logado preenche os campos de login do Facebook.
+5. O usuário clica em "logar".
+6. O usuário retorna a parte 3 do fluxo principal ou do [FA01].
 
 ### Fluxo de Exceção
 
