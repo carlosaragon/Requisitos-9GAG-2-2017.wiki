@@ -11,6 +11,7 @@
 | **12/11/17** | Iasmin Mendes | 1.5 | Remoção do RF25.|
 | **12/11/17** | Daniel Marques | 1.6 | Adição dos Cenários CN48, CN49 e CN50 no RF20. |
 | **12/11/17** | Bruno Matias Casas | 1.7 | Adição das UCs 39 a 44 |
+| **12/11/17** | Iasmin Mendes | 1.8 | Adição do RF44 e inclusão do cenário CN51 |
 
 ## Matriz de rastreabilidade: Forward-from
 
@@ -56,8 +57,9 @@
 |RF39| O usuário logado deve poder apagar uma postagem feita por ele anteriormente. | [CN23](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Apagar-Postagem) | [US12](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/5) | [UC10](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC10) | [[Apagar um post]] <br> _Funcionalidade Retirada_ |
 |RF40| O usuário deve poder visualizar uma postagem. | [CN24](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-Postagem) | [US13](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/6) | [UC11](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC11) | [Visualizar Postagem](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Visualizar.png) | 
 |RF41| O usuário deve poder sair da sua conta logada.| [CN20](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deslogar-do-9gag) | [US07](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/48) | [UC05](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05) | [Deslogar](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Logout.png)|
-|RF42| O usuário logado deve ser notificado sobre suas postagens e ações. | [CN41](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Ver-notificacoes-de-perfil) | [US34](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/26) | - [UC44](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC44) | [Ver Notificações](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Notificações.png)|
-|RF43| Nas páginas em que a lista de conteúdos é muito grande, deve ter um botão de voltar ao topo. | | [US42](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49) | [UC43](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC43) | [Voltar ao topo](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/VoltarTopo.png) |
+|RF42| O usuário logado deve ser notificado sobre suas postagens e ações. | [CN41](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Ver-notificacoes-de-perfil) | [US34](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/26) | [UC44](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC44) | [Ver Notificações](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Notificações.png)|
+|RF43| Nas páginas em que a lista de conteúdos é muito grande, deve ter um botão de voltar ao topo. | [CN51](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Voltar-ao-topo)| [US42](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49) | [UC43](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC43) | [Voltar ao topo](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/VoltarTopo.png) |
+|RF44| O usuário deve poder visualizar um comentário. | [CN27](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-coment%C3%A1rios)<br> [CN28](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-coment%C3%A1rios-por-categoria) | [US20](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/12)<br> [US21](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/13) | [UC18](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC18)<br>[UC19](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC19) | [Visualizar Comentários](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Comentar.png)|
 
 **Observações:**
 
@@ -79,13 +81,6 @@
 | RNF10 | As propragrandas deverão ser supridas por adsense. |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. |
-
-## Requisitos Removidos
-
-| ID | Requisito Removido |
-|---|---|
-
-
 
 <!--
 | [US](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/)<br> | [UC](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC)<br> |[]()<br> |
