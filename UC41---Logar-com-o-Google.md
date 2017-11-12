@@ -4,7 +4,7 @@
 
 |    Data    | Versão |                    Descrição                    |              Autor             |
 |:----------:|:------:|:-----------------------------------------------:|:------------------------------:|
-| 05/11/2017 | 0.1    | Especificação da UC40 | Bruno Matias Casas |
+| 12/11/2017 | 0.1    | Especificação da UC40 | Bruno Matias Casas |
 
 ## UC35 - Logar com o Google+.
 
