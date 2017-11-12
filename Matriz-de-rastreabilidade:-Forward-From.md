@@ -80,13 +80,6 @@
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. |
 
-## Requisitos Removidos
-
-| ID | Requisito Removido |
-|---|---|
-
-
-
 <!--
 | [US](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/)<br> | [UC](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC)<br> |[]()<br> |
 -->
