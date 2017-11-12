@@ -5,8 +5,10 @@
 |09/11/17| Carlos Aragon | 0.1  | Upload NFR |
 |12/11/17| Bruno Matias Casas | 0.2  | Upload - NRF Interface visualmente simples e atrativa V0.0 e 0.1 |
 
-[NFR Conteúdo deve ser agradável V0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/NRF/Conteudo-deve-ser-agradavel.JPG)
+* [NFR01 - Conteúdo deve ser agradável V0.1](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_Conte%C3%BAdoAgradavel.png)
+* [NFR02 - Interface visualmente simples e atrativa Versão 0.1](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitivaV0.jpg)
+* [NFR03 - Interface visualmente simples e atrativa - Versão 0.2](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitiva.jpg)
+* [NFR04 - Conforto do Usuário ao se expressar](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_Expressar.jpg)
+* [NFR05 - Ter uma boa Usabilidade](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_Usabilidade.jpg)
+* [NFR06 - Fácil Aprendizagem do Sistema](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_FácilAprendizagem.png)
 
-[NFR Interface visualmente simples e atrativa V0.0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Arquivos/NRF/NRF-bruno.jpg)
-
-[NFR Interface visualmente simples e atrativa V0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Arquivos/NRF/nrf_bruno.png)
