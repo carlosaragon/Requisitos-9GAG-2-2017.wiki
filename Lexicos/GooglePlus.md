@@ -1,5 +1,7 @@
 ## L13 - Google+
 
+Autor: Bruno Matias
+
 | Nome: | google+ |
 |:-----:| ------- |
 | **Noção:** | Rede social e serviço de identidade mantido pelo Google Inc. |
