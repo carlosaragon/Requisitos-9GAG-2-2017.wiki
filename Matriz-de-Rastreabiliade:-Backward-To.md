@@ -5,6 +5,7 @@
 |**11/11/17**| Iasmin Mendes | 0.1  | Funcionalidades relacionadas ao Cadastro e Login |
 |**11/11/17**| Iasmin Mendes | 0.2  | Funcionalidades de postagem, cadastro, compartilhamento e perfil. |
 |**11/11/17**| Iasmin Mendes | 0.3  | Artefatos relacionados a funcionalidade de configurar conta. |
+|12/11/17|Iasmin Mendes|0.4| Complementação dos requistos das funcionalidades de Voltar ao Topo, Deslogar, Visualizar Postagem, Visualizar Comentário e Denunciar Comentário.|
 
 ## Matriz de Rastreabilidade: Backward-to
 
