@@ -5,9 +5,9 @@
 | **09/09/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Cenários feitos na ferramenta C&L. |
 | **09/11/17** | Daniel Marques | 0.2 | Criação dos cenários CN12, CN34, CN35, CN37, CN41. |
 | **09/11/17** | Ateldy Brasil | 0.3 | Criação dos cenários CN14, CN29, CN30, CN31, CN32. |
-|**09/11/17**| Bruno Matias Casas | 0.1  | Criação dos Cenários CN38, 39, 40, 42 e 43 |
-|**09/11/17**| Iasmin Mendes | 0.1  | Criação dos Cenários CN21, CN18, CN19, CN20 |
-| **12/11/17** | Daniel Marques | 0.4 | Criação do cenário CN48, CN49, CN50, CN51. |
+|**09/11/17**| Bruno Matias Casas | 0.4  | Criação dos Cenários CN38, 39, 40, 42 e 43 |
+|**09/11/17**| Iasmin Mendes | 0.5  | Criação dos Cenários CN21, CN18, CN19, CN20 |
+| **12/11/17** | Daniel Marques | 0.6 | Criação do cenário CN48, CN49, CN50, CN51. |
 
 
 ## Sumário de Cenários
