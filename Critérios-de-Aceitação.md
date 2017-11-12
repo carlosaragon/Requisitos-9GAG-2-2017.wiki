@@ -10,6 +10,7 @@
 |05/11/17| Ateldy Brasil | 1.0  | Adicionando links da US01 à US07, US41 e US42 |
 |05/11/17| Daniel Marques | 1.1  | Adicionando link da US43 |
 |05/11/17| Bruno Matias Casas | 1.2  | Atualizando US40 |
+|12/11/17| Ateldy Brasil | 1.3  | Remoção da US41 |
 
 ## Critérios de Aceitação por _User Story_
 
@@ -53,6 +54,6 @@
 * [US38 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/32)
 * [US39 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/33)
 * [US40 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/31)
-* [US41 - Manter modo noturno](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/50)
+* US41 - Manter modo noturno (US removida).
 * [US42 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49)
 * [US43 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/41)
