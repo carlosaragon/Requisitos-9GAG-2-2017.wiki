@@ -1,5 +1,7 @@
 ## L26 - Deslogar
 
+Autor: Iasmin Mendes
+
 | Nome: | Deslogar |
 |:-----:| ----- |
 | **Noção:** | desativar a sessão corrente pertencente a um usuário [cadastrado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado). |
