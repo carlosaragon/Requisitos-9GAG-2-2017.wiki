@@ -69,6 +69,7 @@ A versão 0.1 desta matriz foi construída no Google Drive e transposta para wik
 ### Considerações
 
 1. Há muitos requisitos associados a funcionalidades especificadas mas que não possuem um cenário relacionado.
+1. Foram identificados Requisitos Funcionais negligenciados durante o processo de especificação.
 1. Requisitos Não funcionais que não surgiram a partir de um procedimento mais formal como i* ou NFR não puderam ser mapeados para alguma funcionalidade que contribua para sua contemplação.
 
 
