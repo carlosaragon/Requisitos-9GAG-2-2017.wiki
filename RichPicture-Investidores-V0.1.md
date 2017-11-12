@@ -1,4 +1,4 @@
-## RichPicture: Investidores - Versão 0.1
+## RP07 - Investidores
 
 Autor: Carlos Aragon
 
