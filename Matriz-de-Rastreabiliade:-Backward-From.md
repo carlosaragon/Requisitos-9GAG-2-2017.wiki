@@ -7,6 +7,7 @@
 | **12/11/17** |  Iasmin Mendes | 1.1  | Adição da Argumentação |
 | **12/11/17** |  Ateldy Brasil | 1.2  | Remoção do RF25 |
 | **12/11/17** | Bruno Matias Casas | 1.3  | Atualizar processo de elicitação |
+|**12/11/17**|Iasmin Mendes|1.4| Adição dos requisitos RF39 a RF44.|
 
 ## Matriz de Rastreabiliade: Backward From
 
