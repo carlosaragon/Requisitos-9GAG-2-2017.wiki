@@ -1,5 +1,7 @@
 ## L20 - Repost
 
+Autor: Ateldy Borges
+
 | Nome: | repost |
 |:-----:| ------ |
 | **Noção:** | Um repost acontece quando um mesmo [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) é publicado mais de uma vez. |
