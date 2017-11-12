@@ -2,8 +2,8 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |** **| Iasmin Mendes | 0.1  | Modelo da Matriz |
-|**11/11/17**| Iasmin Mendes | 1.1  | Funcionalidades relacionadas ao Cadastro e Login |
-|**11/11/17**| Iasmin Mendes | 1.2  | Funcionalidades de postagem, cadastro, compartilhamento e perfil. |
+|**11/11/17**| Iasmin Mendes | 0.1  | Funcionalidades relacionadas ao Cadastro e Login |
+|**11/11/17**| Iasmin Mendes | 0.2  | Funcionalidades de postagem, cadastro, compartilhamento e perfil. |
 
 ## Matriz de Rastreabilidade: Backward-to
 
