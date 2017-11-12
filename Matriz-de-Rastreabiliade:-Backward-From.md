@@ -52,6 +52,7 @@
 | RF36 | A senha do usuário deverá ser criptografada. | | [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | | Usuário não logado <br> | |
 |  RF39 | O usuário logado deve poder apagar uma postagem feita por ele anteriormente. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | RF04<br> RF27 | Usuário logado <br> | |
 | RF40 | O usuário deve poder visualizar uma postagem. | [RP01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.1) <br> [RP02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.2) <br>[RP03](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Usu%C3%A1rios---Vers%C3%A3o-0.1)<br> | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | | Usuário logado <br> Usuário não logado| |
+|RF41|  O usuário deve poder sair da sua conta logada. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | RF27 | Usuário logado |
 
 ---
 
