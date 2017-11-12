@@ -6,6 +6,7 @@
 |---|---|---|---|
 |23/09/17| Carlos Aragon | 0.1  | Primeira versão da Especificação Suplementar|
 |23/09/17 | Bruno Matias  | 0.2  | Adição dos requisitos de design|
+|12/11/17 | Ateldy Brasil  | 0.3  | Remoção do Requisito de Design Nove - Modo Noturno|
 
 ## Introdução
 
@@ -127,9 +128,6 @@ Os botões de compartilhamento deverão ser apropriados á rede social.
 ### Requisito de Design Oito
 Todo botão de report deverá ser vermelho.
 
-### Requisito de Design Nove
-O modo noturno deverá alterar o esquema de cores do sistema para cores escuras.
- 
 ## Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
 O sistema deverá disponibilizar uma ajuda online, descrevendo as operações básicas que o sistema permite.
