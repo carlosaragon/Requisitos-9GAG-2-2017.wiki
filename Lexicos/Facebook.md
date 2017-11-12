@@ -1,5 +1,7 @@
 ## L10 - Facebook
 
+Autor: Daniel Marques
+
 | Nome: | Facebook |
 |:-----:| -------- |
 | **Noção:** | Facebook é uma rede social popular no mundo todo. |
