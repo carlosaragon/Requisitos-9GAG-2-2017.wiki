@@ -38,7 +38,7 @@
 
 **Pós-Rastreabilidade**
   * [ ] [Forward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-rastreabilidade:-Forward-From)
-  * [ ] [Backward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-From)
+  * [x] [Backward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-From)
   * [ ] [Backward-to](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-To)
 
 
