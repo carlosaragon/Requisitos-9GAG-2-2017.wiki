@@ -2,7 +2,7 @@
 |---|---|---|---|
 |**05/11/17**|  Bruno Matias Casas | 0.1  | Entrevista - Usuarios 9gag |
 |**12/11/17**|  Carlos Aragon | 1.0  | Revisão |
-|**12/11/17**|  Ateldy Filho | 1.1  | Revisão - Retirados RF e RNF sobre Modo Noturno dos Resultados Obtidos |
+|**12/11/17**|  Ateldy Brasil | 1.1  | Revisão - Retirados RF e RNF sobre Modo Noturno dos Resultados Obtidos |
 ---
 
 Entrevista fechada com usuários do 9gag
