@@ -9,6 +9,7 @@
 | **11/11/17** | Bruno Matias Casas | 0.5  | Criado - UC39, UC40, UC41 E UC42 |
 | **12/11/17** | Bruno Matias Casas | 0.6  | feito e linkado - UC39, UC40, UC41 E UC42 |
 | **12/11/2017** |Bruno Matias Casas | 0.7 |   Alteração no nome da UC01 |
+| **12/11/2017** |Bruno Matias Casas | 0.8 |   Criado - UC43 e 44 |
 
 # Casos de Uso
 
