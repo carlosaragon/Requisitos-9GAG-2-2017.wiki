@@ -4,7 +4,7 @@
 
 |    Data    | Versão |                    Descrição                    |              Autor             |
 |:----------:|:------:|:-----------------------------------------------:|:------------------------------:|
-| 05/11/2017 | 0.1    | Especificação da UC39 | Bruno Matias Casas |
+| 12/11/2017 | 0.1    | Especificação da UC39 | Bruno Matias Casas |
 
 ## UC35 - Fazer login com redes sociais
 
