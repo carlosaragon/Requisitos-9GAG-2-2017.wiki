@@ -5,6 +5,7 @@
 | **05/11/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira Versão. |
 
 ## Matriz de Rastreabiliade: Backward From
+_Versão 0.1_
 
 ### Requisitos Funcionais
 
