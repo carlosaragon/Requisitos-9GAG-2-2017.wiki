@@ -64,7 +64,7 @@
 
 | ID | Requisito Não Funcional |RichPicture / Argumentação | Processo de Elicitação | Dependência | Ator/Envolvido |
 |---|---|---|---|---|---|
-| RNF01 | Conteúdo deve ser agradável || [NFR01](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | <br>[i-estrela](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/I-estrela) | Usuário logado <br> Usuário não logado|
+| RNF01 | Conteúdo deve ser agradável || [NFR01](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) <br>[i-estrela](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/I-estrela) |  | Usuário logado <br> Usuário não logado|
 | RNF02 | Interface deve ser visualmente simples e atrativa || [NFR03](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NRF_InterfaceSimplesIntuitiva.png) | RF18 | Usuário logado <br> Usuário não logado|
 | RNF03 | Usuário deve se sentir seguro para se expressar || [NFR04](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_Expressar.jpg) | | Usuário logado |
 | RNF04 | Fácil aprendizagem do sistema por parte do usuário || [NFR06](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | | Usuário logado <br> Usuário não logado|
