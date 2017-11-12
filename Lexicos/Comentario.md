@@ -1,9 +1,3 @@
-## Histórico de Revisão
-
-| Data | Responsável | Versão | Mudança realizada |
-|:----:| ----------- |:------:| ----------------- |
-| **08/11/17** | Daniel Marques | 1.0 | Criação do léxico |
-
 ## L07 - Comentário
 
 | Nome: | comentário |
