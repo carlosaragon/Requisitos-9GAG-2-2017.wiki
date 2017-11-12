@@ -1,63 +1,74 @@
-# Requisitos
+## Histórico de Revisão
+
+| Data | Responsável |Versão | Mudança realizada |
+|---|---|---|---|
+|**30/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Relato dos processos da primeira coleta |
+|**05/09/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.2  | Relato dos processos da segunda coleta |
+|**05/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.3  | Relato dos processos do NFR |
+|**10/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.0  | Relato dos processos do I-estrela |
+|**20/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.1  | Adequação de requisitos de acordo com a matriz de verificação e validação |
+|**05/11/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.2  | Adição do fator de priorização de acordo com a tecnica MoSCoW |
+
+---
 
 ## Requisitos Funcionais
 
-| ID | Requisito Funcional |
-|---|---|
-| RF01 | O sistema deve ter todo o conteúdo divido em categorias |
-| RF02 | O usuário deve indicar a qual categoria pertence o meme quando faz a publicação. |
-| RF03 | O usuário deve dar uma descrição para a sua publicação. |
-| RF04 | O sistema deve permitir a publicação de imagens, videos e gifs. |
-| RF05 | O usuário pode indicar o post original ao fazer uma publicação. |
-| RF06 | O usuário deve indicar se o conteúdo postado é inadequado para menores de idade. |
-| RF37 | O usuário deve poder denunciar um comentário. |
-| RF38 | O usuário deve poder denunciar uma postagem. |
-| RF07 | O tamanho limite para um arquivo é 5MB. |
-| RF08 | Os posts devem permitir um sistema de comentários. |
-| RF09 | O usuário pode usar texto, imagem, gif ou emoticons para comentar. |
-| RF10 | O usuário pode classificar um comentário. |
-| RF11 | Os comentários devem ser classificados em Fresh ou Hot |
-| RF12 | O usuário pode apagar um comentário realizado por ele anteriormente |
-| RF13 | O usuário pode responder o comentário de outro usuário em uma postagem. |
-| RF14 | O sistema deve permitir aos usuários qualificarem os posts (upvote e downvote). |
-| RF15 | O usuário do sistema poderá reportar posts inapropriados. |
-| RF16 | Os posts de conteudo adulto deverão ser ocultos de usuários não logados. |
-| RF17 | O sistema deverá possuir sistema de tags entre posts. |
-| RF18 | O sistema deverá permitir que usuários coloquem o post em uma ou mais das categorias disponíveis. |
-| RF19 | O usuário deve poder pesquisar um post usando palavras-chaves relacionadas ao mesmo. |
-| RF20 | O site deverá prover facilidades de compartilhamentos em redes sociais(facebook, google+, twitter e pinterest) |
-| RF21 | O sistema deve funcionar como uma rede social |
-| RF22 | O sistema deverá ter dois tipos de usuários diferentes. |
-| RF23 | O sistema deverá permitir que usuários acessem o perfil de outros por meio de comentários. |
-| RF24 | O sistema deverá permitir o uso de espaços para propragandas. |
-| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. |
-| RF26 | O sistema deverá permtir o usuário a realizar cadastro. |
-| RF27 | O sistema deve permitir o usuário efetuar login numa conta já cadastrada. |
-| RF28 | O sistema deve permitir login por meio de redes sociais(Facebook e Google+). |
-| RF29 | O usuário pode acessar o registro das ações que ele fez no 9gag em seu perfil. |
-| RF30 | O usuário poderá editar, visualizar e excluir sua conta. |
-| RF31 | O usuário poderá editar, visualizar e excluir seu perfil. |
-| RF32 | O tamanho da imagem do avatar do usuário deve ser de no máximo 2MB. |
-| RF33 | O sistema deve permitir o usuário realizar cadastro por meio de redes sociais(Facebook e Google+). |
-| RF34 | O sistema deve permitir o usuário conectar ou desconectar as redes sociais(Facebook e Google+) em sua conta quando quiser. |
-| RF35 | O sistema deve impedir o usuário logado de mudar seu campo de gênero |
-| RF36 | A senha do usuário deverá ser criptografada. |
+| ID | Requisito Funcional | Priorização |
+|---|---|---|
+| RF01 | O sistema deve ter todo o conteúdo divido em categorias | Should |
+| RF02 | O usuário deve indicar a qual categoria pertence o meme quando faz a publicação. | Should |
+| RF03 | O usuário deve dar uma descrição para a sua publicação. | Must |
+| RF04 | O sistema deve permitir a publicação de imagens, videos e gifs. | Must |
+| RF05 | O usuário pode indicar o post original ao fazer uma publicação. | Could |
+| RF06 | O usuário deve indicar se o conteúdo postado é inadequado para menores de idade. | Must |
+| RF37 | O usuário deve poder denunciar um comentário. | Must |
+| RF38 | O usuário deve poder denunciar uma postagem. | Must |
+| RF07 | O tamanho limite para um arquivo é 5MB. | Should |
+| RF08 | Os posts devem permitir um sistema de comentários. | Must |
+| RF09 | O usuário pode usar texto, imagem, gif ou emoticons para comentar. | Could |
+| RF10 | O usuário pode classificar um comentário. | Want |
+| RF11 | Os comentários devem ser classificados em Fresh ou Hot | Want |
+| RF12 | O usuário pode apagar um comentário realizado por ele anteriormente | Must |
+| RF13 | O usuário pode responder o comentário de outro usuário em uma postagem. | Want |
+| RF14 | O sistema deve permitir aos usuários qualificarem os posts (upvote e downvote). | Should |
+| RF15 | O usuário do sistema poderá reportar posts inapropriados. | Must |
+| RF16 | Os posts de conteudo adulto deverão ser ocultos de usuários não logados. | Could |
+| RF17 | O sistema deverá possuir sistema de tags entre posts. | Want |
+| RF18 | O sistema deverá permitir que usuários coloquem o post em uma ou mais das categorias disponíveis. | Want |
+| RF19 | O usuário deve poder pesquisar um post usando palavras-chaves relacionadas ao mesmo. | Could |
+| RF20 | O site deverá prover facilidades de compartilhamentos em redes sociais(facebook, google+, twitter e pinterest) | Should |
+| RF21 | O sistema deve funcionar como uma rede social | Want |
+| RF22 | O sistema deverá ter dois tipos de usuários diferentes. | Must |
+| RF23 | O sistema deverá permitir que usuários acessem o perfil de outros por meio de comentários. | Could |
+| RF24 | O sistema deverá permitir o uso de espaços para propragandas. | Must |
+| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. | Want |
+| RF26 | O sistema deverá permtir o usuário a realizar cadastro. | Must |
+| RF27 | O sistema deve permitir o usuário efetuar login numa conta já cadastrada. | Must |
+| RF28 | O sistema deve permitir login por meio de redes sociais(Facebook e Google+). | Should |
+| RF29 | O usuário pode acessar o registro das ações que ele fez no 9gag em seu perfil. | Could |
+| RF30 | O usuário poderá editar, visualizar e excluir sua conta. | Must |
+| RF31 | O usuário poderá editar, visualizar e excluir seu perfil. | Must |
+| RF32 | O tamanho da imagem do avatar do usuário deve ser de no máximo 2MB. | Could |
+| RF33 | O sistema deve permitir o usuário realizar cadastro por meio de redes sociais(Facebook e Google+). | Should |
+| RF34 | O sistema deve permitir o usuário conectar ou desconectar as redes sociais(Facebook e Google+) em sua conta quando quiser. | Should |
+| RF35 | O sistema deve impedir o usuário logado de mudar seu campo de gênero | Could |
+| RF36 | A senha do usuário deverá ser criptografada. | Must |
 
 ---
 
 ## Requisitos Não Funcionais
 
-| ID | Requisito Não Funcional |
-|---|---|
-| RNF01 | Conteúdo deve ser agradável |
-| RNF02 | Interface deve ser visualmente simples e atrativa |
-| RNF03 | Usuário deve se sentir seguro para se espressar |
-| RNF04 | Fácil aprendizagem do sistema por parte do usuário |
-| RNF05 | O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques. |
-| RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela. |
-| RNF07 | O sistema deverá ficar online 24/7. |
-| RNF08 | O sistema deverá ser disponibilizado apenas em inglês. |
-| RNF09 | O sistema deverá ser disponibilizado em multiplataforma |
-| RNF10 | As propragrandas deverão ser supridas por adsense. |
-| RNF11 | Os botões devem possuir logos e cores familiares aos usuários. |
-| RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. |
+| ID | Requisito Não Funcional | Priorização |
+|---|---|---|
+| RNF01 | Conteúdo deve ser agradável | Should |
+| RNF02 | Interface deve ser visualmente simples e atrativa | Could |
+| RNF03 | Usuário deve se sentir seguro para se espressar | Must |
+| RNF04 | Fácil aprendizagem do sistema por parte do usuário | Should |
+| RNF05 | O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques. | Want |
+| RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela. | Could |
+| RNF07 | O sistema deverá ficar online 24/7. | Must |
+| RNF08 | O sistema deverá ser disponibilizado apenas em inglês. | Want |
+| RNF09 | O sistema deverá ser disponibilizado em multiplataforma | Should |
+| RNF10 | As propragrandas deverão ser supridas por adsense. | Must |
+| RNF11 | Os botões devem possuir logos e cores familiares aos usuários. | Should |
+| RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. | Must |
