@@ -37,9 +37,12 @@
   * [[CN31] - Deletar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deletar-coment%C3%A1rios)
   * [[CN32] - Denunciar comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Denunciar-coment%C3%A1rios)
 * [[CN33] - Compartilhar meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme)
-  * [[CN12] - Compartilhar meme no facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-facebook)
-  * [[CN13] - escolher compartilhar no facebook pelas opções](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Escolher-compartilhar-no-facebook-pelas-opcoes)
-  * [[CN34] - Compartilhar postagem por e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-por-email)
+  * [[CN48] - Compartilhar meme no Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-Twitter)
+  * [[CN49] - Compartilhar meme no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-Pinterest)
+  * [[CN50] - Compartilhar meme no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-GooglePlus)  
+  * [[CN12] - Compartilhar meme no Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-facebook)
+  * [[CN13] - escolher compartilhar no facebook pelas opções](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Escolher-compartilhar-no-facebook-pelas-opcoes) - [[Deletado]]
+  * [[CN34] - Compartilhar meme por E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-por-email)
 * [[CN17] - Ter sua conta do 9gag vinculada ao facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Ter-sua-conta-do-9gag-vinculada-ao-facebook)
 * [[CN35] - Denunciar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Denunciar-postagem)
 * [[CN36] - Mutar Usuário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Mutar-Usu%C3%A1rio)
@@ -51,4 +54,5 @@
   * [[CN42] - Acessar meus downvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Acessar-meus-downvotes)
   * [[CN43] - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Acessar-meus-upvotes)
   * [[CN44] - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Acessar-meus-coment%C3%A1rios)
-* [[[CN45] - Configurar minhas informações de perfil]] (https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Configurar-minhas-informa%C3%A7%C3%B5es-de-perfil)
+* [[[CN45] - Configurar minhas informações de perfil]]
+* [[[CN47] - Configurar minha conta]]
