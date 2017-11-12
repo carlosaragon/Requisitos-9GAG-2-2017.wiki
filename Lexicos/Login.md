@@ -1,5 +1,7 @@
 ## L15 - Login
 
+Autor: Ateldy Borges
+
 | Nome: | login |
 |:-----:| ----- |
 | **Noção:** | Requisito que o usuário deve cumprir para que possa utilizar as funcionalidades internas do sistema, que seria entrar na sua conta já [cadastrada](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/cadastrado) anteriormente. |
