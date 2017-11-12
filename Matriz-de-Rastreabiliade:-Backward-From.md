@@ -5,6 +5,7 @@
 | **05/11/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | [Primeira Versão](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-From---Vers%C3%A3o-0.1) |
 | **11/11/17** |  Iasmin Mendes | 1.0  | Adição dos RichPictures |
 | **12/11/17** |  Iasmin Mendes | 1.1  | Adição da Argumentação |
+| **12/11/17** |  Ateldy Brasil | 1.2  | Remoção do RF25 |
 
 ## Matriz de Rastreabiliade: Backward From
 
@@ -38,7 +39,6 @@
 | RF22 | O sistema deverá ter dois tipos de usuários diferentes. | [RP01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.1) <br> [RP02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.2) <br> | [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)<br>| |
 | RF23 | O sistema deverá permitir que usuários acessem o perfil de outros por meio de comentários. | |[Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br> | | Usuário logado <br> Usuário não logado|
 | RF24 | O sistema deverá permitir o uso de espaços para propragandas. | [RP01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.1)<br>[RP02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.2) <br> [RP05](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Compartilhamento)<br> [RP07](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture-Investidores-V0.1) |[Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br> | | Usuário logado <br> Usuário não logado|
-| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. | |[Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br> | | Usuário logado <br> Usuário não logado|
 | RF26 | O sistema deverá permtir o usuário de realizar cadastro. | [RP03](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Usu%C3%A1rios---Vers%C3%A3o-0.1) | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF21 | Usuário não logado <br> |
 | RF27 | O sistema deve permitir o usuário efetuar login numa conta já cadastrada. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF26 | Usuário não logado <br> |
 | RF28 | O sistema deve permitir login por meio de redes sociais(Facebook e Google+). | | [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br> [Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Instrospecção)<br>| RF26 | Usuário não logado <br> |
@@ -68,3 +68,9 @@
 | RNF10 | As propragrandas deverão ser supridas por adsense.| | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
+
+## Requisitos Removidos
+
+| ID | Requisito Removido |
+|---|---|
+| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. |
