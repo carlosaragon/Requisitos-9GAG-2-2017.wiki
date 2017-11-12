@@ -15,4 +15,4 @@ Seguem as argumentações elaboradas pelo grupo durante o projeto.
 
 * [AR04 - 9gag é uma rede social V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-9gag-e-uma-rede-social-V0)
 
-* [AR05 - Modo diurno e noturno V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/Argumentacao_modo-diurno-e-noturno-V0.jpg)
+* [AR05 - Modo diurno e noturno V0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-modo-diurno-e-noturno-V0)
