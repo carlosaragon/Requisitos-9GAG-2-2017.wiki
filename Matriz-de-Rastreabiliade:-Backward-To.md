@@ -10,6 +10,7 @@
 | **12/11/17** | Daniel Marques | 0.5 | Adição dos Cenários CN48, CN49 e CN50 na funcionalidade Compartilhar Postagem. |
 | **12/11/17** | Bruno Matias Casas | 0.6 | Adição da UC44 na funcionalidade ver notificações. |
 | **12/11/17** | Bruno Matias Casas | 0.7 | Adição da UC43 na funcionalidade voltar ao topo. |
+| **12/11/17** | Bruno Matias Casas | 0.8 | Adição da UC39, 40, 41 na funcionalidade fazer login. |
 
 
 ## Matriz de Rastreabilidade: Backward-to
