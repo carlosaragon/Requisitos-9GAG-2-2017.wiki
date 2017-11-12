@@ -1,7 +1,7 @@
 ## Histórico de Revisão
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
-|**08/10/17**|  Iasmin Mendes | 0.1  | Criação do Cenário |
+|**08/11/17**|  Iasmin Mendes | 0.1  | Criação do Cenário |
 |**11/11/17**|  Iasmin Mendes | 0.2  | Excessão para posts inapropriados para menores de idade. |
 
 ---
