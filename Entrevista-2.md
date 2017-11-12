@@ -1,6 +1,7 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |**05/11/17**|  Carlos Aragon | 0.1  | Entrevista - Usuarios 9gag |
+|**12/11/17**|  Carlos Aragon | 1.0  | Revisão |
 ---
 
 Entrevista fechada com pessoas que ja utilizaram o 9gag
