@@ -35,7 +35,7 @@ Logar no 9gag utilizando registro em uma rede social.
 
 1. O usuário não logado acessa o sistema 9gag.
 2. O usuário não logado clica em "Logar".
-3. O usuário não logado clica em alguma logo referente a uma rede social.[UC40][UC41]
+3. O usuário não logado clica em alguma logo referente a uma rede social.[UC40](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC40---logar-com-o-Facebook)[UC41]
 4. O sistema autentica os dados.[FA01]
 5. O usuário agora logado, é redirecionado pra pagina de categoria "hot".
 
