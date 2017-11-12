@@ -1,4 +1,4 @@
-## RP07 - Brainstorming
+## RP06 - Brainstorming
 
 Autor: Iasmin Mendes
 
