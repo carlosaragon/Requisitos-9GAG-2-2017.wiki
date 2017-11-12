@@ -7,7 +7,7 @@
 |12/11/17| Iasmin Mendes |1.1| Relato das Observações feitas durante a apresentação da dinâmica do dia 06/11/2017 pelo grupo.<br>[Versão 1.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-rastreabilidade:-Forward-from-Vers%C3%A3o---1.1) |
 |12/11/17|Wallacy Braz e Iasmin Mendes|1.2| Complementação dos Documentos faltantes.|
 |12/11/17|Ateldy Brasil|1.3| Remoção do RF25.|
-|12/11/17|Iasmin Mendes|1.4| Adição dos Artefatos relacionado ao RF16.|
+|12/11/17|Iasmin Mendes|1.4| Adição dos Artefatos relacionado ao RF16 e RF24.|
 
 ## Matriz de rastreabilidade: Forward-from
 
