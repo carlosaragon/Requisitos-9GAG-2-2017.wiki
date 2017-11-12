@@ -8,6 +8,7 @@
 |23/09/17 | Bruno Matias  | 0.2  | Adição dos requisitos de design|
 |12/11/17 | Ateldy Brasil  | 0.3  | Remoção do Requisito de Design Nove - Modo Noturno|
 |12/11/17 | Revisão  | 1.0  | Revisão |
+|12/11/17 | Wallacy Braz| 1.1| Links para Observação participativa criados|
 
 ## Introdução
 
@@ -74,7 +75,7 @@ Os requisitos funcionais são capturados através dos casos de uso definidos:
 * O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques.
 * O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualizados na tela.
 * Facilidade de uso.  
-* O sistema terá ícones intuitivos que direcionam o uso do sistema pelo usuário.
+* O sistema terá ícones intuitivos que direcionam o uso do sistema pelo usuário. [Observação participativa - Cores e botões](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cores-e-bot%C3%B5es)
 * Para cada tipo de usuário haverá um nível de permissão diferente.
 
 ### Requisito de Usabilidade Um
@@ -84,12 +85,12 @@ O sistema deve fornecer uma publicação atras da outra para para induzir os usu
 ### Requisito de Usabilidade Três
 O sistema deve ser simples para qualquer tipo de usuário, sua interface deve ser dinâmica para manter e atrair usuários para o site.
 ### Requisito de Usabilidade Quatro
-O sistema deve ser simples para qualquer tipo de usuário, sua interface deve ser dinâmica para manter e atrair usuários para o site, contendo ícones demonstrativos.
+O sistema deve ser simples para qualquer tipo de usuário, sua interface deve ser dinâmica para manter e atrair usuários para o site, contendo ícones demonstrativos. [Observação participativa - Cores e botões](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cores-e-bot%C3%B5es)
 ### Requisito de Usabilidade Cinco
 Para cada usuário ter uma interface e funcionalidades diferentes.
 
 ## Confiabilidade
-* A senha do usuário deverá ser criptografada.
+* A senha do usuário deverá ser criptografada. 
 * O sistema deverá ficar online 24/7.
 * Spam, pornografia, ódio e bullying, auto-mutilação, conteúdo violento, sangrento ou prejudicial, pornografia infantil, atividades ilegais e uso de drogas, conteúdo enganoso, violação de direitos autorais são considerados conteúdos inapropriados. [UC13](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC13)
 * O site deverá implementar um bom sistema de SEO
@@ -106,28 +107,28 @@ O usuário será capaz de usar o sistema através de navegadores com suporte a H
 ## Restrições de Design
 
 ### Requisito de Design Um
-O sistema deverá ser disponibilizado apenas em inglês.
+O sistema deverá ser disponibilizado apenas em inglês. [Observação participativa - Idioma do sistema](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#idioma-do-sistema)
 
 ### Requisito de Design Dois
-O sistema deverá ter as propagandas supridas por adsense.
+O sistema deverá ter as propagandas supridas por AdSense. [Observação participativa - Propagandas](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#propagandas)
 
 ### Requisito de Design Três
-O sistema deverá haver uma guia de categoria de postagem no topo da página.
+O sistema deverá haver uma guia de categoria de postagem no topo da página.[Observação participativa - Criar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#criar-postagem)
 
 ### Requisito de Design Quatro
-O sistema deverá ter opções para compartilhamento, comentário e classificação para cada postagem, localizado abaixo da postagem.
+O sistema deverá ter opções para compartilhamento, comentário e classificação para cada postagem, localizado abaixo da postagem.[Observação participativa - Compartilhar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#compartilhar-postagem), [Observação participativa - Comentar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#comentar-uma-postagem), [Observação participativa - Classificar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#classificar-uma-postagem)
 
 ### Requisito de Design Cinco
-O sistema deverá ter um botão de login e registro no topo da página, e ao usuário realizar o login em sua conta deverá desaparecer.
+O sistema deverá ter um botão de login e registro no topo da página, e ao usuário realizar o login em sua conta deverá desaparecer. [Observação participativa - Cadastrao](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cadastro), [Observação participativa - Login](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#login)
 
 ### Requisito de Design Seis
 O sistema deverá se ajustar de forma responsiva, ou seja, ajustando todo o conteúdo da tela à plataforma que o usuário estiver utilizando.
 
 ### Requisito de Design Sete
-Os botões de compartilhamento deverão ser apropriados á rede social.
+Os botões de compartilhamento deverão ser apropriados á rede social. [Observação participativa - Cores e botões](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cores-e-bot%C3%B5es)
 
 ### Requisito de Design Oito
-Todo botão de report deverá ser vermelho.
+Todo botão de report deverá ser vermelho. [Observação participativa - Cores e botões](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cores-e-bot%C3%B5es)
 
 ## Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
@@ -152,8 +153,8 @@ O servidor deverá estar devidamente equipado com hardware capaz de prover uma i
 * CSS3
 
 ### Interfaces de Comunicações
-* O sistema deverá ter uma interface de comunicação que possibilitará uma ligação com outro sistema de criação de meme chamado Memeful.
-* O sistema deverá ter uma interface de comunicação que possibilitará o registro de uma conta no site pelas redes sociais Google+ e Facebook.
-* O sistema deverá ter uma interface de comunicação que possibilitará compartilhamento de postagem com as redes sociais (Google+, Facebook, Pinterest e Twitter).
-* O sistema deverá ter uma interface de comunicação que possibilitará o envio do link da postagem por e-mail.
+* O sistema deverá ter uma interface de comunicação que possibilitará uma ligação com outro sistema de criação de meme chamado Memeful. [Observação participativa - Criar post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#criar-postagem)
+* O sistema deverá ter uma interface de comunicação que possibilitará o registro de uma conta no site pelas redes sociais Google+ e Facebook. [Observação participativa - Cadastro](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cadastro)
+* O sistema deverá ter uma interface de comunicação que possibilitará compartilhamento de postagem com as redes sociais (Google+, Facebook, Pinterest e Twitter).[Observação participativa - Compartilhar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#compartilhar-postagem)
+* O sistema deverá ter uma interface de comunicação que possibilitará o envio do link da postagem por e-mail.[Observação participativa - Compartilhar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#compartilhar-postagem)
 
