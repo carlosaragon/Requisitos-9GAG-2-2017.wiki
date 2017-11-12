@@ -7,15 +7,16 @@
 |**30/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira versão do plano de elicitação|
 |**05/09/17**|  Carlos Aragon | 0.2  | Adição da entrevista aberta e observação participativa|
 |**12/09/17**|  Carlos Aragon | 1.0  | Revisão final plano de elicitação|
+|**12/11/17**|  Ateldy Brasil | 1.1  | Especificação: o software trabalhado será na versão web|
 ---
 
 ## 1. Apresentação
 
-Este documento foi desenvolvido para a disciplina de Requisitos em Software da Universidade de Brasília para planejamento do software 9Gag.
+Este documento foi desenvolvido para a disciplina de Requisitos em Software da Universidade de Brasília para planejamento do software 9Gag na versão web.
 
 ## 2. Objetivo
 
-O presente documento visa definir as técnicas que serão aplicadas para elicitação de requisitos do software 9Gag, buscando compreender a visão dos stakeholders dos interessados no sistema.
+O presente documento visa definir as técnicas que serão aplicadas para elicitação de requisitos do sistema web 9Gag, buscando compreender a visão dos stakeholders dos interessados no software.
 
 ## 3. Stakeholders
 
