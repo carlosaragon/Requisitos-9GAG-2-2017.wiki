@@ -1,3 +1,9 @@
+## Histórico de Revisão
+
+| Data | Responsável | Versão | Mudança realizada |
+|:----:| ----------- |:------:| ----------------- |
+| **12/11/17** | Bruno Matias | 0.1  | Upload - todas as versões  |
+
 [Versão 0.0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/Diagrama_UC_V0.0.png)
 
 [Versão 0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/Diagrama.png)
