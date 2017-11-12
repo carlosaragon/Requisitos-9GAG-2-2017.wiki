@@ -2,6 +2,7 @@
 |---|---|---|---|
 |**05/11/17**|  Bruno Matias Casas | 0.1  | Entrevista - Usuarios 9gag |
 |**12/11/17**|  Carlos Aragon | 1.0  | Revisão |
+|**12/11/17**|  Ateldy Filho | 1.1  | Revisão - Retirados RF e RNF sobre Modo Noturno dos Resultados Obtidos |
 ---
 
 Entrevista fechada com usuários do 9gag
@@ -91,16 +92,12 @@ Utilizando a tecnica de entrevista para elicitação de requisitos foi possível
 
 1.4 – O sistema deverá permitir que usuários coloquem o post em uma ou mais das categorias disponíveis. [Shoud have]
 
-1.5 – O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. [Would have]
-
 #### Requisitos Não Funcionais
 
 2.1- E considerado inadequado conteúdo chocante ou que promovem ódio, intolerância, discriminação ou violência.
  
 2.2 – Todo botão de report deverá ser vermelho.
 
-2.3 – O modo noturno deverá alterar o esquema de cores do sistema para cores escuras.
+2.3 – O site deverá implementar um bom sistema de SEO
 
-2.4 – O site deverá implementar um bom sistema de SEO
-
-2.5 – O sistema deve mostrar postagens de forma dinamica onde dois posts possam ser visualidados na tela.
+2.4 – O sistema deve mostrar postagens de forma dinamica onde dois posts possam ser visualidados na tela.
