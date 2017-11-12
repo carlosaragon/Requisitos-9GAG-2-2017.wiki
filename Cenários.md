@@ -41,7 +41,7 @@
   * [[CN49] - Compartilhar meme no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-Pinterest)
   * [[CN50] - Compartilhar meme no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-GooglePlus)  
   * [[CN12] - Compartilhar meme no Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-no-facebook)
-  * [[CN13] - escolher compartilhar no facebook pelas opções](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Escolher-compartilhar-no-facebook-pelas-opcoes) - [[Deletado]]
+  * [[CN13] - Escolher compartilhar no Facebook pelas opções](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Escolher-compartilhar-no-facebook-pelas-opcoes) - [[Não existe mais]]
   * [[CN34] - Compartilhar meme por E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Compartilhar-meme-por-email)
 * [[CN17] - Ter sua conta do 9gag vinculada ao facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Ter-sua-conta-do-9gag-vinculada-ao-facebook)
 * [[CN35] - Denunciar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Denunciar-postagem)
