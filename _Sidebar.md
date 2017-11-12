@@ -12,8 +12,10 @@
 **Elicitação**
   * [ ] [Plano de Elicitação de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Plano-de-Elicitação-de-Requisitos)
   * [ ] [Coleta de Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Coleta-de-Requisitos)
-  * [ ] [Requisitos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Requisitos)
 
+---
+**Requisitos**
+  * [ ] [Requisitos e Priorização](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Requisitos)
 ---
 
 **Modelagem**
