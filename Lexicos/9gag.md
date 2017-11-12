@@ -1,5 +1,7 @@
 ## L01 - 9GAG
 
+Autor: Wallacy Braz
+
 | Nome: | 9GAG |
 |:-----:| ---- |
 | **Noção:** | Site de [conteúdo humorístico](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). O nome é por causa que originalmente a pagina mostrava nove publicações ([gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme)). |
