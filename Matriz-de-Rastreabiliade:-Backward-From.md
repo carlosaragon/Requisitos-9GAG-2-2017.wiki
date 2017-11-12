@@ -55,7 +55,7 @@
 |RF41|  O usuário deve poder sair da sua conta logada. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | RF27 | Usuário logado |
 |RF42| O usuário logado deve ser notificado sobre suas postagens e ações.| | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | RF08<br>  RF14<br>  RF15<br>  RF37<br>| Usuário logado |
 |RF43| Nas páginas em que a lista de conteúdos é muito grande, deve ter um botão de voltar ao topo. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | | Usuário logado <br> Usuário não logado |
-|RF44| O usuário deve poder visualizar um comentário. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | |
+|RF44| O usuário deve poder visualizar um comentário. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF40 | Usuário logado <br> Usuário não logado |
 ---
 
 ### Requisitos Não Funcionais
