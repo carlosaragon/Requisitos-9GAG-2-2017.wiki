@@ -18,9 +18,9 @@ A introspecção foi realizada por alguns membros do grupo, sobre os resultados 
 
 1. **Usuário Casual**: usuário não cadastrado com padrão de acesso casual:
 
-    1. Sistema de Categorias: permite ao usuário casual visualizar conteúdo relacionado a um tema específico. - (Brainstorming - Tópico 4)
-    1. O usuário pode vincular uma conta do Facebook ou Google+, tornando-se assim usuário cadastrado. (Brainstorming - Tópico 6)
-    1. Permite ao usuário ver os posts mais populares. (Brainstorming - Tópico 8)
+    1. Sistema de Categorias: permite ao usuário casual visualizar conteúdo relacionado a um tema específico. - ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 4)
+    1. O usuário pode vincular uma conta do Facebook ou Google+, tornando-se assim usuário cadastrado. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 6)
+    1. Permite ao usuário ver os posts mais populares. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 8)
 
 ### Relato da Instrospeção: Comportamento do usuário cadastrado
 
@@ -28,11 +28,11 @@ A introspecção foi realizada por alguns membros do grupo, sobre os resultados 
 
 2. **Usuário Cadastrado**: usuário com padrão de acesso constante e engajamento em publicações:
 
-    1. Capaz de criar e publicar seu conteúdo, o qual pode ser exposto no seu perfil. (Brainstorming - Tópico 1)
-    1. Sistema de Categorias: para o usuário cadastrado permite visualizar e categorizar conteúdo criado relacionando-o a um tema específico. (Brainstorming - Tópico 4)
-    1. Deve ser capaz de denunciar e reportar conteúdo que seja ofensivo e/ou inapropriado. (Brainstorming - Tópico 5)
-    1. O usuário deve fazer login por redes sociais. (Brainstorming - Tópico 6)
-    1. O usuário poderá indicar se um conteúdo lhe agrada ou não. (Brainstorming - Tópico 7)
-    1. Permite ao usuário ver os posts mais populares. (Brainstorming - Tópico 8)
-    1. O usuário poderá compartilhar o conteúdo do 9Gag em outras redes sociais. (Brainstorming - Tópico 9)
+    1. Capaz de criar e publicar seu conteúdo, o qual pode ser exposto no seu perfil. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 1)
+    1. Sistema de Categorias: para o usuário cadastrado permite visualizar e categorizar conteúdo criado relacionando-o a um tema específico. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 4)
+    1. Deve ser capaz de denunciar e reportar conteúdo que seja ofensivo e/ou inapropriado. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 5)
+    1. O usuário deve fazer login por redes sociais. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 6)
+    1. O usuário poderá indicar se um conteúdo lhe agrada ou não. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 7)
+    1. Permite ao usuário ver os posts mais populares. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 8)
+    1. O usuário poderá compartilhar o conteúdo do 9Gag em outras redes sociais. ([Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming) - Tópico 9)
 
