@@ -31,7 +31,8 @@
 
   **Análise**
 
-* [Matriz de Verificação](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-verificacao-e-validacao)
+* [Processo de Verificação: 1º Inspenção](https://docs.google.com/spreadsheets/d/1BbrRPJBZlRKZbv_rK60ITA4jDSZKGKuMN7M4-pY81_M/edit?usp=sharing)
+* [Processo de Verificação: 2º Inspenção]
 
 ---
 
