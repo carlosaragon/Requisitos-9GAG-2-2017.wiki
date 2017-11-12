@@ -8,6 +8,8 @@
 |**10/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.0  | Relato dos processos do I-estrela |
 |**20/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.1  | Adequação de requisitos de acordo com a matriz de verificação e validação |
 |**05/11/17**|  Carlos Aragon | 1.2  | Adição do fator de priorização de acordo com a tecnica MoSCoW <br> [Versão 1.2](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Requisitos-Versão-1.2)|
+|12/11/17|Ateldy Brasil|1.3| Remoção do Requisito RF25.|
+|12/11/17|Iasmin Mendes|1.4| Adição dos requisitos RF39 a RF44.|
 
 
 ---
