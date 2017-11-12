@@ -74,10 +74,3 @@
 | RNF10 | As propragrandas deverão ser supridas por adsense.| | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>|  |
-
-
-## Requisitos Removidos
-
-| ID | Requisito Removido |
-|---|---|
-| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. |
