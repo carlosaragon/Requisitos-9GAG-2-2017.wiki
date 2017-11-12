@@ -50,6 +50,8 @@ A versão 0.1 desta matriz foi construída no Google Drive e transposta para wik
 |RF35|O sistema deve impedir o usuário logado de mudar seu campo de gênero|    |[US43](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/41)|[UC36](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)| [Configurar meu perfil](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/ConfigurarPerfil.png)|
 |RF36|A senha do usuário deverá ser criptografada| [CN03](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-no-9gag)<br> [CN04](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-email)<br> [CN05](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Google-Plus)<br> [CN06](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Logar-com-Facebook)<br>  |[US01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/42) <br> [US02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/45) <br> [US03](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/36) <br> [US04](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/37) <br> [US05](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/38) <br> [US06](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/39)|[UC01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC01) <br> [UC02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC02)|[Fazer login](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Login.png)|
 
+---
+
 ### Requisitos Não Funcionais
 
 |RNF|Requisito| Cenário |História de usuário|Caso de uso|Funcionalidade|
@@ -66,6 +68,8 @@ A versão 0.1 desta matriz foi construída no Google Drive e transposta para wik
 | RNF10 | As propragrandas deverão ser supridas por adsense. |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. |
+
+---
 
 ### Considerações
 
