@@ -10,6 +10,7 @@
 | **12/11/17** | Bruno Matias Casas | 0.6  | feito e linkado - UC39, UC40, UC41 E UC42 |
 | **12/11/2017** |Bruno Matias Casas | 0.7 |   Alteração no nome da UC01 |
 | **12/11/2017** |Bruno Matias Casas | 0.8 |   Criado - UC43 e 44 |
+| **12/11/2017** | Wallacy Braz | 0.9 | Criado - UC45 |
 
 # Casos de Uso
 
@@ -29,6 +30,7 @@
 	* [ ] [UC19 - Visualizar Comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC19)
 	* [ ] [UC20 - Responder Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC20)
 	* [ ] [UC21 - Classificar Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC21)
+	* [ ] [UC45 - Denunciar Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC45)
   * [ ] [UC22 - Deletar Comentario](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC22)
   * [ ] [UC23 - Compartilhar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC23)
     * [ ] [UC37 - Compartilhar Postagem em Rede Social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC37)
