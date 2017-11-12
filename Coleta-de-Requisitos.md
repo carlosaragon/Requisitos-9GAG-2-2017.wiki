@@ -23,11 +23,11 @@ Seguem as técnincas aplicadas para as coletas de requisitos:
 
 ### 3.1 Primeira coleta
 
-  * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
-  * [Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
+  * [ ] [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
+  * [ ] [Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
 
 ### 3.2 Segunda coleta
 
-* [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
-* [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)
+* [ ] [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
+* [ ] [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)
 
