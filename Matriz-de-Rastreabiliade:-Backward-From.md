@@ -1,6 +1,12 @@
-# Matriz de Rastreabiliade: Backward From
+# Histórico de Revisão
 
-## Requisitos Funcionais
+| Data | Responsável | Versão | Mudança realizada |
+|:----:| ----------- |:------:| ----------------- |
+| **05/11/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira Versão. |
+
+## Matriz de Rastreabiliade: Backward From
+
+### Requisitos Funcionais
 
 | ID | Requisito Funcional | Processo de Elicitação | Dependência | Ator/Envolvido |
 |---|---|---|---|---|
@@ -45,7 +51,7 @@
 
 ---
 
-## Requisitos Não Funcionais
+### Requisitos Não Funcionais
 
 | ID | Requisito Não Funcional | Processo de Elicitação | Dependência | Ator/Envolvido |
 |---|---|---|---|---|
