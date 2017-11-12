@@ -11,15 +11,15 @@ sistema​ ​ 9GAG​ ​ ser​ ​ de​ ​ fato​ ​ uma​ ​ rede​ �
 
 **Argumentação**
 
-**p1​​** ​ - ​ ​ O ​ ​ software​ ​ 9GAG​ ​ não​ ​ apresenta​ ​ as​ ​ funções​ ​ mais​ ​ comuns​ ​ em​ ​ redes​ ​ sociais,​ ​ como​ ​ troca​ ​ de​ ​ mensagem​ ​ entre​ ​ indivíduos,​ ​ seguidores​ ​ e compartilhamento​ ​ do​ ​ conteúdo​ ​ postado​ ​ com​ ​ um​ ​ determinado​ ​ usuário​ ​ do​ ​ 9GAG.
+**p1​​** ​ - ​ ​ O ​ ​ software​ ​ 9GAG​ ​ não​ ​ apresenta​ ​ as​ ​ funções​ ​ mais​ ​ comuns​ ​ em​ ​ redes​ ​ sociais,​ ​ como​ ​ troca​ ​ de​ ​ mensagem​ ​ entre​ ​ indivíduos,​ ​ seguidores​ ​ e compartilhamento​ ​ do​ ​ conteúdo​ ​ postado​ ​ com​ ​ um​ ​ determinado​ ​ usuário​ ​ do​ ​ 9GAG.(Daniel)
 
-**p2​** ​ - ​ ​ Não​ ​ permite​ ​ a ​ ​ construção​ ​ de​ ​ relações​ ​ de​ ​ amizades​ ​ entre​ ​ os​ ​ usuários.
+**p2​** ​ - ​ ​ Não​ ​ permite​ ​ a ​ ​ construção​ ​ de​ ​ relações​ ​ de​ ​ amizades​ ​ entre​ ​ os​ ​ usuários.(Ateldy)
 
-**p3​** ​ - ​ ​ Não​ ​ disponibiliza​ ​ acesso​ ​ direto​ ​ ao​ ​ perfil​ ​ dos​ ​ usuários​ ​ para​ ​ conhecimento​ ​ dos​ ​ interesses​ ​ individuais​ ​ de​ ​ cada​ ​ um.
+**p3​** ​ - ​ ​ Não​ ​ disponibiliza​ ​ acesso​ ​ direto​ ​ ao​ ​ perfil​ ​ dos​ ​ usuários​ ​ para​ ​ conhecimento​ ​ dos​ ​ interesses​ ​ individuais​ ​ de​ ​ cada​ ​ um.(Bruno)
 
-**p4​** ​ - ​ ​ O ​ ​ 9GAG​ ​ permite​ ​ os​ ​ usuários​ ​ se​ ​ relacionarem​ ​ por​ ​ comentários​ ​ nas​ ​ publicações​ ​ e ​ ​ marcando​ ​ amigos​ ​ de​ ​ redes​ ​ sociais​ ​ externas​ ​ ao​ ​ site.
+**p4​** ​ - ​ ​ O ​ ​ 9GAG​ ​ permite​ ​ os​ ​ usuários​ ​ se​ ​ relacionarem​ ​ por​ ​ comentários​ ​ nas​ ​ publicações​ ​ e ​ ​ marcando​ ​ amigos​ ​ de​ ​ redes​ ​ sociais​ ​ externas​ ​ ao​ ​ site.(Daniel)
 
-**p5​​** ​ - ​ ​ O ​ ​ 9GAG​ ​ é ​ ​ uma​ ​ rede​ ​ social​ ​ entre​ ​ indivíduo​ ​ e ​ ​ a ​ ​ comunidade​ ​ interessada​ ​ em​ ​ memes,​ ​ com​ ​ potencial​ ​ ainda​ ​ não​ ​ explorado​ ​ sobre​ ​ a ​ ​ relação indivíduo-indivíduo.
+**p5​​** ​ - ​ ​ O ​ ​ 9GAG​ ​ é ​ ​ uma​ ​ rede​ ​ social​ ​ entre​ ​ indivíduo​ ​ e ​ ​ a ​ ​ comunidade​ ​ interessada​ ​ em​ ​ memes,​ ​ com​ ​ potencial​ ​ ainda​ ​ não​ ​ explorado​ ​ sobre​ ​ a ​ ​ relação indivíduo-indivíduo.(Iasmin)
 
 **Preferências**
 
