@@ -1,5 +1,7 @@
 ## L12 - Gif
 
+Autor: Bruno Matias
+
 | Nome: | gif |
 |:-----:| --- |
 | **Noção:** | É um formato de imagem com animações. |
