@@ -28,13 +28,14 @@ Logar no 9gag utilizando registro em uma rede social.
 ### Regras de Negócios
 
 * [RN01]Logos das redes sociais como botões na pagina de login.
+* [RN02]As redes sociais possíveis são: Facebook e google+. 
 ---
 
 ### Fluxo Principal:
 
 1. O usuário não logado acessa o sistema 9gag.
 2. O usuário não logado clica em "Logar".
-3. O usuário não logado clica em alguma logo referente a uma rede social.
+3. O usuário não logado clica em alguma logo referente a uma rede social.[UC40][UC41]
 4. O sistema autentica os dados.[FA01]
 5. O usuário agora logado, é redirecionado pra pagina de categoria "hot".
 
@@ -43,7 +44,7 @@ Logar no 9gag utilizando registro em uma rede social.
 #### [FA01] O usuário nunca fez login no 9gag por redes sociais.
 1. O usuário não logado acessa o sistema 9gag.
 2. O usuário não logado clica em "Logar".
-3. O usuário não logado clica em alguma logo referente a uma rede social.
+3. O usuário não logado clica em alguma logo referente a uma rede social.[UC40][UC41]
 4. O usuário não logado aceita termos de compartilhamento de informações.[FE01]
 5. O usuário agora logado, é redirecionado pra pagina de categoria "hot".
 
