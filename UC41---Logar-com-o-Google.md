@@ -53,7 +53,7 @@ Logar no 9gag utilizando registro do Google+.
 3. O usuário não logado clica na logo referente ao Google+.
 4. O usuário não logado preenche os campos de login da Google+.
 5. O usuário clica em "logar".
-6. O usuário retorna a parte 3 do fluxo principal ou 4 do [FA01].
+6. O usuário retorna a parte 3 do fluxo principal ou do [FA01].
 
 ### Fluxo de Exceção
 
