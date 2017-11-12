@@ -5,6 +5,7 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |**30/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira versão do plano de elicitação|
+|**12/11/17**|  Carlos Aragon | 1.0  | Revisão documento de coleta |
 ---
 
 ## 1. Apresentação
@@ -13,14 +14,16 @@ Este documento foi desenvolvido para a disciplina de Requisitos em Software da U
 
 ## 2. Objetivo
 
-Apresentar os resultados das técnicas de Brainstorming e Introspecção aplicadas na primeira coleta de requisistos do sistema.
+Apresentar os resultados das técnicas de Brainstorming, Introspecção, entrevista aberta e observação participativa aplicadas na coleta de requisistos do sistema.
 
-## 3. Resultados da Coleta
+## 3. Resultados das Coletas
 
-Segue as técnincas aplicadas para a coleta de requisitos:
+Seguem as técnincas aplicadas para as coletas de requisitos:
 
-* [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
-* [Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
+#3.1 Primeira coleta
+  * [Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)
+  * [Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)
+#3.2 Segunda coleta
 * [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
 * [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)
 
