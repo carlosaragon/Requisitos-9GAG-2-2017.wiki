@@ -59,6 +59,7 @@
 | RF41 | O usuário deve poder sair da sua conta logada. | Must |
 | RF42 | O usuário logado deve ser notificado sobre suas postagens e ações. | Could |
 | RF43 | Nas páginas em que a lista de conteúdos é muito grande, deve ter um botão de voltar ao topo. | Would |
+| RF44 | O usuário deve poder visualizar um comentário. | Must |
 
 ---
 
