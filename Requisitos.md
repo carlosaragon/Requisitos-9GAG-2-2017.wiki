@@ -54,8 +54,8 @@
 | RF34 | O sistema deve permitir o usuário conectar ou desconectar as redes sociais(Facebook e Google+) em sua conta quando quiser. | Should |
 | RF35 | O sistema deve impedir o usuário logado de mudar seu campo de gênero | Could |
 | RF36 | A senha do usuário deverá ser criptografada. | Must |
-| RF37 | O usuário logado deve poder apagar uma postagem feita por ele anteriormente. | Must |
-| RF38 | O usuário deve poder visualizar uma postagem. | Must |
+| RF39 | O usuário logado deve poder apagar uma postagem feita por ele anteriormente. | Must |
+| RF40 | O usuário deve poder visualizar uma postagem. | Must |
 
 ---
 
