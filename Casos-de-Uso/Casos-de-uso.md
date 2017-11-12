@@ -48,3 +48,6 @@
       * [UC40 - Logar com o Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC40---logar-com-o-Facebook)
       * [UC41 - Logar com o Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC41---Logar-com-o-Google)
   * [UC42 - Criar meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC42)
+  * [UC43 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC43)
+  * [UC44 - Ver notificações](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC44)
+
