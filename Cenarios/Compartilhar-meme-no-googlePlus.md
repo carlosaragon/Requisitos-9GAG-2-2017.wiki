@@ -4,7 +4,7 @@
 | **12/11/17** | Daniel Marques | 1.0 | Criação do cenário |
 ---
 
-## CN12 - Compartilhar Meme no Google Plus
+## CN50 - Compartilhar Meme no Google Plus
 
 | Título: | Compartilhar [Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) no [Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/GooglePlus) |
 |:-------:| -------------- |
