@@ -8,5 +8,5 @@
 
 [Versão 0.4](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/Diagrama_UC_V0.4.png)
 
-## Versão 0.5: ##
-![Versão 0.5](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/Diagrama_UC_V0.5.png)
+## Versão 1.0: ##
+![Versão 1.0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/Diagrama_UC_V0.5.png)
