@@ -7,7 +7,7 @@
 |**05/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.3  | Relato dos processos do NFR |
 |**10/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.0  | Relato dos processos do I-estrela |
 |**20/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.1  | Adequação de requisitos de acordo com a matriz de verificação e validação |
-|**05/11/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.2  | Adição do fator de priorização de acordo com a tecnica MoSCoW |
+|**05/11/17**|  Carlos Aragon | 1.2  | Adição do fator de priorização de acordo com a tecnica MoSCoW |
 
 ---
 
