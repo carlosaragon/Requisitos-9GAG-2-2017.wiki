@@ -2,8 +2,8 @@
 
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
-| **05/11/17** | Bruno Matias Casas | 0.1 | Uploud - AR02, AR03 |
-| **12/11/17** | Bruno Matias e Daniel Marques | 0.2 | Criação e Uploud - AR05 |
+| **05/11/17** | Bruno Matias Casas | 0.1 | Upload - AR02, AR03 |
+| **12/11/17** | Bruno Matias e Daniel Marques | 0.2 | Criação e Upload - AR05 |
 
 Seguem as argumentações elaboradas pelo grupo durante o projeto.
 
