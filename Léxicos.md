@@ -4,7 +4,8 @@
 |:----:| ----------- |:------:| ----------------- |
 | **09/09/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Léxicos feitos na ferramenta C&L. |
 | **08/11/17** | Daniel Marques | 0.2 | Criação dos léxicos Comentar, Comentário, Pinterest, e Twitter. |
-| **10/11/17** | Daniel Marques | 0.3 | Criação dos léxicos Avatar, Cliente de E-mail, Memeful, Tag e Upload. |
+| **09/11/17** | Iasmin Mendes | 0.3 | Criação dos léxicos Cadastrado, Logado, Postado e Rede Social. |
+| **10/11/17** | Daniel Marques | 0.4 | Criação dos léxicos Avatar, Cliente de E-mail, Memeful, Tag e Upload. |
 
 # Sumário de Léxicos
 
