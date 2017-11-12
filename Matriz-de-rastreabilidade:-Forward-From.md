@@ -54,6 +54,7 @@
 |RF40| O usuário deve poder visualizar uma postagem. | [CN24](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Visualizar-Postagem) | [US13](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/6) | [UC11](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC11) | [Visualizar Postagem](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Visualizar.png) | 
 |RF41| O usuário deve poder sair da sua conta logada.| [CN20](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Deslogar-do-9gag) | [US07](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/48) | [UC05](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05) | [Deslogar](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Logout.png)|
 |RF42| O usuário logado deve ser notificado sobre suas postagens e ações. | [CN41](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Ver-notificacoes-de-perfil) | [US34](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/26) | - [](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC) | [Ver Notificações](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Notificações.png)|
+|RF43| | | [US42](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49) | | [Voltar ao topo](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/VoltarTopo.png) |
 
 **Observações:**
 
