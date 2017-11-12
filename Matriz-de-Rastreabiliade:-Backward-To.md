@@ -5,14 +5,14 @@
 |** **| Iasmin Mendes | 0.1  | Modelo da Matriz |
 | **11/11/17** | Iasmin Mendes | 0.1 | Funcionalidades relacionadas ao Cadastro e Login |
 | **11/11/17** | Iasmin Mendes | 0.2 | Funcionalidades de postagem, cadastro, compartilhamento e perfil. |
-| **11/11/17** | Iasmin Mendes | 0.3 | Artefatos relacionados a funcionalidade de configurar conta. |
-| **12/11/17** | Iasmin Mendes | 0.4 | Complementação dos requistos das funcionalidades de Voltar ao Topo, Deslogar, Visualizar Postagem, Visualizar Comentário e Denunciar Comentário. |
-| **12/11/17** | Daniel Marques | 0.5 | Adição dos Cenários CN48, CN49 e CN50 na funcionalidade Compartilhar Postagem. |
-| **12/11/17** | Bruno Matias Casas | 0.6 | Adição da UC44 na funcionalidade ver notificações. |
-| **12/11/17** | Bruno Matias Casas | 0.7 | Adição da UC43 na funcionalidade voltar ao topo. |
-| **12/11/17** | Bruno Matias Casas | 0.8 | Adição da UC39, 40, 41 na funcionalidade fazer login. |
-| **12/11/17** | Bruno Matias Casas | 0.8 | Adição da UC42 na funcionalidade fazer um post. |
-| **12/11/17** | Iasmin Mendes | 0.9 | Adição dos cenários CN47, CN45 e CN51 |
+| **11/11/17** | Iasmin Mendes | 0.3 | Artefatos relacionados a funcionalidade de configurar conta. <br>[Versão 0.3](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabilidade:-Backward-to---Vers%C3%A3o-0.3)|
+| **12/11/17** | Iasmin Mendes | 1.1 | Complementação dos requistos das funcionalidades de Voltar ao Topo, Deslogar, Visualizar Postagem, Visualizar Comentário e Denunciar Comentário. |
+| **12/11/17** | Daniel Marques | 1.2 | Adição dos Cenários CN48, CN49 e CN50 na funcionalidade Compartilhar Postagem. |
+| **12/11/17** | Bruno Matias Casas | 1.3 | Adição da UC44 na funcionalidade ver notificações. |
+| **12/11/17** | Bruno Matias Casas | 1.4 | Adição da UC43 na funcionalidade voltar ao topo. |
+| **12/11/17** | Bruno Matias Casas | 1.5 | Adição da UC39, 40, 41 na funcionalidade fazer login. |
+| **12/11/17** | Bruno Matias Casas | 1.6 | Adição da UC42 na funcionalidade fazer um post. |
+| **12/11/17** | Iasmin Mendes | 1.7 | Adição dos cenários CN47, CN45 e CN51 |
 
 ## Matriz de Rastreabilidade: Backward-to
 
