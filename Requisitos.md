@@ -7,8 +7,8 @@
 |**05/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.3  | Relato dos processos do NFR |
 |**10/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.0  | Relato dos processos do I-estrela |
 |**20/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.1  | Adequação de requisitos de acordo com a matriz de verificação e validação |
-|**05/11/17**|  Carlos Aragon | 1.2  | Adição do fator de priorização de acordo com a tecnica MoSCoW |
-|**12/11/17**|  Ateldy Brasil | 1.3  | Remoção do RF25 |
+|**05/11/17**|  Carlos Aragon | 1.2  | Adição do fator de priorização de acordo com a tecnica MoSCoW <br> [Versão 1.2](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Requisitos-Versão-1.2)|
+
 
 ---
 
@@ -73,9 +73,3 @@
 | RNF10 | As propragrandas deverão ser supridas por adsense. | Must |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. | Should |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. | Must |
-
-## Requisitos Removidos
-
-| ID | Requisito Removido |
-|---|---|
-| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. |
