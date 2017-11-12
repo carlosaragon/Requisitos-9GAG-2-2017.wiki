@@ -2,7 +2,7 @@
 
 # 9GAG
 
-Projeto desenvolvido para levantamento de requisitos do software [9GAG](https://9gag.com/) dentro da disciplina de Requisitos em Engenharia de Software ministrada pelos professores Milene Serrano e Maurício Serrano na Universidade de Brasília - Campus Gama.
+Projeto desenvolvido para levantamento de requisitos do software [9GAG](https://9gag.com/) em sua versão web, dentro da disciplina de Requisitos em Engenharia de Software, ministrada pelos professores Milene Serrano e Maurício Serrano na Universidade de Brasília - Campus Gama.
 
 ## Integrantes
 
