@@ -58,3 +58,16 @@ O usuário pode pesquisar um post usando alguma palavra-chave. Os posts relacion
 #### Perfil
 
 O usuário possui uma aba onde fica registrado as suas ações no 9gag, como postagens que ele realizou, comentários feitos, avaliações. Nesta aba é possível configurar as informações do seu perfil também.
+
+#### Idioma do sistema
+
+O sistema é disponibilizado apenas em inglês, assim como a grande maioria das postagens, sem possiblidade de alteração do idioma da página.
+
+#### Multiplataforma
+O sistema é disponiblizado em multiplataforma, poodendo ser acessado por meio da sua url ou pelo download de seu aplicativo oficial, disponibilizado pela Google play store e a Apple app store.
+
+#### Propagandas
+Todas as propagandas disponibilizadas no site são providas pela plataforma de anuncios do Google, a Google AdSense.
+
+#### Cores e botões
+Todos os botões possuem logos e cores condizentes com o padrão estabelecido pela grande maioria dos sites, como por exemplo botão com o simbolo do Facebook para compartilhar uma postagem no Facebook.
