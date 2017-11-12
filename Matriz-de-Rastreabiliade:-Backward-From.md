@@ -62,7 +62,7 @@
 | RNF04 | Fácil aprendizagem do sistema por parte do usuário || [NFR: Fácil Aprendizagem](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/NFR/NFR_ConteúdoAgradavel.png) | | Usuário logado <br> Usuário não logado|
 | RNF05 | O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques. ||[Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | | Usuário logado <br> Usuário não logado|
 | RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela.| | [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | |
-| RNF07 | O sistema deverá ficar online 24/7.| | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
+| RNF07 | O sistema deverá ficar online 24/7.| | [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar)<br>| |
 | RNF08 | O sistema deverá ser disponibilizado apenas em inglês. | [AR02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-Idioma-V0) | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF09 | O sistema deverá ser disponibilizado em multiplataforma || [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
 | RNF10 | As propragrandas deverão ser supridas por adsense.| | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| |
