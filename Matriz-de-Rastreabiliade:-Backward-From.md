@@ -2,23 +2,24 @@
 
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
-| **05/11/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira Versão. |
+| **05/11/17** | Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | [Primeira Versão](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-From---Vers%C3%A3o-0.1) |
+| **11/11/17** |  Iasmin Mendes | 1.0  | Adição dos RichPictures |
 
 ## Matriz de Rastreabiliade: Backward From
 
 ### Requisitos Funcionais
 
-| ID | Requisito Funcional | Processo de Elicitação | Dependência | Ator/Envolvido |
+| ID | Requisito Funcional | RitchPicture / Argumentação | Processo de Elicitação | Dependência | Ator/Envolvido |
 |---|---|---|---|---|
-| RF01 | O sistema deve ter todo o conteúdo divido em categorias | [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF02<br>RF17| Usuário não logado <br> Usuário logado <br> |
-| RF02 | O usuário deve indicar a qual categoria pertence o meme quando faz a publicação. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF04<br>RF27 | Usuário logado <br> |
-| RF03 | O usuário deve dar uma descrição para a sua publicação. |[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
+| RF01 | O sistema deve ter todo o conteúdo divido em categorias | | [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF02<br>RF17| Usuário não logado <br> Usuário logado <br> |
+| RF02 | O usuário deve indicar a qual categoria pertence o meme quando faz a publicação. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF04<br>RF27 | Usuário logado <br> |
+| RF03 | O usuário deve dar uma descrição para a sua publicação. | [RP01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.1)|[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
 | RF04 | O sistema deve permitir a publicação de imagens, videos e gifs. |[Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF27 | Usuário logado <br> |
-| RF05 | O usuário pode indicar o post original ao fazer uma publicação. |[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
-| RF06 | O usuário deve indicar se o conteúdo postado é inadequado para menores de idade. |[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
-| RF37 | O usuário deve poder denunciar um comentário. |[Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF08<br>RF27 | Usuário logado <br> |
-| RF38 | O usuário deve poder denunciar uma postagem. |[Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF08<br>RF27 | Usuário logado <br> |
-| RF07 | O tamanho limite para um arquivo é 5MB. |[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
+| RF05 | O usuário pode indicar o post original ao fazer uma publicação. | |[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
+| RF06 | O usuário deve indicar se o conteúdo postado é inadequado para menores de idade. | |[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
+| RF37 | O usuário deve poder denunciar um comentário. | | [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF08<br>RF27 | Usuário logado <br> |
+| RF38 | O usuário deve poder denunciar uma postagem. | [RP01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.1)|[Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF08<br>RF27 | Usuário logado <br> |
+| RF07 | O tamanho limite para um arquivo é 5MB. | |[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
 | RF08 | Os posts devem permitir um sistema de comentários. | [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Introspecção](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Introspecção)<br>| RF04<br>RF27 | Usuário logado <br> |
 | RF09 | O usuário pode usar texto, imagem, gif ou emoticons para comentar. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF08<br>RF27 | Usuário logado <br> |
 | RF10 | O usuário pode classificar um comentário. | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF04<br>RF27 | Usuário logado <br>
