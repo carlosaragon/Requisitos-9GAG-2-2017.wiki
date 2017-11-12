@@ -8,6 +8,7 @@
 |**10/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.0  | Relato dos processos do I-estrela |
 |**20/10/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 1.1  | Adequação de requisitos de acordo com a matriz de verificação e validação |
 |**05/11/17**|  Carlos Aragon | 1.2  | Adição do fator de priorização de acordo com a tecnica MoSCoW |
+|**12/11/17**|  Ateldy Brasil | 1.3  | Remoção do RF25 |
 
 ---
 
@@ -41,7 +42,7 @@
 | RF22 | O sistema deverá ter dois tipos de usuários diferentes. | Must |
 | RF23 | O sistema deverá permitir que usuários acessem o perfil de outros por meio de comentários. | Could |
 | RF24 | O sistema deverá permitir o uso de espaços para propragandas. | Must |
-| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. | Want |
+| RF25 | - | - |
 | RF26 | O sistema deverá permtir o usuário a realizar cadastro. | Must |
 | RF27 | O sistema deve permitir o usuário efetuar login numa conta já cadastrada. | Must |
 | RF28 | O sistema deve permitir login por meio de redes sociais(Facebook e Google+). | Should |
@@ -72,3 +73,9 @@
 | RNF10 | As propragrandas deverão ser supridas por adsense. | Must |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. | Should |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. | Must |
+
+## Requisitos Removidos
+
+| ID | Requisito Removido |
+|---|---|
+| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. |
