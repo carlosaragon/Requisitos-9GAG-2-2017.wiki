@@ -6,6 +6,7 @@
 | **09/11/17** | Daniel Marques | 0.2 | Criação dos cenários CN12, CN34, CN35, CN37, CN41. |
 | **09/11/17** | Ateldy Brasil | 0.3 | Criação dos cenários CN14, CN29, CN30, CN31, CN32. |
 | **12/11/17** | Daniel Marques | 0.4 | Criação do cenário CN48, CN49, CN50, CN51. |
+|**09/11/17**| Bruno Matias Casas | 0.1  | Criação dos Cenários CN38, 39, 40, 42 e 43 |
 
 ## Sumário de Cenários
 
