@@ -66,6 +66,10 @@ A versão 0.1 desta matriz foi construída no Google Drive e transposta para wik
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. |
 
+### Considerações
+
+1. Há muitos requisitos associados a funcionalidades especificadas mas que não possuem um cenário relacionado.
+1. Requisitos Não funcionais que não surgiram a partir de um procedimento mais formal como i* ou NFR não puderam ser mapeados para alguma funcionalidade que contribua para sua contemplação.
 
 
 <!--
