@@ -3,7 +3,7 @@
 * [Home](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki)
 ---
 
-**Pré-Rastreabilidade**
+**Contextualização**
   * [x] [RichPictures](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture)
   * [ ] [Argumentação](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao)
 
@@ -38,9 +38,9 @@
 
 ---
 
-**Pós-Rastreabilidade**
-  * [ ] [Forward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-rastreabilidade:-Forward-From)
+**Rastreabilidade**
   * [x] [Backward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-From)
+  * [ ] [Forward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-rastreabilidade:-Forward-From)
   * [ ] [Backward-to](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-To)
 
 
