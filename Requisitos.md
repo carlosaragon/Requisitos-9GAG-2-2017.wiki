@@ -79,3 +79,9 @@
 | RNF10 | As propragrandas deverão ser supridas por adsense. | Must |
 | RNF11 | Os botões devem possuir logos e cores familiares aos usuários. | Should |
 | RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. | Must |
+
+## Requisitos Removidos
+
+|ID| Requisito | Motivo |
+|---|---|---|
+| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. | https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Argumentacao-modo-diurno-e-noturno-V0|
