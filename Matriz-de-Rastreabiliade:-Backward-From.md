@@ -6,6 +6,7 @@
 | **11/11/17** |  Iasmin Mendes | 1.0  | Adição dos RichPictures |
 | **12/11/17** |  Iasmin Mendes | 1.1  | Adição da Argumentação |
 | **12/11/17** |  Ateldy Brasil | 1.2  | Remoção do RF25 |
+| **12/11/17** | Bruno Matias Casas | 1.3  | Atualizar processo de elicitação |
 
 ## Matriz de Rastreabiliade: Backward From
 
