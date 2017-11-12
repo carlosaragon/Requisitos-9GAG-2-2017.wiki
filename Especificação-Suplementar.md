@@ -7,6 +7,7 @@
 |23/09/17| Carlos Aragon | 0.1  | Primeira versão da Especificação Suplementar|
 |23/09/17 | Bruno Matias  | 0.2  | Adição dos requisitos de design|
 |12/11/17 | Ateldy Brasil  | 0.3  | Remoção do Requisito de Design Nove - Modo Noturno|
+|12/11/17 | Revisão  | 1.0  | Revisão |
 
 ## Introdução
 
