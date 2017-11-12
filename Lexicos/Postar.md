@@ -1,5 +1,7 @@
 ## L17 - Postar
 
+Autor: Daniel Marques
+
 | Nome: | postar |
 |:-----:| ------ |
 | **Noção:** | Publicar mensagem, imagem, vídeo ou [gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Gif) em sites na internet. |
