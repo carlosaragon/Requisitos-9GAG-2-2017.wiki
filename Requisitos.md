@@ -42,7 +42,7 @@
 | RF22 | O sistema deverá ter dois tipos de usuários diferentes. | Must |
 | RF23 | O sistema deverá permitir que usuários acessem o perfil de outros por meio de comentários. | Could |
 | RF24 | O sistema deverá permitir o uso de espaços para propragandas. | Must |
-| RF25 | - | - |
+| RF25 | O sistema deverá permitir que o usuário escolha entre modo diurno e noturno. | Could |
 | RF26 | O sistema deverá permtir o usuário a realizar cadastro. | Must |
 | RF27 | O sistema deve permitir o usuário efetuar login numa conta já cadastrada. | Must |
 | RF28 | O sistema deve permitir login por meio de redes sociais(Facebook e Google+). | Should |
