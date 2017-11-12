@@ -44,3 +44,26 @@
 |RF34|O sistema deve permitir o usuário conectar ou desconectar as redes sociais(Facebook e Google+) em sua conta quando quiser|[US43](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/41)|[UC36](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)| [Configurar meu perfil](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/ConfigurarPerfil.png)|
 |RF35|O sistema deve impedir o usuário logado de mudar seu campo de gênero|[US43](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/41)|[UC36](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)| [Configurar meu perfil](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/ConfigurarPerfil.png)|
 |RF36|A senha do usuário deverá ser criptografada|[US01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/42) <br> [US02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/45) <br> [US03](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/36) <br> [US04](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/37) <br> [US05](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/38) <br> [US06](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/39)|[UC01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC01) <br> [UC02](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC02)|[Fazer login](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Login.png)|
+
+### Requisitos Não Funcionais
+
+|RNF|Requisito|História de usuário|Caso de uso|Funcionalidade|
+|--|---------|-------------------|-----------|--------------
+| RNF01 | Conteúdo deve ser agradável | [US14](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/7)<br>[US15](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/11) | [UC12](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC12)<br>[UC13](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC13) |[Visualizar Postagens por categoria](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/PostagensPorCategoria.png)<br> [Denunciar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Funcionalidade:-Denunciar-Postagem) |
+| RNF02 | Interface deve ser visualmente simples e atrativa |[US14](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/7)<br> | [UC12](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC12)<br> |[Visualizar Postagens por categoria](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/PostagensPorCategoria.png) |
+| RNF03 | Usuário deve se sentir seguro para se expressar | [US15](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/11)<br>[US16](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/8)<br>[US23](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/15)<br>   | [UC13](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC13)<br> [UC14](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC14)<br> [UC21](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC21)<br> |[Denunciar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Funcionalidade:-Denunciar-Postagem)<br> [Classificar Postagem](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Visualizar.png)<br>[Classificar Comentários](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/Comentar.png)<br> |
+| RNF04 | Fácil aprendizagem do sistema por parte do usuário | [US14](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/7)<br> | [UC12](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC12)<br> |[Visualizar Postagens por categoria](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/PostagensPorCategoria.png)<br> |
+| RNF05 | O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques. |
+| RNF06 | O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualidados na tela. |
+| RNF07 | O sistema deverá ficar online 24/7. |
+| RNF08 | O sistema deverá ser disponibilizado apenas em inglês. |
+| RNF09 | O sistema deverá ser disponibilizado em multiplataforma |
+| RNF10 | As propragrandas deverão ser supridas por adsense. |
+| RNF11 | Os botões devem possuir logos e cores familiares aos usuários. |
+| RNF12 | Conteúdos muito violentos ou relacionados a práticas ilegais são considerados conteúdos inapropriados. |
+
+
+
+<!--
+| [US](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/)<br> | [UC](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC)<br> |[]()<br> |
+-->
