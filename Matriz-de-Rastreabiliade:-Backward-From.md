@@ -10,7 +10,7 @@
 ### Requisitos Funcionais
 
 | ID | Requisito Funcional | RitchPicture / Argumentação | Processo de Elicitação | Dependência | Ator/Envolvido |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 | RF01 | O sistema deve ter todo o conteúdo divido em categorias | | [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)<br>[Brainstorming](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Brainstorming)<br>[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF02<br>RF17| Usuário não logado <br> Usuário logado <br> |
 | RF02 | O usuário deve indicar a qual categoria pertence o meme quando faz a publicação. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF04<br>RF27 | Usuário logado <br> |
 | RF03 | O usuário deve dar uma descrição para a sua publicação. | [RP01](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Vers%C3%A3o-0.1)|[Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br> | RF04<br>RF27 | Usuário logado <br> |
