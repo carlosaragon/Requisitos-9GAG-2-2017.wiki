@@ -9,6 +9,7 @@
 | **12/11/17** | Bruno Matias Casas | 1.3  | Atualizar processo de elicitação |
 |**12/11/17**|Iasmin Mendes|1.4| Adição dos requisitos RF39 a RF44.|
 |**12/11/17**|Ateldy Brasil|1.5| Atualização das relações de NFRs.|
+| **12/11/17** | Bruno Matias Casas | 1.6  | Atualizar processo de elicitação add i-estrela |
 
 ## Matriz de Rastreabiliade: Backward From
 
