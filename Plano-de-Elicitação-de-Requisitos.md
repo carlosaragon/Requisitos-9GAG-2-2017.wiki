@@ -5,7 +5,8 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |**30/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira versão do plano de elicitação|
-|**05/09/17**|  Carlos Aragon | 0.2  | Adequação do plano de elicitação|
+|**05/09/17**|  Carlos Aragon | 0.2  | Adição da entrevista aberta e observação participativa|
+|**12/09/17**|  Carlos Aragon | 1.0  | Revisão final plano de elicitação|
 ---
 
 ## 1. Apresentação
@@ -27,7 +28,8 @@ O presente documento visa definir as técnicas que serão aplicadas para elicita
 
 * **Brainstorming**: Esta técnica será aplicada por ser uma forma orgânica de se elicitar requisitos. O objetivo ao final dessa aplicação é obter uma visão superficial do software, observando o que os usuários mais notam e sentem necessários no site. Incluindo detalhes que eles sentem falta no site.
 * **Introspecção**: A introspecção será usada como uma forma de imaginar o caminho do usuário no sistema. Visando aprofundar nos requisitos obtidos por meio do Brainstorming.
-* **Entrevista Aberta**: A entrevista aberta será utilizada como forma de conhecer a opinião de usuários sobre o sistema. 
+* **Entrevista aberta**: A entrevista aberta será utilizada como forma de conhecer a opinião de usuários sobre o sistema. 
+* **Observação participativa**: A observação participativa será utilizada no âmbito de conhecer os requisitos do software que já existe pela visão dos membros do grupo. 
 
 ## 5. Resolução de Conflitos
 
