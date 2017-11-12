@@ -11,7 +11,7 @@
 | **12/11/17** | Iasmin Mendes | 1.5 | Remoção do RF25.|
 | **12/11/17** | Daniel Marques | 1.6 | Adição dos Cenários CN48, CN49 e CN50 no RF20. |
 | **12/11/17** | Bruno Matias Casas | 1.7 | Adição das UCs 39 a 44 |
-| **12/11/17** | Bruno Matias Casas | 1.8 | Adição do RF44 e inclusão do cenário CN51 |
+| **12/11/17** | Iasmin Mendes | 1.8 | Adição do RF44 e inclusão do cenário CN51 |
 
 ## Matriz de rastreabilidade: Forward-from
 
