@@ -1,3 +1,9 @@
+## Histórico de Revisão
+
+| Data | Responsável | Versão | Mudança realizada |
+|:----:| ----------- |:------:| ----------------- |
+| **08/11/17** | Daniel Marques | 1.0 | Criação do léxico |
+
 ## L06 - Comentar
 
 | Nome: | comentar |
