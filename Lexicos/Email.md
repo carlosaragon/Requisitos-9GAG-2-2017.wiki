@@ -1,5 +1,7 @@
 ## L09 - E-mail
 
+Autor: Iasmin Mendes
+
 | Nome: | e-mail |
 |:-----:| ------- |
 | **Noção:** | É um correio eletrônico. |
