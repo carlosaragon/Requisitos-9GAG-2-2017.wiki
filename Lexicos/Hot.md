@@ -1,5 +1,7 @@
 ## L14 - Hot
 
+Autor: Bruno Matias
+
 | Nome: | hot |
 |:-----:| --- |
 | **Noção:** | Categoria de memes mais votados. |
