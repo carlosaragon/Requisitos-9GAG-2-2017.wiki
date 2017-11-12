@@ -49,7 +49,7 @@
 | RF33 | O sistema deve permitir o usuário realizar cadastro por meio de redes sociais(Facebook e Google+). | |  [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF21 | Usuário não logado <br> |
 | RF34 | O sistema deve permitir o usuário conectar ou desconectar as redes sociais(Facebook e Google+) em sua conta quando quiser. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF27 | Usuário logado <br> ||| [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)<br>| RF27 | Usuário logado <br> | |
 | RF36 | A senha do usuário deverá ser criptografada. | | [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especifica%C3%A7%C3%A3o-Suplementar) | | Usuário não logado <br> | |
-|  RF37 | O usuário logado deve poder apagar uma postagem feita por ele anteriormente. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | [RF04]<br> [RF27] | Usuário logado <br> | |
+|  RF37 | O usuário logado deve poder apagar uma postagem feita por ele anteriormente. | | [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa) | RF04<br> RF27 | Usuário logado <br> | |
 
 ---
 
