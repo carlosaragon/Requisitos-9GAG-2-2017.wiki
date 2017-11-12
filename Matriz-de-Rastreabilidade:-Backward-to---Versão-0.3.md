@@ -36,5 +36,9 @@ Versão 0.3
 |[Configurar minha Conta](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/ConfigurarConta.png)| [US40](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/31) | [UC35](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC35) | | RF31 - O usuário poderá editar, visualizar e excluir sua conta. | 
 |[Voltar ao Topo](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/VoltarTopo.png)| [US42](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49) |   |   |  |
 
+### Considerações
+
+1. Por meio desta matriz notou-se a presença de funcionalidade implementadas, especificadas, sem a existência de um requisito bem definido.
+
 <!--
 |[](https://raw.githubusercontent.com/wiki/carlosaragon/Requisitos-9GAG-2-2017/imagens/Funcionalidades/.png)| [US](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/) | [UC](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC) | [CN]() | RF | -->
