@@ -16,7 +16,7 @@
 
 * [x] [US01 - Cadastrar com E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/42)
 * [x] [US02 - Cadastrar pelo Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/45)
-* [ ] [US03 - Cadastrar pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/47)
+* [x] [US03 - Cadastrar pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/47)
 * [ ] [US04 - Fazer login pelo email](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/43)
 * [ ] [US05 - Fazer login pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/44)
 * [ ] [US06 - Fazer login pelo Google +](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/46)
