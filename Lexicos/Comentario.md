@@ -1,5 +1,7 @@
 ## L07 - Comentário
 
+Autor: Daniel Marques
+
 | Nome: | comentário |
 |:-----:| ---------- |
 | **Noção:** | Argumento, observação ou opinião sobre um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) |
