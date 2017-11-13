@@ -11,6 +11,8 @@
 | **12/11/17** | Bruno Matias Casas | 0.7 | Criação e Upload léxico Spam e Spamar |
 | **12/11/17** | Bruno Matias Casas | 0.8 | Atualização léxico gif |
 | **12/11/17** | Carlos Aragon | 1.0 | Revisão de autores dos léxicos. |
+| **13/11/17** | Bruno Matias Casas | 1.1 | Atualização léxico Spam e Spamar - impactos |
+
 
 
 
