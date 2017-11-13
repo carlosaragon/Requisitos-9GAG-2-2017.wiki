@@ -8,7 +8,7 @@
 | **09/11/17** | Iasmin Mendes | 0.4 | Criação dos léxicos Cadastrado, Logado, Postado e Rede Social. |
 | **10/11/17** | Daniel Marques | 0.5 | Criação dos léxicos Avatar, Cliente de E-mail, Memeful, Tag e Upload. |
 | **12/11/17** | Daniel Marques | 0.6 | Revisão de impactos dos léxicos. |
-| **12/11/17** | Bruno Matias Casas | 0.7 | Criação e Upload léxico registrar |
+| **12/11/17** | Bruno Matias Casas | 0.7 | Criação e Upload léxico Spam e Spamar |
 | **12/11/17** | Carlos Aragon | 1.0 | Revisão de autores dos léxicos. |
 
 
@@ -48,4 +48,4 @@
 1. [x] [L22 - Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Twitter)
 1. [x] [L32 - Upload](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upload)
 1. [x] [L23 - Upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote)
-1. [x] [L24 - Registrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Registrar)
+1. [x] [L24 - Spam](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spam)
