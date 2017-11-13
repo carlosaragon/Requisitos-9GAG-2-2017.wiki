@@ -2,7 +2,7 @@
 
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
-| **05/11/17** | Bruno Matias Casas | 0.1  | Upload E Criação - RP01, RP03, RP04 e RP05 |
+| **05/11/17** | Bruno Matias Casas | 0.1  | Upload E Criação - RP01, RP03 e RP04 |
 
 Segue os RichPictures elaborados durante o processo de contextualização sobre a realidade a qual esta inserida o software estudado.
 
