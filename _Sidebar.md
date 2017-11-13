@@ -19,7 +19,7 @@
 ---
 
 **Modelagem**
-  * [ ] [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Léxicos)
+  * [x] [Léxicos](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Léxicos)
   * [ ] [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cenários)
   * [ ] [Diagrama de Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Diagrama-de-Casos-de-Uso)
   * [ ] [Especificação dos Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Casos-de-Uso)
