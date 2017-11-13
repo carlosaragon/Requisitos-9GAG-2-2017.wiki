@@ -2,6 +2,7 @@
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
 |**09/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Criação do Cenário |
+|**12/11/17**| Carlos Aragon | 1.0  | Revisão do Cenário |
 
 ---
 
@@ -14,4 +15,4 @@
 | **Atores:** | Usuário cadastrado. |
 | **Recursos:** | Conta registrada no [9gag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). |
 | **Exceção:** | Usuário tenta [curtir](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote) um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) que ele já curtiu. |
-| **Episódios:** | Usuário cadastrado visualiza um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme).<br>  Usuário cadastrado da [upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote) no [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
+| **Episódios:** | Usuário cadastrado visualiza um [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme).<br>  Usuário cadastrado clica no botão [upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote) no [post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme). |
