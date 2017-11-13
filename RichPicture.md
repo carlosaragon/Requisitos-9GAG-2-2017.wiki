@@ -1,5 +1,9 @@
 # RichPicture
 
+| Data | Responsável | Versão | Mudança realizada |
+|:----:| ----------- |:------:| ----------------- |
+| **05/11/17** | Bruno Matias Casas | 0.1  | Upload E Criação - RP01, RP03, RP04 e RP05 |
+
 Segue os RichPictures elaborados durante o processo de contextualização sobre a realidade a qual esta inserida o software estudado.
 
  * [x] [RP01 - RichPicture: Geral - Versão 0.1](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/RichPicture:-Geral---Versão-0.1)
