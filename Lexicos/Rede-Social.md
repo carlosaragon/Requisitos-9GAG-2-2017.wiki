@@ -1,5 +1,7 @@
 ## L24 - Rede Social
 
+Autor: Iasmin Mendes
+
 | Nome: | Rede Social |
 |:-----:| ---- |
 | **Noção:** | Aplicação ou conjunto de aplicações web que possuem a característica de compartilhar informação, conhecimento e interesses em comum entre seus usuários.|
