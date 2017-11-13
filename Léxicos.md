@@ -49,5 +49,5 @@
 1. [x] [L22 - Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Twitter)
 1. [x] [L32 - Upload](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upload)
 1. [x] [L23 - Upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote)
-1. [x] [L24 - Spam](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spam)
-1. [x] [L25 - Spamar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spamar)
+1. [x] [L33 - Spam](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spam)
+1. [x] [L34 - Spamar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spamar)
