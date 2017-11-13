@@ -21,7 +21,7 @@
 * [ ] [US05 - Fazer login pelo Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/44)
 * [ ] [US06 - Fazer login pelo Google +](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/46)
 * [ ] [US07 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/48)
-* [ ] [US08 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/1)
+* [x] [US08 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/1)
 * [ ] [US09 - Fazer postagem de video](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/2)
 * [ ] [US10 - Fazer postagem de gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/3)
 * [ ] [US11 - Criar Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/4)
