@@ -15,7 +15,7 @@
 
 ---
 **Requisitos**
-  * [ ] [Requisitos e Priorização](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Requisitos)
+  * [x] [Requisitos e Priorização](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Requisitos)
 ---
 
 **Modelagem**
@@ -40,8 +40,8 @@
 
 **Rastreabilidade**
   * [x] [Backward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-From)
-  * [ ] [Forward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-rastreabilidade:-Forward-From)
-  * [ ] [Backward-to](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-To)
+  * [x] [Forward-from](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-rastreabilidade:-Forward-From)
+  * [x] [Backward-to](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Matriz-de-Rastreabiliade:-Backward-To)
 
 
 
