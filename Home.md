@@ -9,7 +9,7 @@ Projeto desenvolvido para levantamento de requisitos do software [9GAG](https://
 | Nome | Matrícula |  E-mail  |   Github  |  
 |---|---|---|---|
 |Ateldy Borges Brasil Filho| 15/0006101 |ateldybfilho@gmail.com|[@ateldyfilho](https://github.com/ateldyfilho)|  
-|Bruno Matias Casas | 15/0051210 | brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
+|Bruno Matias Casas | 15/0051212 | brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
 |Carlos Enrique Rodrigues Aragon|15/0121148 |carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)| 
 |Daniel Marques Rangel | 15/0008228| danielmarques7@hotmail.com|[@danielmarques28](https://github.com/danielmarques28)|   
 |Francisco Wallacy Coutinho Braz| 15/0059329 |z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
