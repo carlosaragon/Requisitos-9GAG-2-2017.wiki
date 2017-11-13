@@ -11,6 +11,7 @@
 |05/11/17| Daniel Marques | 1.1  | Adicionando link da US43 |
 |05/11/17| Bruno Matias Casas | 1.2  | Atualizando US40 |
 |12/11/17| Ateldy Brasil | 1.3  | Remoção da US41 |
+|12/11/17| Bruno Matias Casas | 1.4  | Atualizando US19 - Atualização do 9gag |
 
 ## Critérios de Aceitação por _User Story_
 
