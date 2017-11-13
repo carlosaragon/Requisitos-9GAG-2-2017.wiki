@@ -51,7 +51,7 @@
 * [x] [US35 - Acessar Meu Perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/27)
 * [x] [US36 - Acessar Overview do perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/30)
 * [x] [US37 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/29)
-* [ ] [US38 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/32)
+* [x] [US38 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/32)
 * [x] [US39 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/33)
 * [x] [US40 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/31)
 * [ ] [[US41 - Manter modo noturno]] (US removida)
