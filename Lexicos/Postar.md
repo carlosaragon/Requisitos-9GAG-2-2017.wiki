@@ -1,6 +1,6 @@
 ## L17 - Postar
 
-Autor: Daniel Marques
+Autor: Bruno Matias Casas
 
 | Nome: | postar |
 |:-----:| ------ |
