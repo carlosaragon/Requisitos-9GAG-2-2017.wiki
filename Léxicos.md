@@ -12,10 +12,7 @@
 | **12/11/17** | Bruno Matias Casas | 0.8 | Atualização léxico gif |
 | **12/11/17** | Carlos Aragon | 1.0 | Revisão de autores dos léxicos. |
 | **13/11/17** | Bruno Matias Casas | 1.1 | Atualização léxico Spam e Spamar - impactos |
-
-
-
-
+| **13/11/17** | Daniel Marques | 1.2 | Adição do link do léxico Url. |
 
 # Sumário de Léxicos
 
@@ -46,10 +43,11 @@
 1. [x] [L24 - Rede social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Rede-Social)
 1. [x] [L19 - Report](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Report)
 1. [x] [L20 - Repost](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Repost)
+1. [x] [L33 - Spam](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spam)
+1. [x] [L34 - Spamar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spamar)
 1. [x] [L31 - Tag](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Tag)
 1. [x] [L21 - Trending](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Trending)
 1. [x] [L22 - Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Twitter)
 1. [x] [L32 - Upload](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upload)
 1. [x] [L23 - Upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote)
-1. [x] [L33 - Spam](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spam)
-1. [x] [L34 - Spamar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Spamar)
+1. [x] [L35 - Url](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Url)
