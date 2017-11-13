@@ -2,7 +2,7 @@
 
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
-| **12/11/17** | Bruno Matias | 0.1  | Criação e Upload - todas as versões  |
+| **12/11/17** | Bruno Matias Casas | 0.1  | Criação e Upload - todas as versões  |
 
 [Versão 0.0](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/Diagrama_UC_V0.0.png)
 
