@@ -1,6 +1,6 @@
 ## L13 - Google+
 
-Autor: Bruno Matias
+Autor: Bruno Matias Casas
 
 | Nome: | google+ |
 |:-----:| ------- |
