@@ -1,5 +1,7 @@
 ## L31 - Tag
 
+Autor: Daniel Marques
+
 | Nome: | Tag |
 |:-----:| --- |
 | **Noção:** | Palavra chave que serve como etiqueta, agrupando um mesmo tipo de material em um só categoria. |
