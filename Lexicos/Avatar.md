@@ -1,5 +1,7 @@
 ## L28 - Avatar
 
+Autor: Daniel Marques
+
 | Nome: | Avatar |
 |:-----:| ------ |
 | **Noção:** | Imagem de perfil do usuário. |
