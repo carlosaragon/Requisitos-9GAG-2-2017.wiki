@@ -9,6 +9,7 @@
 |**09/11/17**| Iasmin Mendes | 0.5  | Criação dos Cenários CN21, CN18, CN19, CN20 |
 |**09/11/17**| Wallacy Braz | 0.6  | Criação dos Cenários CN25, CN26, CN27, CN28 |
 | **12/11/17** | Daniel Marques | 0.7 | Criação do cenário CN48, CN49, CN50, CN51. |
+| **12/11/17** | Carlos Aragon | 0.8 | Criação do cenário CN45, CN47 |
 
 
 ## Sumário de Cenários
