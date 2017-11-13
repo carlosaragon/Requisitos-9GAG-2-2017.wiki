@@ -45,3 +45,4 @@
 1. [x] [L22 - Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Twitter)
 1. [x] [L32 - Upload](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upload)
 1. [x] [L23 - Upvote](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Upvote)
+1. [x] [L24 - Registrar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Registrar)
