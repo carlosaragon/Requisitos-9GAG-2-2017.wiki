@@ -6,6 +6,7 @@
 |---|---|---|---|
 |**04/09/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Relatdo do processo de Instrospecção |
 |**12/11/17**|  Carlos Aragon | 1.0  | Revisão documento de Instrospecção |
+|**13/11/17**|  Iasmin Mendes | 1.1  | Correção nos léxicos utilizados para usuários. |
 ---
 
 ## Introspecção
