@@ -7,6 +7,7 @@
 |**30/08/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Primeira versão do plano de elicitação|
 |**12/11/17**|  Carlos Aragon | 1.0  | Revisão documento de coleta |
 |**12/11/17**|  Ateldy Brasil | 1.1  | Revisão: apresentação e objetivo |
+|**12/11/17**|  Bruno Matias Casas | 1.2  | Check: Entrevistas |
 ---
 
 ## 1. Apresentação
