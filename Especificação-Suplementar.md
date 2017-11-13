@@ -2,13 +2,14 @@
 
 ## Histórico de Revisão
 
-| Data | Responsável |Versão | Mudança realizada |
-|---|---|---|---|
-|23/09/17| Carlos Aragon | 0.1  | Primeira versão da Especificação Suplementar|
-|23/09/17 | Bruno Matias Casas | 0.2  | Adição dos requisitos de design|
-|12/11/17 | Ateldy Brasil  | 0.3  | Remoção do Requisito de Design Nove - Modo Noturno|
-|12/11/17 | Revisão  | 1.0  | Revisão |
-|12/11/17 | Wallacy Braz| 1.1| Links para Observação participativa criados|
+| Data | Responsável | Versão | Mudança realizada |
+|:----:| ----------- |:------:| ----------------- |
+| **23/09/17** | Carlos Aragon | 0.1  | Primeira versão da Especificação Suplementar |
+| **23/09/17** | Bruno Matias Casas | 0.2  | Adição dos requisitos de design|
+| **12/11/17** | Ateldy Brasil  | 0.3  | Remoção do Requisito de Design Nove - Modo Noturno|
+| **12/11/17** | Revisão  | 1.0  | Revisão |
+| **12/11/17** | Wallacy Braz | 1.1 | Links para Observação participativa criados |
+| **13/11/17** | Daniel Marques | 1.2 | Correção do primeiro requisíto de confiabilidade, correção do requisíto de usabilidade cinco, adição dos Casos de Uso restantes e detalhamento de ícones intuitivos e tamanho de tela.  |
 
 ## Introdução
 
@@ -42,58 +43,75 @@ Este documento apresenta os requisitos suplementares distribuídos em funcionali
 
 Os requisitos funcionais são capturados através dos casos de uso definidos:
 
+* [UC01 - Fazer Cadastro](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC01)
+* [UC02 - Fazer login](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC02)
 * [UC05 - Deslogar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC05)
 * [UC06 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC06)
 * [UC10 - Apagar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC10)
 * [UC11 - Visualizar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC11)
-  * [UC12 - Visualizar postagem por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC12)
+* [UC12 - Visualizar postagem por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC12)
 * [UC13 - Denunciar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC13)
 * [UC14 - Classificar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC14)
 * [UC15 - Comentar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC15)
-  * [UC16 - Comentar Postagem com gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC16)
-  * [UC17 - Comentar Postagem com imagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC17)
- * [UC18 - Visualizar Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC18)
-  * [UC19 - Visualizar Comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC19)
+    * [UC16 - Comentar Postagem com gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC16)
+    * [UC17 - Comentar Postagem com imagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC17)
+* [UC18 - Visualizar Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC18)
+* [UC19 - Visualizar Comentários por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC19)
 * [UC20 - Responder Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC20)
 * [UC21 - Classificar Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC21)
+* [UC45 - Denunciar Comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC45)
 * [UC22 - Deletar Comentario](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC22)
 * [UC23 - Compartilhar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC23)
-  * [UC00b - Compartilhar no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC00b)
-  * [UC24 - Compartilhar no Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC24)
-  * [UC25 - Compartilhar no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC25)
-  * [UC26 - Compartilhar no Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC26)
+  * [UC37 - Compartilhar Postagem em Rede Social](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC37)
+      * [UC38 - Compartilhar no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC38)
+      * [UC24 - Compartilhar no Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC24)
+      * [UC25 - Compartilhar no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC25)
+      * [UC26 - Compartilhar no Twitter](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC26)
   * [UC27 - Compartilhar postagem no E-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC27)
+* [UC28 - Pesquisar post](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC28)
 * [UC30 - Acessar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC30)
-  * [UC31 - Acessar Overview do perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC31)
-  * [UC32 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC32)
-  * [UC33 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC33)
-  * [UC34 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC34)
-
+* [UC31 - Acessar Overview do perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC31)
+* [UC32 - Acessar meus posts](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC32)
+* [UC33 - Acessar meus upvotes](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC33)
+* [UC34 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC34)
+* [UC35 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC35)
+* [UC36 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC36)
+* [UC39 - Fazer login com redes sociais](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC39---Fazer-login-com-redes-sociais)
+    * [UC40 - Logar com o Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC40---logar-com-o-Facebook)
+    * [UC41 - Logar com o Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC41---Logar-com-o-Google)
+* [UC42 - Criar meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC42)
+* [UC43 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC43)
+* [UC44 - Ver notificações](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC44)
 
 ## Usabilidade
 
 * O número de cliques para conseguir visualizar qualquer conteúdo não deverá superar 3 cliques.
-* O sistema deve mostrar posts de forma que no mínimo dois posts possam ser visualizados na tela.
+* O sitema deve mostrar posts de forma que no mínimo um post e o começo de outro em seguida possam ser visualizados numa tela de 14 polegadas ou maior.
 * Facilidade de uso.  
-* O sistema terá ícones intuitivos que direcionam o uso do sistema pelo usuário. [Observação participativa - Cores e botões](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cores-e-bot%C3%B5es)
+* O sistema terá ícones intuitivos (ícones com símbolos referentes à cada função) que direcionam o uso do sistema pelo usuário. [Observação participativa - Cores e botões](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cores-e-bot%C3%B5es).
 * Para cada tipo de usuário haverá um nível de permissão diferente.
 
 ### Requisito de Usabilidade Um
   O sistema deve fornecer rápido acesso a qualquer funcionalidade.
+
 ### Requisito de Usabilidade Dois
 O sistema deve fornecer uma publicação atras da outra para para induzir os usuários a ficarem mais tempo no site. 
+
 ### Requisito de Usabilidade Três
 O sistema deve ser simples para qualquer tipo de usuário, sua interface deve ser dinâmica para manter e atrair usuários para o site.
+
 ### Requisito de Usabilidade Quatro
 O sistema deve ser simples para qualquer tipo de usuário, sua interface deve ser dinâmica para manter e atrair usuários para o site, contendo ícones demonstrativos. [Observação participativa - Cores e botões](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cores-e-bot%C3%B5es)
+
 ### Requisito de Usabilidade Cinco
-Para cada usuário ter uma interface e funcionalidades diferentes.
+O sistema deve manter a maior parte da interface a mesma para cada tipo de usuário, apenas adicionando alguns detalhes sobre a mesma de acordo com o nível de cada tipo de usuário.
 
 ## Confiabilidade
-* A senha do usuário deverá ser criptografada. 
+* A senha do usuário deverá guardada de forma segura.
 * O sistema deverá ficar online 24/7.
 * Spam, pornografia, ódio e bullying, auto-mutilação, conteúdo violento, sangrento ou prejudicial, pornografia infantil, atividades ilegais e uso de drogas, conteúdo enganoso, violação de direitos autorais são considerados conteúdos inapropriados. [UC13](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/UC13)
-* O site deverá implementar um bom sistema de SEO
+* O site deverá implementar um bom sistema de SEO.
+* O sistema deve oferecer anonimato ao usuário autor do meme.
 
 ## Desempenho
 O sistema deverá ter um desempenho tal que o usuário não deverá experimentar um tempo de resposta maior que 1 segundo.
@@ -157,4 +175,3 @@ O servidor deverá estar devidamente equipado com hardware capaz de prover uma i
 * O sistema deverá ter uma interface de comunicação que possibilitará o registro de uma conta no site pelas redes sociais Google+ e Facebook. [Observação participativa - Cadastro](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#cadastro)
 * O sistema deverá ter uma interface de comunicação que possibilitará compartilhamento de postagem com as redes sociais (Google+, Facebook, Pinterest e Twitter).[Observação participativa - Compartilhar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#compartilhar-postagem)
 * O sistema deverá ter uma interface de comunicação que possibilitará o envio do link da postagem por e-mail.[Observação participativa - Compartilhar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observa%C3%A7%C3%A3o-Participativa#compartilhar-postagem)
-
