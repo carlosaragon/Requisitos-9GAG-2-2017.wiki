@@ -11,6 +11,7 @@
 | **12/11/2017** |Bruno Matias Casas | 0.7 |   Alteração no nome da UC01 |
 | **12/11/2017** |Bruno Matias Casas | 0.8 |   Criado - UC43 e 44 |
 | **12/11/2017** | Wallacy Braz | 0.9 | Criado - UC45 |
+| **13/11/2017** | Daniel Marques | 1.0 | Revisão dos casos de uso UC23, UC24, UC25, UC26, UC27, UC37 e UC38. |
 
 # Casos de Uso
 
