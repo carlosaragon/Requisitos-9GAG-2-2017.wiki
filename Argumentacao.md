@@ -2,7 +2,7 @@
 
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
-| **05/11/17** | Bruno Matias Casas | 0.1 | Upload - AR02, AR03 |
+| **05/11/17** | Bruno Matias Casas | 0.1 | Criação e Upload - AR02, AR03 |
 | **12/11/17** | Bruno Matias e Daniel Marques | 0.2 | Criação e Upload - AR05 |
 | **12/11/17** | Iasmin Mendes | 0.2 | Adição do CheckList |
 
