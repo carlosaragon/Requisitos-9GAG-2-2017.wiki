@@ -7,6 +7,7 @@
 |**01/09/17**|  Ateldy Brasil, Bruno Matias, Carlos Aragon, Daniel Marques, Wallacy Braz e Iasmin Mendes | 0.1  | Relato do Processo de Observação|
 |**12/11/17**|  Carlos Aragon | 0.2  | Links site 9gag para documento de observação |
 |**12/11/17**|  Carlos Aragon | 1.0  | Revisão |
+|**13/11/17**|  Ateldy Brasil | 1.1  | Revisão |
 ---
 
 ## Resultados da Observação Participativa
@@ -20,7 +21,7 @@ O usuário ao acessar o site clicou na opção de fazer login, e teve as opçõe
 #### Criar Postagem
 O usuário logado acessa a opção de fazer upload. São exibidas quatro opções:
 
-  * **Enviar Arquivos**: o usuário seleciona o arquivo que quer enviar. Caso o arquivo selecionado seja maior 5MB, o sistema exibe uma mensagem de rro para o usuário falando que o arquivo é muito grande.
+  * **Enviar Arquivos**: o usuário seleciona o arquivo que quer enviar, GIF, PNG, MP4 ou JPEG. Caso o arquivo selecionado seja maior 5MB, o sistema exibe uma mensagem de erro para o usuário falando que o arquivo é muito grande.
   * **Inserir a Url de uma imagem**: o usuário insere o link da imagem e o arquivo é carregado pelo mesmo.
   * **Inserir a Url de uma video**: o usuário é redirecionado para o aplicativo mobile.
   * **Criar um meme**: o usuário é redirecionado para o site MameFull.
