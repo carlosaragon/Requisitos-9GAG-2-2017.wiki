@@ -5,7 +5,7 @@
 | **09/11/17** | Carlos Aragon | 0.1  | Upload NFR |
 | **12/11/17** | Bruno Matias Casas | 0.2  | Upload - NFR02 Interface visualmente simples e atrativa V0.0 e 0.1 |
 | **12/11/17** | Iasmin Mendes | 0.3  | Upload - NFR 04 a 06 |
-| **13/11/17** | Bruno Matias Casas | 0.4  | Colocação do autor na NFR02 |
+| **13/11/17** | Bruno Matias Casas | 0.4  | Colocação do autor no NFR02 |
 | **13/11/17** | Daniel Marques | 0.5  | Colocação do autor no NFR06 |
 
 
