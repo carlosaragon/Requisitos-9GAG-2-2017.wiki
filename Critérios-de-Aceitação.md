@@ -40,7 +40,7 @@
 * [x] [US24 - Deletar Comentário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/16)
 * [ ] [US25 - Denunciar Comentário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/17)
 * [ ] [US26 - Mutar Usuário](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/18)
-* [ ] [US27 - Compartilhar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/19)
+* [x] [US27 - Compartilhar Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/19)
 * [x] [US28 - Postar no Facebook](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/20)
 * [x] [US29 - Postar no Pinterest](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/21)
 * [x] [US30 - Postar no Google+](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/22)
