@@ -28,6 +28,6 @@ Seguem as técnincas aplicadas para as coletas de requisitos:
 
 ### 3.2 Segunda coleta
 
-* [ ] [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
+* [x] [Entrevista](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Entrevista)
 * [ ] [Observação Participativa](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Observação-Participativa)
 
