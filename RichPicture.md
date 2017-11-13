@@ -1,5 +1,8 @@
 # RichPicture
 
+## Histórico de Revisão
+
+
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
 | **05/11/17** | Bruno Matias Casas | 0.1  | Upload e Criação - RP01, RP03 e RP04 |
