@@ -24,7 +24,7 @@
 * [x] [US08 - Fazer Postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/1)
 * [ ] [US09 - Fazer postagem de video](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/2)
 * [ ] [US10 - Fazer postagem de gif](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/3)
-* [ ] [US11 - Criar Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/4)
+* [x] [US11 - Criar Meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/4)
 * [ ] [US12 - Apagar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/5)
 * [x] [US13 - Visualizar postagem](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/6)
 * [x] [US14 - Visualizar postagem por categoria](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/7)
