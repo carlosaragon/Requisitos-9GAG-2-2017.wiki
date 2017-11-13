@@ -1,5 +1,7 @@
 ## L29 - Cliente de E-mail
 
+Autor: Daniel Marques
+
 | Nome: | Cliente de E-mail |
 |:-----:| ----------------- |
 | **Noção:** |  programa de computador que permite enviar, receber e personalizar mensagens de [e-mail](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Email). |
