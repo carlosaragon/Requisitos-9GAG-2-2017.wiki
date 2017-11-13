@@ -9,6 +9,7 @@
 | **10/11/17** | Daniel Marques | 0.5 | Criação dos léxicos Avatar, Cliente de E-mail, Memeful, Tag e Upload. |
 | **12/11/17** | Daniel Marques | 0.6 | Revisão de impactos dos léxicos. |
 | **12/11/17** | Bruno Matias Casas | 0.7 | Criação e Upload léxico Spam e Spamar |
+| **12/11/17** | Bruno Matias Casas | 0.8 | Atualização léxico gif |
 | **12/11/17** | Carlos Aragon | 1.0 | Revisão de autores dos léxicos. |
 
 
