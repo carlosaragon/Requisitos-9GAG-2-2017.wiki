@@ -23,7 +23,7 @@
   * [x] [Cenários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Cenários)
   * [x] [Diagrama de Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Diagrama-de-Casos-de-Uso)
   * [x] [Especificação dos Casos de Uso](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Casos-de-Uso)
-  * [ ] [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especificação-Suplementar)
+  * [x] [Especificação Suplementar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Especificação-Suplementar)
   * [x] [Backlog](https://docs.google.com/spreadsheets/d/1kKzJwhSC0K9bz3JYYTaiX3XPovkc2tDudVQ9zXkWlG0/edit?usp=sharing)
   * [x] [Critérios de Aceitação](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Critérios-de-Aceitação)
   * [ ] [I-estrela](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/I-estrela)
