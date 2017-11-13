@@ -1,6 +1,6 @@
 ## L14 - Hot
 
-Autor: Bruno Matias
+Autor: Bruno Matias Casas
 
 | Nome: | hot |
 |:-----:| --- |
