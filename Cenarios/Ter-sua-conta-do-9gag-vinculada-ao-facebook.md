@@ -1,7 +1,7 @@
 ## Histórico de Revisão
 | Data | Responsável |Versão | Mudança realizada |
 |---|---|---|---|
-|**9/11/17**|  Carlos Aragon | 0.1  | Criação do Cenário |
+|**9/11/17**|  Bruno Matias Casas | 0.1  | Criação do Cenário |
 
 ---
 
