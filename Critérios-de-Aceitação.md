@@ -55,5 +55,5 @@
 * [x] [US39 - Acessar meus comentários](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/33)
 * [x] [US40 - Configurar minha conta](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/31)
 * [ ] [[US41 - Manter modo noturno]] (US removida)
-* [ ] [US42 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49)
+* [x] [US42 - Voltar ao topo](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/49)
 * [x] [US43 - Configurar meu perfil](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/issues/41)
