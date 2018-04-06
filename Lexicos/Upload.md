@@ -1,10 +1,10 @@
-## L32 - Upload
-
-Autor: Daniel Marques
+Autor: Bruno Matias
 
 | Nome: | Upload |
 |:-----:| ------ |
-| **Noção:** | enviar dados ([meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) e [avatar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Avatar) do perfil) de um computador local para um computador ou servidor remoto, geralmente através da internet. |
+| **Noção:** | enviar arquivos de um computador local para um computador ou servidor remoto, geralmente através da internet. |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | O usuário faz upload do [meme](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Meme) para ser [publicado](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Postar) no [9GAG](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/9gag). <br> O usuário faz upload de uma imagem para ser o [avatar](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/Avatar) do perfil.  |
-| **Sinônimo(s):** |  |
+| **Impacto(s):** | O usuário faz upload de uma imagem para ser seu [Avatar]
+(https://github.com/CodeCollegeGroup/CodeCollege/wiki/Uploud) do perfil. <br> O usuário faz upload de uma imagem no seu projeto projeto. <br> O usuário faz upload de uma imagem em um [Comentário]
+(https://github.com/CodeCollegeGroup/CodeCollege/wiki/Comentário). |
+| **Sinônimo(s):** | Carregamento <br> Envio |
